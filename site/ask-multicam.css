@@ -58,6 +58,67 @@
   cursor: pointer;
 }
 .ask-multicam-close { background: #fff; }
+.ask-multicam-intro {
+  position: absolute;
+  inset-block-start: calc(100% + 12px);
+  inset-inline-end: 0;
+  box-sizing: border-box;
+  width: min(272px, calc(100vw - 24px));
+  padding: 12px 48px 12px 14px;
+  border: 1px solid #a9bfaf;
+  border-radius: 8px;
+  background: #fffdf8;
+  color: #17363b;
+  box-shadow: 0 6px 18px #17363b22;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.ask-multicam-intro::before {
+  position: absolute;
+  inset-block-start: -5px;
+  inset-inline-end: 56px;
+  width: 8px;
+  height: 8px;
+  border-block-start: 1px solid #a9bfaf;
+  border-inline-start: 1px solid #a9bfaf;
+  background: inherit;
+  transform: rotate(45deg);
+  content: "";
+}
+.ask-multicam-intro strong { display: block; font-size: 14px; }
+.ask-multicam-intro p { margin: 3px 0 0; }
+.ask-multicam-intro button {
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 4px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+.ask-multicam-intro button:hover { background: #eaf7fb; }
+.ask-multicam-intro button:focus-visible,
+.ask-multicam-toggle:focus-visible {
+  outline: 2px solid #176b85;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ask-multicam-intro { animation: ask-intro-arrive 280ms ease-out both; }
+  .ask-multicam.show-intro .ask-multicam-toggle { animation: ask-intro-pulse 850ms ease-out 2; }
+}
+@keyframes ask-intro-arrive {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes ask-intro-pulse {
+  from { box-shadow: 0 0 0 0 #176b8580; }
+  to { box-shadow: 0 0 0 7px #176b8500; }
+}
 .ask-multicam button:disabled { background: #eef2eb; color: var(--muted, #4d5b50); cursor: default; }
 .ask-multicam .assistant-page { margin: 0 0 10px; color: var(--muted, #4d5b50); font-size: 13px; }
 .ask-suggestions {

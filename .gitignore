@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+auth.json
+auth.json.lock*
+*.lockfile
+.pi/
+*.log
+npm-debug.log*
+.runtime/
+output/
+.DS_Store
+Thumbs.db

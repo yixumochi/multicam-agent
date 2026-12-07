@@ -1,0 +1,302 @@
+[
+  {
+    "id": "S01",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V11&second=V27",
+        "question": "这两边，工人活动的范围哪边大一点？差多少平方米？"
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V06&second=V23",
+        "question": "机器在这两处各活动了多大一片？有一边写着零，就能断定现场没机器吗？"
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V27&second=V30",
+        "question": "这一组装配的时候，整体活动范围哪边更大，各有多大？光看这个能数出有几个人在场吗？"
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V06&second=V11",
+        "question": "木构件在装的过程中扫过的范围，两边各是多少？哪边大？"
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V23&second=V30",
+        "question": "做完以后，这两个成品各占多大地方？凭这个能看出人要弯腰才能过去吗？"
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V06&second=V27",
+        "question": "这两个安装现场，哪边更热、换气更快？有实测数吗？"
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "这两段动作，从开头到结尾哪边转得更多？差几度？",
+        "selectPair": "13:61",
+        "button": "button[data-ask-pair=\"13:61\"]"
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "两边都是前半段转得多，还是后半段转得多？把各自变化最大的那一段说一下。",
+        "selectPair": "7:167",
+        "button": "button[data-ask-pair=\"7:167\"]"
+      }
+    ]
+  },
+  {
+    "id": "T09",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "这两个动作名字有多像？从头到尾转过的幅度也一样吗？",
+        "selectPair": "29:118",
+        "button": "button[data-ask-pair=\"29:118\"]"
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "左边这段开头到中间，角度有变吗？再看右边同一段呢？",
+        "selectPair": "12:164",
+        "button": "button[data-ask-pair=\"12:164\"]"
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "单看最初和最后，这两个动作转过的幅度差了多少？表里能算出来吗？",
+        "selectPair": "2:192",
+        "button": "button[data-ask-pair=\"2:192\"]"
+      }
+    ]
+  },
+  {
+    "id": "T12",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/action-pair-summary/index.html?scope=all",
+        "question": "做这两个动作，哪一个更费手劲？握的时候大概使了几公斤力？",
+        "selectPair": "21:68",
+        "button": "button[data-ask-pair=\"21:68\"]"
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "我有两台连在一起的机器人，想让它们换个位置再接着干。有没有能点开看这一步的图？",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "装格架时，我想把脚手架挪到下一个作业位置。库里有挪工作架这一步吗？给我一个能回去查的例子。",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "我打算在底板上先涂胶，有没有类似步骤能参考？资料能看出用的是环氧胶还是聚氨酯胶吗？",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "我想把打钉的工具放到边梁下方作业。哪张图拍了工具放到这个位置？这一下钉进多深也有写吗？",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "我想看接头试着往里插的那一下。能指一张图吗？从这一下能知道已经插到底了吗？",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "experiment": "Skill",
+    "turns": [
+      {
+        "page": "/ask/index.html",
+        "question": "有没有用金属膨胀螺栓，把木构件固定到混凝土墙上的案例？我想参考同样的连接做法。",
+        "enterFrom": "/index.html",
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V11&second=V23",
+        "question": "我想比工人活动的范围，两边各有多大？"
+      },
+      {
+        "page": "/spatial/compare.html?first=V11&second=V28",
+        "question": "那这两个呢？",
+        "changeInSamePage": "#compare-second",
+        "newValue": "V28"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V27&second=V22",
+        "question": "两边机械臂活动的范围分别有多大？"
+      },
+      {
+        "page": "/spatial/compare.html?first=V27&second=V24",
+        "question": "现在这一组，哪边大一点？",
+        "changeInSamePage": "#compare-second",
+        "newValue": "V24"
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V30&second=V22",
+        "question": "我关心构件在装配时活动的范围。两边各是多少？"
+      },
+      {
+        "page": "/spatial/compare.html?first=V30&second=V06",
+        "question": "换到这两件以后呢？",
+        "changeInSamePage": "#compare-second",
+        "newValue": "V06"
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V06&second=V20",
+        "question": "装的时候整体要用多大一片地方？两边的数据都说一下。"
+      },
+      {
+        "page": "/spatial/compare.html?first=V23&second=V20",
+        "question": "左边换了，现在谁更占？",
+        "changeInSamePage": "#compare-first",
+        "newValue": "V23"
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V29&second=V30",
+        "question": "我只看做完后的成品占地，这两个各是多少？"
+      },
+      {
+        "page": "/spatial/compare.html?first=V29&second=V11",
+        "question": "新选的这对呢？",
+        "changeInSamePage": "#compare-second",
+        "newValue": "V11"
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "experiment": "Continuation",
+    "turns": [
+      {
+        "page": "/spatial/compare.html?first=V06&second=V27",
+        "question": "工人活动的范围，两边哪个大？各是多少？"
+      },
+      {
+        "page": "/spatial/compare.html?first=V20&second=V27",
+        "question": "这次换成这两个呢？大一点的那边，是因为人得绕远路吗？",
+        "changeInSamePage": "#compare-first",
+        "newValue": "V20"
+      }
+    ]
+  }
+]

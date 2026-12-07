@@ -1,0 +1,108 @@
+{
+  "tasks": [
+    {
+      "id": "S04",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V06&second=V11",
+          "question": "木构件在装的过程中扫过的范围，两边各是多少？哪边大？"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V23&second=V30",
+          "question": "做完以后，这两个成品各占多大地方？凭这个能看出人要弯腰才能过去吗？"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V11&second=V23",
+          "question": "我想比工人活动的范围，两边各有多大？"
+        },
+        {
+          "page": "/spatial/compare.html?first=V11&second=V28",
+          "question": "那这两个呢？"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V27&second=V22",
+          "question": "两边机械臂活动的范围分别有多大？"
+        },
+        {
+          "page": "/spatial/compare.html?first=V27&second=V24",
+          "question": "现在这一组，哪边大一点？"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V30&second=V22",
+          "question": "我关心构件在装配时活动的范围。两边各是多少？"
+        },
+        {
+          "page": "/spatial/compare.html?first=V30&second=V06",
+          "question": "换到这两件以后呢？"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V06&second=V20",
+          "question": "装的时候整体要用多大一片地方？两边的数据都说一下。"
+        },
+        {
+          "page": "/spatial/compare.html?first=V23&second=V20",
+          "question": "左边换了，现在谁更占？"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V29&second=V30",
+          "question": "我只看做完后的成品占地，这两个各是多少？"
+        },
+        {
+          "page": "/spatial/compare.html?first=V29&second=V11",
+          "question": "新选的这对呢？"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "turns": [
+        {
+          "page": "/spatial/compare.html?first=V06&second=V27",
+          "question": "工人活动的范围，两边哪个大？各是多少？"
+        },
+        {
+          "page": "/spatial/compare.html?first=V20&second=V27",
+          "question": "这次换成这两个呢？大一点的那边，是因为人得绕远路吗？"
+        }
+      ]
+    }
+  ],
+  "field": {
+    "M01": "human_area_m2",
+    "M02": "machine_area_m2",
+    "M03": "part_area_m2",
+    "M04": "activity_area_m2",
+    "M05": "object_area_m2",
+    "M06": "human_area_m2"
+  }
+}

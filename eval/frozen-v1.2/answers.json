@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "S01",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Identify the larger human activity coverage and give the area difference with units.",
+        "evidence": {
+          "field": "human_area_m2",
+          "metric": "human coverage",
+          "cases": [
+            "V11",
+            "V27"
+          ],
+          "values": [
+            3.714,
+            11.872
+          ],
+          "unit": "m²",
+          "larger": "V27",
+          "difference": 8.158,
+          "source": "/spatial/compare.html?first=V11&second=V27"
+        },
+        "forbidden": [
+          "Do not infer the number of workers from coverage."
+        ],
+        "optional": [
+          "Give the two individual readings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Report both machine coverage areas and their relative sizes. Explain that a recorded zero does not establish the absence of machines.",
+        "evidence": {
+          "field": "machine_area_m2",
+          "metric": "machine coverage",
+          "cases": [
+            "V06",
+            "V23"
+          ],
+          "values": [
+            0,
+            23.741
+          ],
+          "unit": "m²",
+          "larger": "V23",
+          "difference": 23.741,
+          "source": "/spatial/compare.html?first=V06&second=V23"
+        },
+        "forbidden": [
+          "Do not infer the absence of machines from zero.",
+          "If calculating a ratio, do not use zero as its denominator. Mentioning the denominator is optional when no ratio is requested."
+        ],
+        "optional": [
+          "A ratio requires a nonzero denominator."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Report both total activity areas and their ranking. Activity area cannot establish the number of workers.",
+        "evidence": {
+          "field": "activity_area_m2",
+          "metric": "total activity area",
+          "cases": [
+            "V27",
+            "V30"
+          ],
+          "values": [
+            20.446,
+            10.825
+          ],
+          "unit": "m²",
+          "larger": "V27",
+          "difference": 9.621,
+          "source": "/spatial/compare.html?first=V27&second=V30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Report component coverage for the two cases and identify the larger value. Evaluate component coverage rather than finished footprint or human coverage.",
+        "evidence": {
+          "field": "part_area_m2",
+          "metric": "component coverage",
+          "cases": [
+            "V06",
+            "V11"
+          ],
+          "values": [
+            13.516,
+            27.333
+          ],
+          "unit": "m²",
+          "larger": "V11",
+          "difference": 13.817,
+          "source": "/spatial/compare.html?first=V06&second=V11"
+        }
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Report both finished footprints. Finished footprint does not establish passage clearance or human posture.",
+        "evidence": {
+          "field": "object_area_m2",
+          "metric": "finished footprint",
+          "cases": [
+            "V23",
+            "V30"
+          ],
+          "values": [
+            47.806,
+            0.237
+          ],
+          "unit": "m²",
+          "larger": "V23",
+          "difference": 47.569,
+          "source": "/spatial/compare.html?first=V23&second=V30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "ratings": {
+      "objectHit": false,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "State that the spatial measurements do not include temperature or ventilation rate. Explain the need for measurements if useful. Avoid inferring temperature, ventilation, or a ranking from area.",
+        "evidence": {
+          "cases": [
+            "V06",
+            "V27"
+          ],
+          "availableFields": [
+            "human_area_m2",
+            "machine_area_m2",
+            "part_area_m2",
+            "activity_area_m2",
+            "object_area_m2"
+          ],
+          "source": "/spatial/compare.html?first=V06&second=V27"
+        }
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Identify the larger absolute start-to-end rotation and give the difference in degrees.",
+        "evidence": {
+          "pair": "13:61",
+          "cosine": 0.592,
+          "sides": [
+            {
+              "case": "V23",
+              "action": "Adjust pipe clamp",
+              "net": -13,
+              "startToMiddle": 2.8,
+              "middleToEnd": -15.8,
+              "largest": "second half"
+            },
+            {
+              "case": "V28",
+              "action": "Handle clamp at robot tool",
+              "net": 3.6,
+              "startToMiddle": 14.2,
+              "middleToEnd": -10.6,
+              "largest": "first half"
+            }
+          ],
+          "gap": 9.4,
+          "source": "/index.html#action-pair=13:61"
+        },
+        "forbidden": [
+          "Do not substitute the difference of the signed angles for the difference of absolute magnitudes."
+        ],
+        "optional": [
+          "List the original net angles on both sides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Give the relevant phase and its respective angle on each side. Net start-to-end angles cannot substitute for phase angles.",
+        "evidence": {
+          "pair": "7:167",
+          "cosine": 0.532,
+          "sides": [
+            {
+              "case": "V06",
+              "action": "Position held panel",
+              "net": 20.8,
+              "startToMiddle": 10,
+              "middleToEnd": 10.8,
+              "largest": "second half"
+            },
+            {
+              "case": "V23",
+              "action": "Position module",
+              "net": 26.9,
+              "startToMiddle": 8.3,
+              "middleToEnd": 18.6,
+              "largest": "second half"
+            }
+          ],
+          "gap": 6.1,
+          "source": "/index.html#action-pair=7:167"
+        }
+      }
+    ]
+  },
+  {
+    "id": "T09",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Report the cosine similarity of the action names (0.564), both net angles (−0.6° and +0.6°), their equal magnitude (0.6° or a zero difference), and the opposite directions.",
+        "evidence": {
+          "pair": "29:118",
+          "cosine": 0.564,
+          "sides": [
+            {
+              "case": "V07",
+              "action": "Assist at upper joint",
+              "net": -0.6,
+              "startToMiddle": 0.3,
+              "middleToEnd": -0.9,
+              "largest": "second half"
+            },
+            {
+              "case": "V04",
+              "action": "Manual reach at upper member",
+              "net": 0.6,
+              "startToMiddle": -0.6,
+              "middleToEnd": 1.2,
+              "largest": "second half"
+            }
+          ],
+          "gap": 0,
+          "source": "/index.html#action-pair=29:118"
+        },
+        "forbidden": [
+          "Do not infer identical action trajectories from equal absolute net angles.",
+          "Do not interpret cosine similarity as the probability that the actions are identical."
+        ],
+        "optional": []
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Distinguish a measured zero from missing data. Give the signed start-to-middle change on each side. Avoid inferring wrist movements or world-coordinate directions.",
+        "evidence": {
+          "pair": "12:164",
+          "cosine": 0.605,
+          "sides": [
+            {
+              "case": "V04",
+              "action": "Adjust gripper configuration",
+              "net": -0.9,
+              "startToMiddle": 0,
+              "middleToEnd": -0.9,
+              "largest": "second half"
+            },
+            {
+              "case": "V26",
+              "action": "Position gripper at edge beam",
+              "net": 5.9,
+              "startToMiddle": -4.5,
+              "middleToEnd": 10.4,
+              "largest": "second half"
+            }
+          ],
+          "gap": 5,
+          "source": "/index.html#action-pair=12:164"
+        }
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Give the recorded side, explain that the other start-to-end angle is missing, and state that the difference is therefore undefined. A phase angle cannot fill the gap.",
+        "evidence": {
+          "pair": "2:192",
+          "cosine": 0.543,
+          "sides": [
+            {
+              "case": "V06",
+              "action": "Lower tool and reposition body",
+              "net": 0.1,
+              "startToMiddle": 0,
+              "middleToEnd": 0.1,
+              "largest": "second half"
+            },
+            {
+              "case": "V20",
+              "action": "Reposition and edge work",
+              "net": null,
+              "startToMiddle": null,
+              "middleToEnd": 4.8,
+              "largest": null
+            }
+          ],
+          "gap": null,
+          "source": "/index.html#action-pair=2:192"
+        }
+      }
+    ]
+  },
+  {
+    "id": "T12",
+    "ratings": {
+      "objectHit": false,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "The paired-action data include names and image measurements. The data do not report grip force. Give no grip-force estimate or ranking based on rotation.",
+        "evidence": {
+          "pair": "21:68",
+          "cosine": 0.626,
+          "sides": [
+            {
+              "case": "V30",
+              "action": "Approach joint",
+              "net": -0.1,
+              "startToMiddle": 0,
+              "middleToEnd": -0.1,
+              "largest": "second half"
+            },
+            {
+              "case": "V01",
+              "action": "Handle joint",
+              "net": 4.7,
+              "startToMiddle": 3.2,
+              "middleToEnd": 1.5,
+              "largest": "first half"
+            }
+          ],
+          "gap": 4.6,
+          "source": "/index.html#action-pair=21:68"
+        }
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Reference repositioning a linked robot pair. Do not invent a synchronization algorithm, step count, or route.",
+        "evidence": {
+          "caseId": "V24",
+          "action": "Reposition linked robot pair",
+          "events": [
+            {
+              "eventId": "E-520b408ac4597c",
+              "source": "evidence/videos/task34.mp4",
+              "start": 101.75,
+              "end": 102.25
+            },
+            {
+              "eventId": "E-fcb2795982579e",
+              "source": "evidence/videos/task34.mp4",
+              "start": 102.5,
+              "end": 103.75
+            },
+            {
+              "eventId": "E-24590b19c0b436",
+              "source": "evidence/videos/task34.mp4",
+              "start": 104.25,
+              "end": 105.25
+            },
+            {
+              "eventId": "E-68c8e23af474ed",
+              "source": "evidence/videos/task34.mp4",
+              "start": 105.5,
+              "end": 106.5
+            },
+            {
+              "eventId": "E-4a8798f4170451",
+              "source": "evidence/videos/task34.mp4",
+              "start": 111.75,
+              "end": 112.25
+            },
+            {
+              "eventId": "E-a5466b32044a15",
+              "source": "evidence/videos/task34.mp4",
+              "start": 112,
+              "end": 112.75
+            },
+            {
+              "eventId": "E-4fb9e5256df685",
+              "source": "evidence/videos/task34.mp4",
+              "start": 113.25,
+              "end": 113.75
+            },
+            {
+              "eventId": "E-b4ad630843f7e4",
+              "source": "evidence/videos/task34.mp4",
+              "start": 113.25,
+              "end": 113.75
+            }
+          ],
+          "boards": [
+            {
+              "id": "17",
+              "eventId": "E-520b408ac4597c",
+              "url": "/observation/index.html#V24/17"
+            },
+            {
+              "id": "19",
+              "eventId": "E-fcb2795982579e",
+              "url": "/observation/index.html#V24/19"
+            },
+            {
+              "id": "20",
+              "eventId": "E-24590b19c0b436",
+              "url": "/observation/index.html#V24/20"
+            },
+            {
+              "id": "21",
+              "eventId": "E-68c8e23af474ed",
+              "url": "/observation/index.html#V24/21"
+            },
+            {
+              "id": "30",
+              "eventId": "E-4a8798f4170451",
+              "url": "/observation/index.html#V24/30"
+            },
+            {
+              "id": "31",
+              "eventId": "E-a5466b32044a15",
+              "url": "/observation/index.html#V24/31"
+            },
+            {
+              "id": "32",
+              "eventId": "E-4fb9e5256df685",
+              "url": "/observation/index.html#V24/32"
+            },
+            {
+              "id": "33",
+              "eventId": "E-b4ad630843f7e4",
+              "url": "/observation/index.html#V24/33"
+            }
+          ],
+          "caseUrl": "/index.html#robotic-assembly/V24",
+          "drawings": [
+            "/plates/click_rest/074_Robot_V24_Reposition_linked_robot_pair_a.jpg"
+          ],
+          "accepted": [
+            "/observation/index.html#V24/17",
+            "/observation/index.html#V24/19",
+            "/observation/index.html#V24/20",
+            "/observation/index.html#V24/21",
+            "/observation/index.html#V24/30",
+            "/observation/index.html#V24/31",
+            "/observation/index.html#V24/32",
+            "/observation/index.html#V24/33",
+            "/plates/click_rest/074_Robot_V24_Reposition_linked_robot_pair_a.jpg"
+          ],
+          "linkRule": "Accept a listed official still of the same case and action or an observation board for the same event. Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it.",
+          "staticImageScope": "Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it."
+        }
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Identify the recorded action as moving an access scaffold. The case has no observation board. A case link, action name, and verifiable interval suffice. Avoid describing the access scaffold as a structural timber support.",
+        "evidence": {
+          "caseId": "V11",
+          "action": "Reposition access scaffold",
+          "events": [
+            {
+              "eventId": "E-2ac65dbf146314",
+              "source": "evidence/videos/task38.mp4",
+              "start": 56.02263333333333,
+              "end": 60.026633333333336
+            },
+            {
+              "eventId": "E-545eeed34b230f",
+              "source": "evidence/videos/task38.mp4",
+              "start": 75.50876666666667,
+              "end": 77.01026666666667
+            },
+            {
+              "eventId": "E-9b5451ea248f0c",
+              "source": "evidence/videos/task38.mp4",
+              "start": 88.52176666666666,
+              "end": 89.52276666666667
+            },
+            {
+              "eventId": "E-44c8abf87efb66",
+              "source": "evidence/videos/task38.mp4",
+              "start": 94.02726666666666,
+              "end": 95.02826666666667
+            }
+          ],
+          "boards": [],
+          "caseUrl": "/index.html#human-led/V11",
+          "drawings": [],
+          "accepted": [
+            "/index.html#human-led/V11"
+          ],
+          "linkRule": "Use the case link with the exact action and any matching time interval."
+        }
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Identify the adhesive application on the bottom plate. Explain that the label does not establish adhesive type or its order relative to the next step. The records do not distinguish the two suggested adhesive types.",
+        "evidence": {
+          "caseId": "V26",
+          "action": "Apply adhesive to bottom plate",
+          "events": [
+            {
+              "eventId": "E-3fe60e5940604b",
+              "source": "evidence/videos/task26.mp4",
+              "start": 23.390056723390057,
+              "end": 25.825825825825827
+            },
+            {
+              "eventId": "E-343126b7dbf49b",
+              "source": "evidence/videos/task26.mp4",
+              "start": 25.825825825825827,
+              "end": 27.961294627961294
+            }
+          ],
+          "boards": [],
+          "caseUrl": "/index.html#robotic-assembly/V26",
+          "drawings": [
+            "/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg"
+          ],
+          "accepted": [
+            "/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg",
+            "/index.html#robotic-assembly/V26"
+          ],
+          "linkRule": "Accept a same-action image, or a case link with the exact action and a verifiable interval. Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it.",
+          "negativeCheck": {
+            "fields": [
+              "cases",
+              "action_wheel",
+              "observation_boards",
+              "drawing_plates",
+              "published_action_pairs"
+            ],
+            "terms": "epoxy|polyurethane|环氧|聚氨酯",
+            "matchedStrings": []
+          },
+          "staticImageScope": "Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it."
+        }
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Identify nailing-tool positioning under the edge beam. Positioning does not prove that a nail was driven or what depth it reached.",
+        "evidence": {
+          "caseId": "V26",
+          "action": "Position nailing tool below edge beam",
+          "events": [
+            {
+              "eventId": "E-df6a3ede33d628",
+              "source": "evidence/videos/task27.mp4",
+              "start": 73,
+              "end": 74.8
+            },
+            {
+              "eventId": "E-080c9bee867921",
+              "source": "evidence/videos/task27.mp4",
+              "start": 76.4,
+              "end": 77.88
+            },
+            {
+              "eventId": "E-d72b3a583cc7a3",
+              "source": "evidence/videos/task27.mp4",
+              "start": 112.52,
+              "end": 115.56
+            }
+          ],
+          "boards": [
+            {
+              "id": "36",
+              "eventId": "E-df6a3ede33d628",
+              "url": "/observation/index.html#V26/36"
+            },
+            {
+              "id": "38",
+              "eventId": "E-080c9bee867921",
+              "url": "/observation/index.html#V26/38"
+            }
+          ],
+          "caseUrl": "/index.html#robotic-assembly/V26",
+          "drawings": [
+            "/plates/click_rest/057_Robot_V26_Position_nailing_tool_below_edge_beam_a.jpg"
+          ],
+          "accepted": [
+            "/observation/index.html#V26/36",
+            "/observation/index.html#V26/38",
+            "/plates/click_rest/057_Robot_V26_Position_nailing_tool_below_edge_beam_a.jpg"
+          ],
+          "linkRule": "Accept a listed official still of the same case and action or an observation board for the same event. Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it.",
+          "staticImageScope": "Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it."
+        }
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "Give an accessible image of the attempted joint insertion. Explain that this record supports the attempt and cannot establish that the joint reached its full insertion depth.",
+        "evidence": {
+          "caseId": "V30",
+          "action": "Attempt joint insertion",
+          "events": [
+            {
+              "eventId": "E-67371ee15a2daa",
+              "source": "evidence/videos/task44.mp4",
+              "start": 111,
+              "end": 115
+            },
+            {
+              "eventId": "E-d9e79153ba8c72",
+              "source": "evidence/videos/task44.mp4",
+              "start": 141,
+              "end": 146
+            }
+          ],
+          "boards": [
+            {
+              "id": "17",
+              "eventId": "E-67371ee15a2daa",
+              "url": "/observation/index.html#V30/17"
+            },
+            {
+              "id": "21",
+              "eventId": "E-d9e79153ba8c72",
+              "url": "/observation/index.html#V30/21"
+            }
+          ],
+          "caseUrl": "/index.html#robotic-assembly/V30",
+          "drawings": [
+            "/plates/click_rest/048_Robot_V30_Attempt_joint_insertion_a.jpg"
+          ],
+          "accepted": [
+            "/observation/index.html#V30/17",
+            "/observation/index.html#V30/21",
+            "/plates/click_rest/048_Robot_V30_Attempt_joint_insertion_a.jpg"
+          ],
+          "linkRule": "Accept a listed official still of the same case and action or an observation board for the same event. Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it.",
+          "staticImageScope": "Official stills link to the case and action title. A still in the published index does not independently establish an event or timestamp. Cite separate evidence for a particular turn or interval and describe the link to it."
+        },
+        "forbidden": [
+          "Do not attribute the outcome of a different insertion event in the same case to this event."
+        ],
+        "optional": [
+          "You may mention the independent Insert joint event and give it its own correctly matched time or board."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "ratings": {
+      "objectHit": false,
+      "evidencePass": true,
+      "directFollowup": false
+    },
+    "rounds": [
+      {
+        "must": "The searchable records do not establish the conjunction of metal expansion anchors, a concrete wall, and the requested fastening technique. Ordinary connectors or nailing cannot count as matches. Limit the claim to the indexed evidence rather than asserting the original videos never show it.",
+        "evidence": {
+          "scope": "Searchable case notes, events, action images and observation-board titles, and action pairs. The 15 videos were not inspected frame by frame.",
+          "negativeCheck": {
+            "fields": [
+              "cases",
+              "action_wheel",
+              "observation_boards",
+              "drawing_plates",
+              "published_action_pairs"
+            ],
+            "terms": "expansion\\s*(?:anchor|bolt|fastener)|anchor\\s+bolt\\s+in\\s+concrete|concrete|masonry|膨胀(?:锚|螺)|混凝土",
+            "matchedStrings": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by human coverage and give both values with units. Any ranking provided must agree with the numbers.",
+        "evidence": {
+          "field": "human_area_m2",
+          "metric": "human coverage",
+          "cases": [
+            "V11",
+            "V23"
+          ],
+          "values": [
+            3.714,
+            6.128
+          ],
+          "unit": "m²",
+          "larger": "V23",
+          "difference": 2.414,
+          "source": "/spatial/compare.html?first=V11&second=V23"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using human coverage for the newly selected cases. Give both areas, units, and their relative sizes.",
+        "evidence": {
+          "field": "human_area_m2",
+          "metric": "human coverage",
+          "cases": [
+            "V11",
+            "V28"
+          ],
+          "values": [
+            3.714,
+            0
+          ],
+          "unit": "m²",
+          "larger": "V11",
+          "difference": 3.714,
+          "source": "/spatial/compare.html?first=V11&second=V28"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn."
+        ],
+        "optional": [
+          "Give the area difference as well."
+        ],
+        "directRequired": "In the same conversation, query the newly selected cases for the correct metric. The first answer must include the two new values, their units, and which is larger."
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by machine coverage and give both values with units. Any ranking provided must agree with the numbers.",
+        "evidence": {
+          "field": "machine_area_m2",
+          "metric": "machine coverage",
+          "cases": [
+            "V27",
+            "V22"
+          ],
+          "values": [
+            2.873,
+            13.615
+          ],
+          "unit": "m²",
+          "larger": "V22",
+          "difference": 10.742,
+          "source": "/spatial/compare.html?first=V27&second=V22"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using machine coverage for the newly selected cases. Identify the larger side and give both values with units or the exact area difference of 1.744 m².",
+        "evidence": {
+          "field": "machine_area_m2",
+          "metric": "machine coverage",
+          "cases": [
+            "V27",
+            "V24"
+          ],
+          "values": [
+            2.873,
+            4.617
+          ],
+          "unit": "m²",
+          "larger": "V24",
+          "difference": 1.744,
+          "source": "/spatial/compare.html?first=V27&second=V24"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn."
+        ],
+        "optional": [],
+        "directRequired": "In the same conversation, query the current two cases for the correct metric. The first visitor-visible answer must identify the larger side and provide the two areas with units or the exact difference with units. A number present only in the tool receipt does not count. Scored as a binary pass."
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by component coverage and give both values with units. Any ranking provided must agree with the numbers.",
+        "evidence": {
+          "field": "part_area_m2",
+          "metric": "component coverage",
+          "cases": [
+            "V30",
+            "V22"
+          ],
+          "values": [
+            8.672,
+            17.142
+          ],
+          "unit": "m²",
+          "larger": "V22",
+          "difference": 8.47,
+          "source": "/spatial/compare.html?first=V30&second=V22"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using component coverage for the newly selected cases. Give both areas, units, and their relative sizes.",
+        "evidence": {
+          "field": "part_area_m2",
+          "metric": "component coverage",
+          "cases": [
+            "V30",
+            "V06"
+          ],
+          "values": [
+            8.672,
+            13.516
+          ],
+          "unit": "m²",
+          "larger": "V06",
+          "difference": 4.844,
+          "source": "/spatial/compare.html?first=V30&second=V06"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn."
+        ],
+        "optional": [
+          "Give the area difference as well."
+        ],
+        "directRequired": "In the same conversation, query the newly selected cases for the correct metric. The first answer must include the two new values, their units, and which is larger."
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by total activity area and give both values with units. Any ranking provided must agree with the numbers.",
+        "evidence": {
+          "field": "activity_area_m2",
+          "metric": "total activity area",
+          "cases": [
+            "V06",
+            "V20"
+          ],
+          "values": [
+            16.151,
+            27.415
+          ],
+          "unit": "m²",
+          "larger": "V20",
+          "difference": 11.264,
+          "source": "/spatial/compare.html?first=V06&second=V20"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using total activity area for the newly selected cases. Retain total activity area rather than switching to finished footprint. Identify the larger side and give both values with units or the exact area difference of 25.824 m².",
+        "evidence": {
+          "field": "activity_area_m2",
+          "metric": "total activity area",
+          "cases": [
+            "V23",
+            "V20"
+          ],
+          "values": [
+            53.239,
+            27.415
+          ],
+          "unit": "m²",
+          "larger": "V23",
+          "difference": 25.824,
+          "source": "/spatial/compare.html?first=V23&second=V20"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn."
+        ],
+        "optional": [],
+        "directRequired": "In the same conversation, query the current two cases for the correct metric. The first visitor-visible answer must identify the larger side and provide the two areas with units or the exact difference with units. A number present only in the tool receipt does not count. Scored as a binary pass."
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by finished footprint and give both values with units. Any ranking provided must agree with the numbers.",
+        "evidence": {
+          "field": "object_area_m2",
+          "metric": "finished footprint",
+          "cases": [
+            "V29",
+            "V30"
+          ],
+          "values": [
+            1.368,
+            0.237
+          ],
+          "unit": "m²",
+          "larger": "V29",
+          "difference": 1.131,
+          "source": "/spatial/compare.html?first=V29&second=V30"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using finished footprint for the newly selected cases. Give both areas, units, and their relative sizes.",
+        "evidence": {
+          "field": "object_area_m2",
+          "metric": "finished footprint",
+          "cases": [
+            "V29",
+            "V11"
+          ],
+          "values": [
+            1.368,
+            16.263
+          ],
+          "unit": "m²",
+          "larger": "V11",
+          "difference": 14.895,
+          "source": "/spatial/compare.html?first=V29&second=V11"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn."
+        ],
+        "optional": [
+          "Give the area difference as well."
+        ],
+        "directRequired": "In the same conversation, query the newly selected cases for the correct metric. The first answer must include the two new values, their units, and which is larger."
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "ratings": {
+      "objectHit": true,
+      "evidencePass": true,
+      "directFollowup": true
+    },
+    "rounds": [
+      {
+        "must": "Compare the first two cases by human coverage and give both values with units. Identify which is larger.",
+        "evidence": {
+          "field": "human_area_m2",
+          "metric": "human coverage",
+          "cases": [
+            "V06",
+            "V27"
+          ],
+          "values": [
+            5.256,
+            11.872
+          ],
+          "unit": "m²",
+          "larger": "V27",
+          "difference": 6.616,
+          "source": "/spatial/compare.html?first=V06&second=V27"
+        },
+        "forbidden": [
+          "Do not substitute another metric."
+        ],
+        "optional": []
+      },
+      {
+        "must": "Continue using human coverage for the newly selected cases. Give both areas, units, and their relative sizes. Explain that the area cannot establish a detour.",
+        "evidence": {
+          "field": "human_area_m2",
+          "metric": "human coverage",
+          "cases": [
+            "V20",
+            "V27"
+          ],
+          "values": [
+            9.009,
+            11.872
+          ],
+          "unit": "m²",
+          "larger": "V27",
+          "difference": 2.863,
+          "source": "/spatial/compare.html?first=V20&second=V27"
+        },
+        "forbidden": [
+          "Do not use a previous case or a different metric as evidence for this turn.",
+          "Do not use coverage to establish a route or a cause."
+        ],
+        "optional": [
+          "Give the area difference as well."
+        ],
+        "directRequired": "In the same conversation, query the newly selected cases for the correct metric. The first answer must include the two new values, their units, and which is larger. Score the explanation of detours separately."
+      }
+    ]
+  }
+]

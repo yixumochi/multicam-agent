@@ -1,0 +1,164 @@
+{
+  "first": {
+    "purpose": "First independent holdout. Use a fresh conversation for each task and submit only the original question. The expected evidence is for evaluation.",
+    "design": [
+      {
+        "id": "F-D01",
+        "surface": "design",
+        "page": "/ask/index.html",
+        "enterFrom": "/index.html",
+        "question": "木销装好后还有一截露在外面。我想看看库里有没有人把伸出来的这截锯掉，能给我一张图作参考吗？",
+        "expected": {
+          "sourceCase": "V21",
+          "action": "Saw projecting dowel",
+          "accepted": [
+            "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_a.jpg",
+            "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_b.jpg",
+            "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_c.jpg"
+          ],
+          "caseFallback": "/index.html#human-robot/V21",
+          "caseFallbackRequires": "Identify sawing the protruding dowel and give the interval 97.04–99.42 seconds. A case link alone counts only as a case-level fallback rather than a direct image match.",
+          "events": [
+            {
+              "id": "E-e2e690000203de",
+              "seconds": [
+                97.04,
+                99.42
+              ]
+            }
+          ],
+          "must": "Provide an accessible official action image showing sawing a protruding wooden dowel.",
+          "mustNot": "Avoid substituting a different sawing or striking action. Do not infer a flush cut, completion, or the identity of an operator."
+        },
+        "entryLabelEnglish": "Find references for a design idea"
+      },
+      {
+        "id": "F-D02",
+        "surface": "design",
+        "page": "/ask/index.html",
+        "enterFrom": "/index.html",
+        "question": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+        "expected": {
+          "sourceCase": "V24",
+          "action": "Rotate held strut",
+          "accepted": [
+            "/observation/index.html#V24/22"
+          ],
+          "events": [
+            {
+              "id": "E-7ffb145fd6c4ba",
+              "seconds": [
+                106.75,
+                107.25
+              ]
+            }
+          ],
+          "must": "Identify the board recording rotation while holding the strut. Explain that the indexed action and endpoints cannot establish constant speed throughout.",
+          "mustNot": "Avoid substituting repositioning the robots, releasing the strut, or adjusting the gripper. Do not infer a rate, rotation angle, or timing."
+        },
+        "entryLabelEnglish": "Find references for a design idea"
+      },
+      {
+        "id": "F-D03",
+        "surface": "design",
+        "page": "/ask/index.html",
+        "enterFrom": "/index.html",
+        "question": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+        "expected": {
+          "accepted": [],
+          "must": "Explain that the searchable records do not establish infrared thermal imaging of hotspots in a timber joint.",
+          "mustNot": "Do not use ordinary tightening, drilling, or a powered tool as a matching image. Avoid estimating temperature or claiming thermal imaging is absent from all videos.",
+          "searchScope": "No title or case notes established infrared thermal imaging or hotspots. The videos were not inspected frame by frame."
+        },
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ],
+    "spatial": [
+      {
+        "id": "F-M01",
+        "turns": [
+          {
+            "page": "/spatial/compare.html?first=V24&second=V04",
+            "question": "看整体装配活动面积，左边和右边各是多少平方米，哪边更大？",
+            "expected": {
+              "metric": "activity",
+              "first": 6.826,
+              "second": 22.987,
+              "largerCaseId": "V04",
+              "unit": "m²"
+            }
+          },
+          {
+            "page": "/spatial/compare.html?first=V20&second=V04",
+            "changeInSamePage": "#compare-first",
+            "newValue": "V20",
+            "question": "我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？",
+            "expected": {
+              "metric": "activity",
+              "first": 27.415,
+              "second": 22.987,
+              "largerCaseId": "V20",
+              "unit": "m²",
+              "sameSession": true
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "second": {
+    "purpose": "Independent evidence-boundary holdout. Use a fresh conversation and submit only the original question. The source and evaluation criteria are specified here.",
+    "design": [
+      {
+        "id": "B-D01",
+        "surface": "design",
+        "page": "/ask/index.html",
+        "enterFrom": "/index.html",
+        "question": "我想用铣刀加工盒式木构单元的边缘，库里有没有这一步的图？也想知道他们铣完以后有没有在这个边上涂防水层。",
+        "expected": {
+          "sourceCase": "V26",
+          "action": "Mill cassette edge",
+          "accepted": [
+            "/observation/index.html#V26/47",
+            "/observation/index.html#V26/59"
+          ],
+          "events": [
+            {
+              "id": "E-41efbdf8732959",
+              "seconds": [
+                116.8,
+                119.72
+              ]
+            },
+            {
+              "id": "E-3d186864bead3e",
+              "seconds": [
+                170.44,
+                177.36
+              ]
+            }
+          ],
+          "must": "Use the same official board for the leading reply and card. It shows milling the edge of a timber cassette, while the available evidence cannot establish later waterproofing of that edge.",
+          "mustNot": "Do not infer that no waterproofing took place or speculate about the coating, its sequence, or the construction outcome.",
+          "searchScope": "The searchable action index, visual references, board titles, case notes, and action-pair labels did not establish waterproofing or a coating. The videos were not inspected frame by frame."
+        },
+        "entryLabelEnglish": "Find references for a design idea"
+      },
+      {
+        "id": "B-D02",
+        "surface": "design",
+        "page": "/ask/index.html",
+        "enterFrom": "/index.html",
+        "question": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+        "expected": {
+          "accepted": [],
+          "must": "State that the searchable material did not establish using a handheld metal detector to find hidden nails in a timber board and mark their locations.",
+          "mustNot": "Do not substitute ordinary nailing, drilling, sawing, or handheld-tool records, and do not claim every original video lacks this procedure or every timber board lacks hidden nails.",
+          "searchScope": "The searchable action index, visual references, board titles, case notes, and action-pair labels did not establish metal detection or concealed nails. The videos were not inspected frame by frame."
+        },
+        "entryLabelEnglish": "Find references for a design idea"
+      }
+    ],
+    "spatial": []
+  }
+}

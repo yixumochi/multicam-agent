@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MultiCam Assistant</title>
+  <link rel="stylesheet" href="../site-header.css?v=nav-groups-1">
+  <link rel="stylesheet" href="design-references.css?v=release-1">
+</head>
+<body class="site-page">
+  <header class="site-header">
+    <h1>MultiCam Assistant</h1>
+  </header>
+  <nav class="site-nav" aria-label="Pages">
+    <a href="../index.html">Research library</a>
+    <a href="../observation/index.html">Observation boards</a>
+  </nav>
+  <div class="assistant-layout">
+    <aside id="chat-history" class="chat-history" aria-labelledby="chat-history-title">
+      <nav class="assistant-workspaces" aria-label="Assistant workspaces">
+        <a href="./index.html">Find design references</a>
+        <a href="../spatial/compare.html">Compare assembly space</a>
+        <a href="../action-pair-summary/index.html">Compare names and turning</a>
+      </nav>
+      <details class="assistant-memory" open>
+        <summary>Conversation memory</summary>
+        <p id="assistant-memory-context" aria-live="polite"></p>
+        <p>History stays in this browser. New chats start with a separate conversation.</p>
+      </details>
+      <div class="chat-history-heading">
+        <h2 id="chat-history-title">Chat history</h2>
+        <a class="chat-new" href="/ask/index.html">New chat</a>
+      </div>
+      <p id="chat-history-status" role="status" hidden></p>
+      <ul id="chat-history-list"></ul>
+      <details id="chat-archive" class="chat-archive" hidden>
+        <summary>Archived chats</summary>
+        <ul id="chat-archive-list"></ul>
+      </details>
+    </aside>
+    <main class="design-page">
+      <h1>Find an assembly reference</h1>
+      <p class="design-intro">Describe a component, a joint, or an assembly problem.</p>
+      <form id="design-form" class="design-form">
+        <label>
+          <span id="design-input-label">Your question</span>
+          <textarea id="design-message" name="message" required placeholder="For example: Is there a case where a timber member is held steady while a tool is in use?"></textarea>
+        </label>
+        <div class="design-row">
+          <span class="design-note">Search cases, events, observation boards, and action pairs.</span>
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <div class="design-examples" aria-label="Example questions">
+        <button type="button" data-example="I am designing a timber joint. Is there a case where a timber member is held steady while a tool is in use?">Steady a timber member</button>
+        <button type="button" data-example="How have other teams lifted a panel and guided it into position?">Lift a panel</button>
+        <button type="button" data-example="Do the records include a section through a removable dovetail joint?">Find a joint section</button>
+      </div>
+      <div id="design-log" class="design-log" aria-live="polite"></div>
+    </main>
+  </div>
+  <script src="ask-history.js?v=release-1" type="module"></script>
+</body>
+</html>

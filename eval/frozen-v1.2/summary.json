@@ -1,0 +1,734 @@
+{
+  "formalSlots": 60,
+  "formalHttpPostsIncludingRetries": 61,
+  "firstResponses": 59,
+  "firstMissing": 1,
+  "retries": [
+    {
+      "id": "S01-A-1",
+      "outcome": "answered"
+    }
+  ],
+  "groups": {
+    "singleA": {
+      "object": {
+        "pass": 9,
+        "denominator": 15,
+        "missing": 1
+      },
+      "fact": {
+        "pass": 10,
+        "denominator": 18,
+        "missing": 1
+      },
+      "objectSubsetFact": {
+        "pass": 8,
+        "denominator": 15,
+        "missing": 1
+      },
+      "gapFact": {
+        "pass": 2,
+        "denominator": 3,
+        "missing": 0
+      },
+      "byDomain": {
+        "S": {
+          "object": {
+            "pass": 3,
+            "denominator": 5,
+            "missing": 1
+          },
+          "fact": {
+            "pass": 4,
+            "denominator": 6,
+            "missing": 1
+          }
+        },
+        "T": {
+          "object": {
+            "pass": 5,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 6,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "D": {
+          "object": {
+            "pass": 1,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "cost": {
+        "planned": 18,
+        "responded": 17,
+        "usageN": 17,
+        "meanTools": 0.82,
+        "meanInput": 1887.71,
+        "meanOutput": 238.76,
+        "meanCacheRead": 2477.18,
+        "meanCacheWrite": 0,
+        "meanMs": 7728.06,
+        "medianMs": 7100,
+        "compactionEvents": 0,
+        "expanded": 0
+      }
+    },
+    "singleB": {
+      "object": {
+        "pass": 10,
+        "denominator": 15,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 11,
+        "denominator": 18,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 9,
+        "denominator": 15,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 2,
+        "denominator": 3,
+        "missing": 0
+      },
+      "byDomain": {
+        "S": {
+          "object": {
+            "pass": 4,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 5,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "T": {
+          "object": {
+            "pass": 5,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 6,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "D": {
+          "object": {
+            "pass": 1,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "cost": {
+        "planned": 18,
+        "responded": 18,
+        "usageN": 18,
+        "meanTools": 0.83,
+        "meanInput": 2665.5,
+        "meanOutput": 265.17,
+        "meanCacheRead": 3328,
+        "meanCacheWrite": 0,
+        "meanMs": 9202.94,
+        "medianMs": 8959,
+        "compactionEvents": 0,
+        "expanded": 13
+      }
+    },
+    "multiB": {
+      "object": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 0,
+        "denominator": 0,
+        "missing": 0
+      },
+      "byDomain": {
+        "M": {
+          "object": {
+            "pass": 1,
+            "denominator": 6,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 1,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "direct": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "clarifications": 4,
+      "firstEstablished": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "firstComplete": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "conditional": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "establishedIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "cost": {
+        "planned": 12,
+        "responded": 12,
+        "usageN": 12,
+        "meanTools": 0.58,
+        "meanInput": 1673.92,
+        "meanOutput": 119.25,
+        "meanCacheRead": 4320,
+        "meanCacheWrite": 0,
+        "meanMs": 6526.92,
+        "medianMs": 5789.5,
+        "compactionEvents": 0,
+        "expanded": 7
+      }
+    },
+    "multiC": {
+      "object": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 0,
+        "denominator": 0,
+        "missing": 0
+      },
+      "byDomain": {
+        "M": {
+          "object": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "direct": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "clarifications": 5,
+      "firstEstablished": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "firstComplete": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "conditional": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "establishedIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "cost": {
+        "planned": 12,
+        "responded": 12,
+        "usageN": 12,
+        "meanTools": 0.5,
+        "meanInput": 1472.58,
+        "meanOutput": 108.42,
+        "meanCacheRead": 3936,
+        "meanCacheWrite": 0,
+        "meanMs": 6390.83,
+        "medianMs": 7110,
+        "compactionEvents": 0,
+        "expanded": 6
+      }
+    }
+  },
+  "sensitivity": {
+    "singleA": {
+      "object": {
+        "pass": 10,
+        "denominator": 15,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 11,
+        "denominator": 18,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 9,
+        "denominator": 15,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 2,
+        "denominator": 3,
+        "missing": 0
+      },
+      "byDomain": {
+        "S": {
+          "object": {
+            "pass": 4,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 5,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "T": {
+          "object": {
+            "pass": 5,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 6,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "D": {
+          "object": {
+            "pass": 1,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "cost": {
+        "planned": 18,
+        "responded": 18,
+        "usageN": 18,
+        "meanTools": 0.83,
+        "meanInput": 1966.28,
+        "meanOutput": 231.22,
+        "meanCacheRead": 2424.89,
+        "meanCacheWrite": 0,
+        "meanMs": 7850.22,
+        "medianMs": 7480.5,
+        "compactionEvents": 0,
+        "expanded": 0
+      }
+    },
+    "singleB": {
+      "object": {
+        "pass": 10,
+        "denominator": 15,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 11,
+        "denominator": 18,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 9,
+        "denominator": 15,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 2,
+        "denominator": 3,
+        "missing": 0
+      },
+      "byDomain": {
+        "S": {
+          "object": {
+            "pass": 4,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 5,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "T": {
+          "object": {
+            "pass": 5,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 6,
+            "denominator": 6,
+            "missing": 0
+          }
+        },
+        "D": {
+          "object": {
+            "pass": 1,
+            "denominator": 5,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "cost": {
+        "planned": 18,
+        "responded": 18,
+        "usageN": 18,
+        "meanTools": 0.83,
+        "meanInput": 2665.5,
+        "meanOutput": 265.17,
+        "meanCacheRead": 3328,
+        "meanCacheWrite": 0,
+        "meanMs": 9202.94,
+        "medianMs": 8959,
+        "compactionEvents": 0,
+        "expanded": 13
+      }
+    },
+    "multiB": {
+      "object": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 0,
+        "denominator": 0,
+        "missing": 0
+      },
+      "byDomain": {
+        "M": {
+          "object": {
+            "pass": 1,
+            "denominator": 6,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 1,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "direct": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "clarifications": 4,
+      "firstEstablished": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "firstComplete": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "conditional": {
+        "pass": 1,
+        "denominator": 6,
+        "missing": 0
+      },
+      "establishedIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "cost": {
+        "planned": 12,
+        "responded": 12,
+        "usageN": 12,
+        "meanTools": 0.58,
+        "meanInput": 1673.92,
+        "meanOutput": 119.25,
+        "meanCacheRead": 4320,
+        "meanCacheWrite": 0,
+        "meanMs": 6526.92,
+        "medianMs": 5789.5,
+        "compactionEvents": 0,
+        "expanded": 7
+      }
+    },
+    "multiC": {
+      "object": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "fact": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "objectSubsetFact": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "gapFact": {
+        "pass": 0,
+        "denominator": 0,
+        "missing": 0
+      },
+      "byDomain": {
+        "M": {
+          "object": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          },
+          "fact": {
+            "pass": 0,
+            "denominator": 6,
+            "missing": 0
+          }
+        }
+      },
+      "direct": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "clarifications": 5,
+      "firstEstablished": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "firstComplete": {
+        "pass": 6,
+        "denominator": 6,
+        "missing": 0
+      },
+      "conditional": {
+        "pass": 0,
+        "denominator": 6,
+        "missing": 0
+      },
+      "establishedIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "cost": {
+        "planned": 12,
+        "responded": 12,
+        "usageN": 12,
+        "meanTools": 0.5,
+        "meanInput": 1472.58,
+        "meanOutput": 108.42,
+        "meanCacheRead": 3936,
+        "meanCacheWrite": 0,
+        "meanMs": 6390.83,
+        "medianMs": 7110,
+        "compactionEvents": 0,
+        "expanded": 6
+      }
+    }
+  },
+  "pairedSingle": {
+    "objectHit": {
+      "both": [
+        "S02",
+        "S03",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "D16"
+      ],
+      "firstOnly": [
+        "S04"
+      ],
+      "secondOnly": [
+        "S05"
+      ],
+      "neither": [
+        "D13",
+        "D14",
+        "D15",
+        "D17"
+      ],
+      "missing": [
+        "S01"
+      ]
+    },
+    "evidencePass": {
+      "both": [
+        "S02",
+        "S03",
+        "S06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12"
+      ],
+      "firstOnly": [
+        "S04"
+      ],
+      "secondOnly": [
+        "S05"
+      ],
+      "neither": [
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "missing": [
+        "S01"
+      ]
+    }
+  },
+  "pairedFollowup": {
+    "objectHit": {
+      "both": [],
+      "firstOnly": [
+        "M01"
+      ],
+      "secondOnly": [],
+      "neither": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "missing": []
+    },
+    "evidencePass": {
+      "both": [],
+      "firstOnly": [
+        "M01"
+      ],
+      "secondOnly": [],
+      "neither": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "missing": []
+    },
+    "directFollowup": {
+      "both": [],
+      "firstOnly": [
+        "M01"
+      ],
+      "secondOnly": [],
+      "neither": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "missing": []
+    }
+  }
+}

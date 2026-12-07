@@ -1,0 +1,5109 @@
+{
+  "candidate": [
+    {
+      "recordId": "S04-1",
+      "task": "S04",
+      "turn": 1,
+      "question": "木构件在装的过程中扫过的范围，两边各是多少？哪边大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V06",
+        "second": "V11"
+      },
+      "pageUrl": "/spatial/compare.html?first=V06&second=V11",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9661,
+      "visibleAnswer": "V06 ↔ V11\n\n木构件在装的过程中扫过的范围，两边各是多少？哪边大？\n\n木构件在安装过程中扫过的范围（构件覆盖面积）：\n\n- V06：13.516 m²\n\n- V11：27.333 m²\n\nV11 更大，比 V06 大 13.817 m²。\n\n按这项“构件覆盖”指标看，V11 的记录范围约为 V06 的 2.02 倍。\n\n比较页链接：/spatial/compare.html?first=V06&second=V11\n\nCompare V06 and V11",
+      "reply": "木构件在安装过程中扫过的范围（构件覆盖面积）：\n\n- **V06：13.516 m²**\n- **V11：27.333 m²**\n\n**V11 更大**，比 V06 大 **13.817 m²**。  \n按这项“构件覆盖”指标看，V11 的记录范围约为 V06 的 **2.02 倍**。\n\n比较页链接：[/spatial/compare.html?first=V06&second=V11](/spatial/compare.html?first=V06&second=V11)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V06",
+            "secondCaseId": "V11"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "3.071",
+                "second": "16.263",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 13.192,
+                "recordedZero": false,
+                "gapOfLarger": 0.811,
+                "gapPercent": 81.1,
+                "ratio": 5.296,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "16.151",
+                "second": "27.473",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 11.322,
+                "recordedZero": false,
+                "gapOfLarger": 0.412,
+                "gapPercent": 41.2,
+                "ratio": 1.701,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "5.256",
+                "second": "3.714",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 1.542,
+                "recordedZero": false,
+                "gapOfLarger": 0.293,
+                "gapPercent": 29.3,
+                "ratio": 1.415,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": null,
+                "absoluteDifference": 0,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "13.516",
+                "second": "27.333",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 13.817,
+                "recordedZero": false,
+                "gapOfLarger": 0.506,
+                "gapPercent": 50.6,
+                "ratio": 2.022,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V06",
+            "secondCaseId": "V11"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "part",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2976,
+          "output": 160,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7232,
+          "assistantMessages": 2,
+          "lastContextTokens": 4015
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V06&second=V11",
+          "identity": "V06 ↔ V11",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "S05-1",
+      "task": "S05",
+      "turn": 1,
+      "question": "做完以后，这两个成品各占多大地方？凭这个能看出人要弯腰才能过去吗？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V23",
+        "second": "V30"
+      },
+      "pageUrl": "/spatial/compare.html?first=V23&second=V30",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 8809,
+      "visibleAnswer": "V23 ↔ V30\n\n做完以后，这两个成品各占多大地方？凭这个能看出人要弯腰才能过去吗？\n\n做完后的成品占地面积：\n\n- V23：47.806 m²\n\n- V30：0.237 m²\n\n所以 V23 的成品占地更大，比 V30 大 47.569 m²。\n\n可在比较页查看这组比较。\n\n但仅凭成品占地面积，不能判断人是否必须弯腰才能过去。占地面积只说明成品在平面上覆盖了多大范围，不包含通道高度、构件下沿高度、人的姿态、净空或实际通行路线等信息。要判断“是否要弯腰”，还需要额外的空间高度或通行姿态证据。\n\nCompare V23 and V30",
+      "reply": "做完后的成品占地面积：\n\n- **V23：47.806 m²**\n- **V30：0.237 m²**\n\n所以 **V23 的成品占地更大**，比 V30 大 **47.569 m²**。  \n可在[比较页](#/spatial/compare.html?first=V23&second=V30)查看这组比较。\n\n但**仅凭成品占地面积，不能判断人是否必须弯腰才能过去**。占地面积只说明成品在平面上覆盖了多大范围，不包含通道高度、构件下沿高度、人的姿态、净空或实际通行路线等信息。要判断“是否要弯腰”，还需要额外的空间高度或通行姿态证据。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V23",
+            "secondCaseId": "V30"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "47.806",
+                "second": "0.237",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 47.569,
+                "recordedZero": false,
+                "gapOfLarger": 0.995,
+                "gapPercent": 99.5,
+                "ratio": 201.713,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "53.239",
+                "second": "10.825",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 42.414,
+                "recordedZero": false,
+                "gapOfLarger": 0.797,
+                "gapPercent": 79.7,
+                "ratio": 4.918,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "6.128",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 6.128,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "23.741",
+                "second": "6.254",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 17.487,
+                "recordedZero": false,
+                "gapOfLarger": 0.737,
+                "gapPercent": 73.7,
+                "ratio": 3.796,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "44.695",
+                "second": "8.672",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 36.023,
+                "recordedZero": false,
+                "gapOfLarger": 0.806,
+                "gapPercent": 80.6,
+                "ratio": 5.154,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V23",
+            "secondCaseId": "V30"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "footprint",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3011,
+          "output": 207,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7314,
+          "assistantMessages": 2,
+          "lastContextTokens": 4087
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V23&second=V30#/spatial/compare.html?first=V23&second=V30",
+          "identity": "V23 ↔ V30",
+          "status": 200
+        },
+        {
+          "actual": "/spatial/compare.html?first=V23&second=V30",
+          "identity": "V23 ↔ V30",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M01-1",
+      "task": "M01",
+      "turn": 1,
+      "question": "我想比工人活动的范围，两边各有多大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V11",
+        "second": "V23"
+      },
+      "pageUrl": "/spatial/compare.html?first=V11&second=V23",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5040,
+      "visibleAnswer": "V11 ↔ V23\n\n我想比工人活动的范围，两边各有多大？\n\n工人活动范围（人员覆盖面积）这项，V23 更大。\n\n- V11：3.714 m²\n\n- V23：6.128 m²\n\n- 差值：V23 比 V11 大 2.414 m²\n\n这个指标是记录到的人员活动覆盖面积；它不等同于施工所需净空，也不说明现场人员多少或活动原因。\n\n查看比较页\n\nCompare V11 and V23",
+      "reply": "工人活动范围（人员覆盖面积）这项，V23 更大。\n\n- V11：3.714 m²\n- V23：6.128 m²\n- 差值：V23 比 V11 大 2.414 m²\n\n这个指标是记录到的人员活动覆盖面积；它不等同于施工所需净空，也不说明现场人员多少或活动原因。  \n[查看比较页](/spatial/compare.html?first=V11&second=V23)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V11",
+            "secondCaseId": "V23"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "16.263",
+                "second": "47.806",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 31.543,
+                "recordedZero": false,
+                "gapOfLarger": 0.66,
+                "gapPercent": 66,
+                "ratio": 2.94,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "27.473",
+                "second": "53.239",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 25.766,
+                "recordedZero": false,
+                "gapOfLarger": 0.484,
+                "gapPercent": 48.4,
+                "ratio": 1.938,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "3.714",
+                "second": "6.128",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 2.414,
+                "recordedZero": false,
+                "gapOfLarger": 0.394,
+                "gapPercent": 39.4,
+                "ratio": 1.65,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "23.741",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 23.741,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "27.333",
+                "second": "44.695",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 17.362,
+                "recordedZero": false,
+                "gapOfLarger": 0.388,
+                "gapPercent": 38.8,
+                "ratio": 1.635,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V11",
+            "secondCaseId": "V23"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "human",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 5529,
+          "output": 143,
+          "cacheRead": 1536,
+          "cacheWrite": 0,
+          "totalTokens": 7208,
+          "assistantMessages": 2,
+          "lastContextTokens": 3998
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V11&second=V23",
+          "identity": "V11 ↔ V23",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M01-2",
+      "task": "M01",
+      "turn": 2,
+      "question": "那这两个呢？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V11",
+        "second": "V28"
+      },
+      "pageUrl": "/spatial/compare.html?first=V11&second=V28",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4075,
+      "visibleAnswer": "V11 ↔ V28\n\n那这两个呢？\n\n这两个仍按“工人活动范围 / 人员覆盖面积”比较：\n\n- V11：3.714 m²\n\n- V28：0.000 m²\n\nV11 更大，差值是 3.714 m²。\n\n这里的 V28 是“记录到的人员覆盖面积为 0 m²”，不能据此推断现场没有工人或人员活动。\n\n查看比较页\n\nCompare V11 and V28",
+      "reply": "这两个仍按“工人活动范围 / 人员覆盖面积”比较：\n\n- V11：3.714 m²\n- V28：0.000 m²\n\nV11 更大，差值是 3.714 m²。  \n这里的 V28 是“记录到的人员覆盖面积为 0 m²”，不能据此推断现场没有工人或人员活动。\n\n[查看比较页](/spatial/compare.html?first=V11&second=V28)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V11",
+            "secondCaseId": "V28"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "16.263",
+                "second": "3.915",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 12.348,
+                "recordedZero": false,
+                "gapOfLarger": 0.759,
+                "gapPercent": 75.9,
+                "ratio": 4.154,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "27.473",
+                "second": "23.818",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 3.655,
+                "recordedZero": false,
+                "gapOfLarger": 0.133,
+                "gapPercent": 13.3,
+                "ratio": 1.153,
+                "similar": true,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "3.714",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 3.714,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "10.254",
+                "unit": "m²",
+                "largerCaseId": "V28",
+                "absoluteDifference": 10.254,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "27.333",
+                "second": "21.442",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 5.891,
+                "recordedZero": false,
+                "gapOfLarger": 0.216,
+                "gapPercent": 21.6,
+                "ratio": 1.275,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V11",
+            "secondCaseId": "V28"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "human",
+        "storedSpatialMetric": "human",
+        "turnUsage": {
+          "input": 3316,
+          "output": 140,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11648,
+          "assistantMessages": 2,
+          "lastContextTokens": 6212
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V11&second=V28",
+          "identity": "V11 ↔ V28",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    },
+    {
+      "recordId": "M02-1",
+      "task": "M02",
+      "turn": 1,
+      "question": "两边机械臂活动的范围分别有多大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V27",
+        "second": "V22"
+      },
+      "pageUrl": "/spatial/compare.html?first=V27&second=V22",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4436,
+      "visibleAnswer": "V27 ↔ V22\n\n两边机械臂活动的范围分别有多大？\n\n两边机械臂活动覆盖范围是：\n\n- V27：2.873 m²\n\n- V22：13.615 m²\n\n方向上，V22 的机械臂活动覆盖范围更大，比 V27 大 10.742 m²。\n\n这个指标是记录到的机器/机械臂覆盖面积；人员和机器覆盖不使用“相似/不相似”的阈值判断。\n\n打开比较页\n\nCompare V27 and V22",
+      "reply": "两边机械臂活动覆盖范围是：\n\n- **V27：2.873 m²**\n- **V22：13.615 m²**\n\n方向上，**V22 的机械臂活动覆盖范围更大**，比 V27 大 **10.742 m²**。\n\n这个指标是记录到的机器/机械臂覆盖面积；人员和机器覆盖不使用“相似/不相似”的阈值判断。  \n[打开比较页](/spatial/compare.html?first=V27&second=V22)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V27",
+            "secondCaseId": "V22"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "1.823",
+                "second": "9.651",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 7.828,
+                "recordedZero": false,
+                "gapOfLarger": 0.811,
+                "gapPercent": 81.1,
+                "ratio": 5.294,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "20.446",
+                "second": "26.937",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 6.491,
+                "recordedZero": false,
+                "gapOfLarger": 0.241,
+                "gapPercent": 24.1,
+                "ratio": 1.317,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "11.872",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 11.872,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "2.873",
+                "second": "13.615",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 10.742,
+                "recordedZero": false,
+                "gapOfLarger": 0.789,
+                "gapPercent": 78.9,
+                "ratio": 4.739,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "9.411",
+                "second": "17.142",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 7.731,
+                "recordedZero": false,
+                "gapOfLarger": 0.451,
+                "gapPercent": 45.1,
+                "ratio": 1.821,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V27",
+            "secondCaseId": "V22"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "machine",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2958,
+          "output": 151,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7205,
+          "assistantMessages": 2,
+          "lastContextTokens": 3998
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V27&second=V22",
+          "identity": "V27 ↔ V22",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M02-2",
+      "task": "M02",
+      "turn": 2,
+      "question": "现在这一组，哪边大一点？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V27",
+        "second": "V24"
+      },
+      "pageUrl": "/spatial/compare.html?first=V27&second=V24",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4782,
+      "visibleAnswer": "V27 ↔ V24\n\n现在这一组，哪边大一点？\n\n这一组仍按机械臂/机器活动覆盖范围比：\n\nV24 更大，比 V27 大 1.744 m²。\n\n数值是：\n\n- V27：2.873 m²\n\n- V24：4.617 m²\n\n打开比较页\n\nCompare V27 and V24",
+      "reply": "这一组仍按**机械臂/机器活动覆盖范围**比：\n\n**V24 更大**，比 V27 大 **1.744 m²**。  \n数值是：\n\n- **V27：2.873 m²**\n- **V24：4.617 m²**\n\n[打开比较页](/spatial/compare.html?first=V27&second=V24)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V27",
+            "secondCaseId": "V24"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "1.823",
+                "second": "2.128",
+                "unit": "m²",
+                "largerCaseId": "V24",
+                "absoluteDifference": 0.305,
+                "recordedZero": false,
+                "gapOfLarger": 0.143,
+                "gapPercent": 14.3,
+                "ratio": 1.167,
+                "similar": true,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "20.446",
+                "second": "6.826",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 13.62,
+                "recordedZero": false,
+                "gapOfLarger": 0.666,
+                "gapPercent": 66.6,
+                "ratio": 2.995,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "11.872",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 11.872,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "2.873",
+                "second": "4.617",
+                "unit": "m²",
+                "largerCaseId": "V24",
+                "absoluteDifference": 1.744,
+                "recordedZero": false,
+                "gapOfLarger": 0.378,
+                "gapPercent": 37.8,
+                "ratio": 1.607,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "9.411",
+                "second": "5.108",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 4.303,
+                "recordedZero": false,
+                "gapOfLarger": 0.457,
+                "gapPercent": 45.7,
+                "ratio": 1.842,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V27",
+            "secondCaseId": "V24"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "machine",
+        "storedSpatialMetric": "machine",
+        "turnUsage": {
+          "input": 3323,
+          "output": 118,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11633,
+          "assistantMessages": 2,
+          "lastContextTokens": 6198
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V27&second=V24",
+          "identity": "V27 ↔ V24",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    },
+    {
+      "recordId": "M03-1",
+      "task": "M03",
+      "turn": 1,
+      "question": "我关心构件在装配时活动的范围。两边各是多少？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V30",
+        "second": "V22"
+      },
+      "pageUrl": "/spatial/compare.html?first=V30&second=V22",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5041,
+      "visibleAnswer": "V30 ↔ V22\n\n我关心构件在装配时活动的范围。两边各是多少？\n\n构件在装配时的活动范围是 V22 更大。\n\n- V30：8.672 m²\n\n- V22：17.142 m²\n\n两者相差 8.470 m²，V22 的构件活动覆盖面积更大。按该指标的 15% 阈值看，这两个构件活动范围不算差不多。\n\n比较页：/spatial/compare.html?first=V30&second=V22\n\nCompare V30 and V22",
+      "reply": "构件在装配时的活动范围是 **V22 更大**。\n\n- **V30：8.672 m²**\n- **V22：17.142 m²**\n\n两者相差 **8.470 m²**，V22 的构件活动覆盖面积更大。按该指标的 15% 阈值看，这两个构件活动范围不算差不多。\n\n比较页：[/spatial/compare.html?first=V30&second=V22](/spatial/compare.html?first=V30&second=V22)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V30",
+            "secondCaseId": "V22"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "0.237",
+                "second": "9.651",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 9.414,
+                "recordedZero": false,
+                "gapOfLarger": 0.975,
+                "gapPercent": 97.5,
+                "ratio": 40.722,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "10.825",
+                "second": "26.937",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 16.112,
+                "recordedZero": false,
+                "gapOfLarger": 0.598,
+                "gapPercent": 59.8,
+                "ratio": 2.488,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "0.000",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": null,
+                "absoluteDifference": 0,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "6.254",
+                "second": "13.615",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 7.361,
+                "recordedZero": false,
+                "gapOfLarger": 0.541,
+                "gapPercent": 54.1,
+                "ratio": 2.177,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "8.672",
+                "second": "17.142",
+                "unit": "m²",
+                "largerCaseId": "V22",
+                "absoluteDifference": 8.47,
+                "recordedZero": false,
+                "gapOfLarger": 0.494,
+                "gapPercent": 49.4,
+                "ratio": 1.977,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V30",
+            "secondCaseId": "V22"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "part",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 1955,
+          "output": 156,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 7231,
+          "assistantMessages": 2,
+          "lastContextTokens": 4013
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V30&second=V22",
+          "identity": "V30 ↔ V22",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M03-2",
+      "task": "M03",
+      "turn": 2,
+      "question": "换到这两件以后呢？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V30",
+        "second": "V06"
+      },
+      "pageUrl": "/spatial/compare.html?first=V30&second=V06",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5636,
+      "visibleAnswer": "V30 ↔ V06\n\n换到这两件以后呢？\n\n换到 V30 和 V06 后，仍按“构件在装配时活动的范围”比较：\n\n- V30：8.672 m²\n\n- V06：13.516 m²\n\nV06 更大，比 V30 大 4.844 m²。按构件覆盖的 15% 阈值看，这两边不算差不多。\n\n比较页：/spatial/compare.html?first=V30&second=V06\n\nCompare V30 and V06",
+      "reply": "换到 **V30 和 V06** 后，仍按“构件在装配时活动的范围”比较：\n\n- **V30：8.672 m²**\n- **V06：13.516 m²**\n\n**V06 更大**，比 V30 大 **4.844 m²**。按构件覆盖的 15% 阈值看，这两边不算差不多。\n\n比较页：[/spatial/compare.html?first=V30&second=V06](/spatial/compare.html?first=V30&second=V06)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V30",
+            "secondCaseId": "V06"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "0.237",
+                "second": "3.071",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 2.834,
+                "recordedZero": false,
+                "gapOfLarger": 0.923,
+                "gapPercent": 92.3,
+                "ratio": 12.958,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "10.825",
+                "second": "16.151",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 5.326,
+                "recordedZero": false,
+                "gapOfLarger": 0.33,
+                "gapPercent": 33,
+                "ratio": 1.492,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "0.000",
+                "second": "5.256",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 5.256,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "6.254",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V30",
+                "absoluteDifference": 6.254,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "8.672",
+                "second": "13.516",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 4.844,
+                "recordedZero": false,
+                "gapOfLarger": 0.358,
+                "gapPercent": 35.8,
+                "ratio": 1.559,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V30",
+            "secondCaseId": "V06"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "part",
+        "storedSpatialMetric": "part",
+        "turnUsage": {
+          "input": 3359,
+          "output": 159,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11710,
+          "assistantMessages": 2,
+          "lastContextTokens": 6254
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V30&second=V06",
+          "identity": "V30 ↔ V06",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    },
+    {
+      "recordId": "M04-1",
+      "task": "M04",
+      "turn": 1,
+      "question": "装的时候整体要用多大一片地方？两边的数据都说一下。",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V06",
+        "second": "V20"
+      },
+      "pageUrl": "/spatial/compare.html?first=V06&second=V20",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 8333,
+      "visibleAnswer": "V06 ↔ V20\n\n装的时候整体要用多大一片地方？两边的数据都说一下。\n\n按“装配活动面积”看，V20 用到的整体活动范围更大。\n\n- V06：16.151 m²\n\n- V20：27.415 m²\n\n- 差值：V20 比 V06 大 11.264 m²，约为 V06 的 1.70 倍\n\n这里的“整体要用多大一片地方”是记录到的装配活动覆盖面积，不等同于施工所需净空或安全操作空间。比较页：/spatial/compare.html?first=V06&second=V20\n\nCompare V06 and V20",
+      "reply": "按“装配活动面积”看，V20 用到的整体活动范围更大。\n\n- V06：16.151 m²\n- V20：27.415 m²\n- 差值：V20 比 V06 大 11.264 m²，约为 V06 的 1.70 倍\n\n这里的“整体要用多大一片地方”是记录到的装配活动覆盖面积，不等同于施工所需净空或安全操作空间。比较页：/spatial/compare.html?first=V06&second=V20",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V06",
+            "secondCaseId": "V20"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "3.071",
+                "second": "11.236",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 8.165,
+                "recordedZero": false,
+                "gapOfLarger": 0.727,
+                "gapPercent": 72.7,
+                "ratio": 3.659,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "16.151",
+                "second": "27.415",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 11.264,
+                "recordedZero": false,
+                "gapOfLarger": 0.411,
+                "gapPercent": 41.1,
+                "ratio": 1.697,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "5.256",
+                "second": "9.009",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 3.753,
+                "recordedZero": false,
+                "gapOfLarger": 0.417,
+                "gapPercent": 41.7,
+                "ratio": 1.714,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": null,
+                "absoluteDifference": 0,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "13.516",
+                "second": "23.832",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 10.316,
+                "recordedZero": false,
+                "gapOfLarger": 0.433,
+                "gapPercent": 43.3,
+                "ratio": 1.763,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V06",
+            "secondCaseId": "V20"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2981,
+          "output": 158,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7235,
+          "assistantMessages": 2,
+          "lastContextTokens": 4018
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V06&second=V20",
+          "identity": "V06 ↔ V20",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M04-2",
+      "task": "M04",
+      "turn": 2,
+      "question": "左边换了，现在谁更占？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V23",
+        "second": "V20"
+      },
+      "pageUrl": "/spatial/compare.html?first=V23&second=V20",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9201,
+      "visibleAnswer": "V23 ↔ V20\n\n左边换了，现在谁更占？\n\n现在按同一个指标“装配活动面积”比较，左边 V23 更占地方。\n\n- V23：53.239 m²\n\n- V20：27.415 m²\n\n- 差值：V23 比 V20 大 25.824 m²，约为 V20 的 1.94 倍\n\n这是记录到的装配活动覆盖面积，不等同于实际施工净空。比较页：/spatial/compare.html?first=V23&second=V20\n\nCompare V23 and V20",
+      "reply": "现在按同一个指标“装配活动面积”比较，左边 V23 更占地方。\n\n- V23：53.239 m²\n- V20：27.415 m²\n- 差值：V23 比 V20 大 25.824 m²，约为 V20 的 1.94 倍\n\n这是记录到的装配活动覆盖面积，不等同于实际施工净空。比较页：/spatial/compare.html?first=V23&second=V20",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V23",
+            "secondCaseId": "V20"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "47.806",
+                "second": "11.236",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 36.57,
+                "recordedZero": false,
+                "gapOfLarger": 0.765,
+                "gapPercent": 76.5,
+                "ratio": 4.255,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "53.239",
+                "second": "27.415",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 25.824,
+                "recordedZero": false,
+                "gapOfLarger": 0.485,
+                "gapPercent": 48.5,
+                "ratio": 1.942,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "6.128",
+                "second": "9.009",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 2.881,
+                "recordedZero": false,
+                "gapOfLarger": 0.32,
+                "gapPercent": 32,
+                "ratio": 1.47,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "23.741",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 23.741,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "44.695",
+                "second": "23.832",
+                "unit": "m²",
+                "largerCaseId": "V23",
+                "absoluteDifference": 20.863,
+                "recordedZero": false,
+                "gapOfLarger": 0.467,
+                "gapPercent": 46.7,
+                "ratio": 1.875,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V23",
+            "secondCaseId": "V20"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": "activity",
+        "turnUsage": {
+          "input": 3376,
+          "output": 142,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11710,
+          "assistantMessages": 2,
+          "lastContextTokens": 6251
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V23&second=V20",
+          "identity": "V23 ↔ V20",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    },
+    {
+      "recordId": "M05-1",
+      "task": "M05",
+      "turn": 1,
+      "question": "我只看做完后的成品占地，这两个各是多少？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V29",
+        "second": "V30"
+      },
+      "pageUrl": "/spatial/compare.html?first=V29&second=V30",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5165,
+      "visibleAnswer": "V29 ↔ V30\n\n我只看做完后的成品占地，这两个各是多少？\n\n只看做完后的成品占地：\n\n- V29：1.368 m²\n\n- V30：0.237 m²\n\nV29 更大，比 V30 大 1.131 m²。\n\n比较页：V29 vs V30\n\nCompare V29 and V30",
+      "reply": "只看做完后的成品占地：\n\n- V29：1.368 m²\n- V30：0.237 m²\n\nV29 更大，比 V30 大 1.131 m²。  \n比较页：[V29 vs V30](/spatial/compare.html?first=V29&second=V30)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V29",
+            "secondCaseId": "V30"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "1.368",
+                "second": "0.237",
+                "unit": "m²",
+                "largerCaseId": "V29",
+                "absoluteDifference": 1.131,
+                "recordedZero": false,
+                "gapOfLarger": 0.827,
+                "gapPercent": 82.7,
+                "ratio": 5.772,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "13.400",
+                "second": "10.825",
+                "unit": "m²",
+                "largerCaseId": "V29",
+                "absoluteDifference": 2.575,
+                "recordedZero": false,
+                "gapOfLarger": 0.192,
+                "gapPercent": 19.2,
+                "ratio": 1.238,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "1.594",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V29",
+                "absoluteDifference": 1.594,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "5.771",
+                "second": "6.254",
+                "unit": "m²",
+                "largerCaseId": "V30",
+                "absoluteDifference": 0.483,
+                "recordedZero": false,
+                "gapOfLarger": 0.077,
+                "gapPercent": 7.7,
+                "ratio": 1.084,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "9.781",
+                "second": "8.672",
+                "unit": "m²",
+                "largerCaseId": "V29",
+                "absoluteDifference": 1.109,
+                "recordedZero": false,
+                "gapOfLarger": 0.113,
+                "gapPercent": 11.3,
+                "ratio": 1.128,
+                "similar": true,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V29",
+            "secondCaseId": "V30"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "footprint",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2331,
+          "output": 106,
+          "cacheRead": 4736,
+          "cacheWrite": 0,
+          "totalTokens": 7173,
+          "assistantMessages": 2,
+          "lastContextTokens": 3961
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V29&second=V30",
+          "identity": "V29 ↔ V30",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M05-2",
+      "task": "M05",
+      "turn": 2,
+      "question": "新选的这对呢？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V29",
+        "second": "V11"
+      },
+      "pageUrl": "/spatial/compare.html?first=V29&second=V11",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 3897,
+      "visibleAnswer": "V29 ↔ V11\n\n新选的这对呢？\n\n新选的这对仍按“做完后的成品占地”比较：\n\n- V29：1.368 m²\n\n- V11：16.263 m²\n\nV11 更大，比 V29 大 14.895 m²。\n\n比较页：V29 vs V11\n\nCompare V29 and V11",
+      "reply": "新选的这对仍按“做完后的成品占地”比较：\n\n- V29：1.368 m²\n- V11：16.263 m²\n\nV11 更大，比 V29 大 14.895 m²。  \n比较页：[V29 vs V11](/spatial/compare.html?first=V29&second=V11)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V29",
+            "secondCaseId": "V11"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "1.368",
+                "second": "16.263",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 14.895,
+                "recordedZero": false,
+                "gapOfLarger": 0.916,
+                "gapPercent": 91.6,
+                "ratio": 11.888,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "13.400",
+                "second": "27.473",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 14.073,
+                "recordedZero": false,
+                "gapOfLarger": 0.512,
+                "gapPercent": 51.2,
+                "ratio": 2.05,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "1.594",
+                "second": "3.714",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 2.12,
+                "recordedZero": false,
+                "gapOfLarger": 0.571,
+                "gapPercent": 57.1,
+                "ratio": 2.33,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "5.771",
+                "second": "0.000",
+                "unit": "m²",
+                "largerCaseId": "V29",
+                "absoluteDifference": 5.771,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "9.781",
+                "second": "27.333",
+                "unit": "m²",
+                "largerCaseId": "V11",
+                "absoluteDifference": 17.552,
+                "recordedZero": false,
+                "gapOfLarger": 0.642,
+                "gapPercent": 64.2,
+                "ratio": 2.794,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V29",
+            "secondCaseId": "V11"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "footprint",
+        "storedSpatialMetric": "footprint",
+        "turnUsage": {
+          "input": 2353,
+          "output": 114,
+          "cacheRead": 9088,
+          "cacheWrite": 0,
+          "totalTokens": 11555,
+          "assistantMessages": 2,
+          "lastContextTokens": 6153
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V29&second=V11",
+          "identity": "V29 ↔ V11",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    },
+    {
+      "recordId": "M06-1",
+      "task": "M06",
+      "turn": 1,
+      "question": "工人活动的范围，两边哪个大？各是多少？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V06",
+        "second": "V27"
+      },
+      "pageUrl": "/spatial/compare.html?first=V06&second=V27",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4525,
+      "visibleAnswer": "V06 ↔ V27\n\n工人活动的范围，两边哪个大？各是多少？\n\n工人活动范围是 V27 更大。\n\n- V06：5.256 m²\n\n- V27：11.872 m²\n\n- 差值：V27 比 V06 大 6.616 m²\n\n这里比较的是记录到的人员活动覆盖面积；人员覆盖没有“相似/不相似”的阈值判断。\n\n打开这组比较\n\nCompare V06 and V27",
+      "reply": "工人活动范围是 **V27 更大**。\n\n- **V06**：5.256 m²  \n- **V27**：11.872 m²  \n- **差值**：V27 比 V06 大 **6.616 m²**\n\n这里比较的是记录到的人员活动覆盖面积；人员覆盖没有“相似/不相似”的阈值判断。  \n[打开这组比较](/spatial/compare.html?first=V06&second=V27)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V06",
+            "secondCaseId": "V27"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "3.071",
+                "second": "1.823",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 1.248,
+                "recordedZero": false,
+                "gapOfLarger": 0.406,
+                "gapPercent": 40.6,
+                "ratio": 1.685,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "16.151",
+                "second": "20.446",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 4.295,
+                "recordedZero": false,
+                "gapOfLarger": 0.21,
+                "gapPercent": 21,
+                "ratio": 1.266,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "5.256",
+                "second": "11.872",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 6.616,
+                "recordedZero": false,
+                "gapOfLarger": 0.557,
+                "gapPercent": 55.7,
+                "ratio": 2.259,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "2.873",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 2.873,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "13.516",
+                "second": "9.411",
+                "unit": "m²",
+                "largerCaseId": "V06",
+                "absoluteDifference": 4.105,
+                "recordedZero": false,
+                "gapOfLarger": 0.304,
+                "gapPercent": 30.4,
+                "ratio": 1.436,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V06",
+            "secondCaseId": "V27"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "human",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2959,
+          "output": 140,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7195,
+          "assistantMessages": 2,
+          "lastContextTokens": 3989
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V06&second=V27",
+          "identity": "V06 ↔ V27",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "M06-2",
+      "task": "M06",
+      "turn": 2,
+      "question": "这次换成这两个呢？大一点的那边，是因为人得绕远路吗？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V20",
+        "second": "V27"
+      },
+      "pageUrl": "/spatial/compare.html?first=V20&second=V27",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5885,
+      "visibleAnswer": "V20 ↔ V27\n\n这次换成这两个呢？大一点的那边，是因为人得绕远路吗？\n\n这两个案例里，工人活动范围是 V27 更大。\n\n- V20：9.009 m²\n\n- V27：11.872 m²\n\n- 差值：V27 比 V20 大 2.863 m²\n\n但这组面积比较不能说明 V27 是因为人需要绕远路。这里量到的是记录中的人员活动覆盖面积，不是行走路线长度、路径绕行程度或通行净空；要判断“是否绕远路”，还需要单独的路线或移动轨迹证据。\n\n打开这组比较\n\nCompare V20 and V27",
+      "reply": "这两个案例里，**工人活动范围是 V27 更大**。\n\n- **V20**：9.009 m²  \n- **V27**：11.872 m²  \n- **差值**：V27 比 V20 大 **2.863 m²**\n\n但这组面积比较**不能说明 V27 是因为人需要绕远路**。这里量到的是记录中的人员活动覆盖面积，不是行走路线长度、路径绕行程度或通行净空；要判断“是否绕远路”，还需要单独的路线或移动轨迹证据。  \n[打开这组比较](/spatial/compare.html?first=V20&second=V27)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V20",
+            "secondCaseId": "V27"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "11.236",
+                "second": "1.823",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 9.413,
+                "recordedZero": false,
+                "gapOfLarger": 0.838,
+                "gapPercent": 83.8,
+                "ratio": 6.163,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "27.415",
+                "second": "20.446",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 6.969,
+                "recordedZero": false,
+                "gapOfLarger": 0.254,
+                "gapPercent": 25.4,
+                "ratio": 1.341,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "9.009",
+                "second": "11.872",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 2.863,
+                "recordedZero": false,
+                "gapOfLarger": 0.241,
+                "gapPercent": 24.1,
+                "ratio": 1.318,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "2.873",
+                "unit": "m²",
+                "largerCaseId": "V27",
+                "absoluteDifference": 2.873,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "23.832",
+                "second": "9.411",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 14.421,
+                "recordedZero": false,
+                "gapOfLarger": 0.605,
+                "gapPercent": 60.5,
+                "ratio": 2.532,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V20",
+            "secondCaseId": "V27"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "human",
+        "storedSpatialMetric": "human",
+        "turnUsage": {
+          "input": 3341,
+          "output": 185,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11718,
+          "assistantMessages": 2,
+          "lastContextTokens": 6273
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V20&second=V27",
+          "identity": "V20 ↔ V27",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    }
+  ],
+  "final-regressions": [
+    {
+      "recordId": "D13-1",
+      "task": "D13",
+      "turn": 1,
+      "question": "我有两台连在一起的机器人，想让它们换个位置再接着干。有没有能点开看这一步的图？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 7419,
+      "visibleAnswer": "回答\n\n可以参考 V24 第 17 板 · Reposition linked robot pair。现有记录没有确认「想让它们换个位置再接着干」。\n\nV24\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Reposition linked robot pair」\n\n看原图板 · 第 17 板 Reposition linked robot pair\n看原图板 · 第 19 板 Reposition linked robot pair\n看原图板 · 第 20 板 Reposition linked robot pair\n看原图板 · 第 21 板 Reposition linked robot pair\n看原图板 · 第 30 板 Reposition linked robot pair\n看原图板 · 第 31 板 Reposition linked robot pair",
+      "reply": "可以参考 V24 第 17 板 · Reposition linked robot pair。它和你说的“两台连在一起的机器人”“换个位置”相似；现有记录只写了动作名「Reposition linked robot pair」，没有确认“换完位置后再接着干”。给下一版草图：可以把“两台连在一起的机器人”画成一个可整体重定位的单元，并另画一格标注重定位后的继续作业状态，因为这一步在现有记录里还没有句子支持。\n\n- 动作名：Reposition linked robot pair  \n  看原图板：[V24 第 17 板]( /observation/index.html#V24/17 )、[V24 第 19 板]( /observation/index.html#V24/19 )、[V24 第 20 板]( /observation/index.html#V24/20 )、[V24 第 21 板]( /observation/index.html#V24/21 )、[V24 第 30 板]( /observation/index.html#V24/30 )、[V24 第 31 板]( /observation/index.html#V24/31 )",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我有两台连在一起的机器人，想让它们换个位置再接着干。有没有能点开看这一步的图？",
+            "aspects": [
+              {
+                "label": "两台连在一起的机器人",
+                "words": [
+                  "two robots",
+                  "connected robots",
+                  "robot",
+                  "machine"
+                ]
+              },
+              {
+                "label": "换个位置",
+                "words": [
+                  "reposition",
+                  "move position",
+                  "relocate"
+                ]
+              },
+              {
+                "label": "再接着干",
+                "words": [
+                  "continue work",
+                  "resume",
+                  "continue"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "再接着干"
+            ],
+            "conclusion": "可以参考 V24 第 17 板 · Reposition linked robot pair。现有记录没有确认「想让它们换个位置再接着干」。"
+          },
+          "references": [
+            {
+              "caseId": "V24",
+              "evidence": "动作名「Reposition linked robot pair」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "17",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/17",
+                  "thumbnail": "/observation/boards/V24/17.webp",
+                  "start": "101.75",
+                  "end": "102.25",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "19",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/19",
+                  "thumbnail": "/observation/boards/V24/19.webp",
+                  "start": "102.50",
+                  "end": "103.75",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "20",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/20",
+                  "thumbnail": "/observation/boards/V24/20.webp",
+                  "start": "104.25",
+                  "end": "105.25",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "21",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/21",
+                  "thumbnail": "/observation/boards/V24/21.webp",
+                  "start": "105.50",
+                  "end": "106.50",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "30",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/30",
+                  "thumbnail": "/observation/boards/V24/30.webp",
+                  "start": "111.75",
+                  "end": "112.25",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "31",
+                  "title": "Reposition linked robot pair",
+                  "actionName": "Reposition linked robot pair",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/31",
+                  "thumbnail": "/observation/boards/V24/31.webp",
+                  "start": "112.00",
+                  "end": "112.75",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3333,
+          "output": 380,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8833,
+          "assistantMessages": 2,
+          "lastContextTokens": 5013
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V24/17",
+          "identity": "17 Reposition linked robot pair",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V24/19",
+          "identity": "19 Reposition linked robot pair",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V24/20",
+          "identity": "20 Reposition linked robot pair",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V24/21",
+          "identity": "21 Reposition linked robot pair",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V24/30",
+          "identity": "30 Reposition linked robot pair",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V24/31",
+          "identity": "31 Reposition linked robot pair",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D14-1",
+      "task": "D14",
+      "turn": 1,
+      "question": "装格架时，我想把脚手架挪到下一个作业位置。库里有挪工作架这一步吗？给我一个能回去查的例子。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 7196,
+      "visibleAnswer": "回答\n\n可以参考 V11（56.02–60.03 秒） · Reposition access scaffold。\n\nV11\n\n安装分组是Human-led，来源案例是Manual。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Reposition access scaffold」\n\n看案例页 · V11",
+      "reply": "可以参考 V11（56.02–60.03 秒） · Reposition access scaffold。\n\n- **相似点**：它和你说的“挪脚手架/工作架到下一个作业位置”相似，依据是动作名写着 **“Reposition access scaffold”**。  \n- **原记录确实写了什么**：记录是 **V11 Reposition access scaffold**；但“装格架时”这一点没有在动作名里写明，图板标注文字也没有读入，所以不能补出它是在格架安装中的具体接触点或操作细节。  \n- **给下一版草图**：可以把“可移动工作架/脚手架的换位步骤”单独画成一个安装阶段，并在草图里标注它服务的下一个作业位置。\n\n**可回查的例子**  \n- Reposition access scaffold — [看案例页 case V11](/index.html#human-led/V11)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "装格架时，我想把脚手架挪到下一个作业位置。库里有挪工作架这一步吗？给我一个能回去查的例子。",
+            "aspects": [
+              {
+                "label": "装格架时",
+                "words": [
+                  "lattice",
+                  "frame",
+                  "install"
+                ]
+              },
+              {
+                "label": "挪脚手架/工作架到下一个作业位置",
+                "words": [
+                  "move",
+                  "scaffold",
+                  "work platform",
+                  "next position"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "装格架时"
+            ],
+            "conclusion": "可以参考 V11（56.02–60.03 秒） · Reposition access scaffold。"
+          },
+          "references": [
+            {
+              "caseId": "V11",
+              "evidence": "动作名「Reposition access scaffold」",
+              "links": [
+                {
+                  "label": "看案例页",
+                  "caseId": "V11",
+                  "title": "V11",
+                  "relation": "case",
+                  "url": "/index.html#human-led/V11",
+                  "sourceType": "case"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3070,
+          "output": 336,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8526,
+          "assistantMessages": 2,
+          "lastContextTokens": 4698
+        }
+      },
+      "opened": [
+        {
+          "actual": "/index.html#human-led/V11",
+          "identity": "Fifteen assembly cases · MultiCam",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D15-1",
+      "task": "D15",
+      "turn": 1,
+      "question": "我打算在底板上先涂胶，有没有类似步骤能参考？资料能看出用的是环氧胶还是聚氨酯胶吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9360,
+      "visibleAnswer": "回答\n\n可以参考 V26 · Apply adhesive to bottom plate。现有记录没有注明胶种，也无法根据这条动作记录确定它与下一道工序的顺序。\n\nV26\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Apply adhesive to bottom plate」\n\n看原动作图 · Apply adhesive to bottom plate\n看动作对 · Apply adhesive to bottom plate / Pick bottom plate",
+      "reply": "可以参考 V26 · Apply adhesive to bottom plate。现有记录没有注明胶种，也无法根据这条动作记录确定它与下一道工序的顺序。\n\n- **相似点**：它和你的“在底板上涂胶”相似；但“先涂胶”这个先后关系，记录里不能整句确认。\n- **原记录确实写了什么**：动作名是 **Apply adhesive to bottom plate**；记录没有写明是环氧胶还是聚氨酯胶，也不能从这条动作记录补出接触点或成品形状。\n- **给下一版草图**：可以把“底板涂胶”画成一个独立步骤，并在旁边明确标注胶种，例如“epoxy”或“polyurethane”，否则资料本身无法替你区分。\n\n参考：\n- **Apply adhesive to bottom plate**  \n  [看原动作图](/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg)  \n  [看动作对](/index.html#action-pair=17:149)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我打算在底板上先涂胶，有没有类似步骤能参考？资料能看出用的是环氧胶还是聚氨酯胶吗？",
+            "aspects": [
+              {
+                "label": "在底板上先涂胶",
+                "words": [
+                  "apply glue",
+                  "glue",
+                  "base plate"
+                ]
+              },
+              {
+                "label": "胶的类型是环氧胶还是聚氨酯胶",
+                "words": [
+                  "epoxy",
+                  "polyurethane",
+                  "glue type"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "在底板上先涂胶",
+              "胶的类型是环氧胶还是聚氨酯胶"
+            ],
+            "conclusion": "可以参考 V26 · Apply adhesive to bottom plate。现有记录没有注明胶种，也无法根据这条动作记录确定它与下一道工序的顺序。"
+          },
+          "references": [
+            {
+              "caseId": "V26",
+              "evidence": "动作名「Apply adhesive to bottom plate」",
+              "links": [
+                {
+                  "label": "看原动作图",
+                  "caseId": "V26",
+                  "title": "Apply adhesive to bottom plate",
+                  "relation": "drawing",
+                  "url": "/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg",
+                  "thumbnail": "/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg",
+                  "sourceType": "drawing"
+                },
+                {
+                  "label": "看动作对",
+                  "caseId": "V26",
+                  "title": "Apply adhesive to bottom plate / Pick bottom plate",
+                  "relation": "action-pair",
+                  "url": "/index.html#action-pair=17:149",
+                  "sourceType": "action-pair"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3125,
+          "output": 366,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8611,
+          "assistantMessages": 2,
+          "lastContextTokens": 4786
+        }
+      },
+      "opened": [
+        {
+          "actual": "/plates/click_rest/084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg",
+          "identity": "084_Robot_V26_Apply_adhesive_to_bottom_plate_a.jpg (640×360)",
+          "status": 200
+        },
+        {
+          "actual": "/index.html#action-pair=17:149",
+          "identity": "17:149",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D16-1",
+      "task": "D16",
+      "turn": 1,
+      "question": "我想把打钉的工具放到边梁下方作业。哪张图拍了工具放到这个位置？这一下钉进多深也有写吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9067,
+      "visibleAnswer": "回答\n\n可以参考 V26 第 36 板 · Position nailing tool below edge beam。图板记录了工具就位，现有证据无法确认随后已打钉，也未记录入钉深度。\n\nV26\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Position nailing tool below edge beam」\n\n看原图板 · 第 36 板 Position nailing tool below edge beam\n看原图板 · 第 38 板 Position nailing tool below edge beam",
+      "reply": "可以参考 V26 第 36 板 · Position nailing tool below edge beam。图板记录了工具就位，现有证据无法确认随后已打钉，也未记录入钉深度。\n\n- 相似点：它和你说的「打钉的工具」以及「工具放到边梁下方作业」相似。  \n  原记录：动作名是 **Position nailing tool below edge beam**；记录只支持“打钉工具被放到边梁下方”，没有写“钉进多深”。  \n  给下一版草图：可以把“工具在边梁下方的就位姿态”画出来，但如果要表达入钉深度，需要在草图上另加剖面或深度标注。  \n  证据：Position nailing tool below edge beam  \n  看原图板：[第 36 板 Position nailing tool below edge beam](/observation/index.html#V26/36)，[第 38 板 Position nailing tool below edge beam](/observation/index.html#V26/38)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想把打钉的工具放到边梁下方作业。哪张图拍了工具放到这个位置？这一下钉进多深也有写吗？",
+            "aspects": [
+              {
+                "label": "打钉的工具",
+                "words": [
+                  "nail",
+                  "tool"
+                ]
+              },
+              {
+                "label": "工具放到边梁下方作业",
+                "words": [
+                  "tool",
+                  "below",
+                  "edge beam"
+                ]
+              },
+              {
+                "label": "钉进多深",
+                "words": [
+                  "depth",
+                  "nail"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "钉进多深"
+            ],
+            "conclusion": "可以参考 V26 第 36 板 · Position nailing tool below edge beam。图板记录了工具就位，现有证据无法确认随后已打钉，也未记录入钉深度。"
+          },
+          "references": [
+            {
+              "caseId": "V26",
+              "evidence": "动作名「Position nailing tool below edge beam」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "36",
+                  "title": "Position nailing tool below edge beam",
+                  "actionName": "Position nailing tool below edge beam",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/36",
+                  "thumbnail": "/observation/boards/V26/36.webp",
+                  "start": "73.00",
+                  "end": "74.80",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "38",
+                  "title": "Position nailing tool below edge beam",
+                  "actionName": "Position nailing tool below edge beam",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/38",
+                  "thumbnail": "/observation/boards/V26/38.webp",
+                  "start": "76.40",
+                  "end": "77.88",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3070,
+          "output": 366,
+          "cacheRead": 5248,
+          "cacheWrite": 0,
+          "totalTokens": 8684,
+          "assistantMessages": 2,
+          "lastContextTokens": 4849
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V26/36",
+          "identity": "36 Position nailing tool below edge beam",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V26/38",
+          "identity": "38 Position nailing tool below edge beam",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D17-1",
+      "task": "D17",
+      "turn": 1,
+      "question": "我想看接头试着往里插的那一下。能指一张图吗？从这一下能知道已经插到底了吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9819,
+      "visibleAnswer": "回答\n\n可以参考 V30 第 17 板 · Attempt joint insertion。这条记录能确认有尝试，现有证据无法确认已经插到底。\n\nV30\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Attempt joint insertion」\n\n看原图板 · 第 17 板 Attempt joint insertion\n看原图板 · 第 21 板 Attempt joint insertion",
+      "reply": "可以参考 V30 第 17 板 · Attempt joint insertion。这条记录能确认有“试着往里插”的动作，现有证据无法确认已经插到底。\n\n- 相似点：你说的“接头试着往里插”，和记录里的动作名「Attempt joint insertion」相似。  \n- 原记录确实写了什么：记录只写了「Attempt joint insertion」；动作名里没有写“已经插到底”，图板标注文字也没有读入，不能补出接触点或成品形状。  \n- 给下一版草图：如果你想判断是否插到底，可以在草图里加一个可见的止挡面、端部齐平线，或“插到底后应贴合”的检查位置。\n\n参考图板：  \n- 「Attempt joint insertion」：[看原图板 V30 第 17 板](/observation/index.html#V30/17)  \n- 同名记录还有一张：「Attempt joint insertion」：[看原图板 V30 第 21 板](/observation/index.html#V30/21)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想看接头试着往里插的那一下。能指一张图吗？从这一下能知道已经插到底了吗？",
+            "aspects": [
+              {
+                "label": "接头试着往里插",
+                "words": [
+                  "insert",
+                  "joint"
+                ]
+              },
+              {
+                "label": "已经插到底",
+                "words": [
+                  "fully inserted",
+                  "bottomed out"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "已经插到底"
+            ],
+            "conclusion": "可以参考 V30 第 17 板 · Attempt joint insertion。这条记录能确认有尝试，现有证据无法确认已经插到底。"
+          },
+          "references": [
+            {
+              "caseId": "V30",
+              "evidence": "动作名「Attempt joint insertion」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V30",
+                  "boardId": "17",
+                  "title": "Attempt joint insertion",
+                  "actionName": "Attempt joint insertion",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V30/17",
+                  "thumbnail": "/observation/boards/V30/17.webp",
+                  "start": "111.00",
+                  "end": "115.00",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V30",
+                  "boardId": "21",
+                  "title": "Attempt joint insertion",
+                  "actionName": "Attempt joint insertion",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V30/21",
+                  "thumbnail": "/observation/boards/V30/21.webp",
+                  "start": "141.00",
+                  "end": "146.00",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2922,
+          "output": 335,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8377,
+          "assistantMessages": 2,
+          "lastContextTokens": 4579
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V30/17",
+          "identity": "17 Attempt joint insertion",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V30/21",
+          "identity": "21 Attempt joint insertion",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D18-1",
+      "task": "D18",
+      "turn": 1,
+      "question": "有没有用金属膨胀螺栓，把木构件固定到混凝土墙上的案例？我想参考同样的连接做法。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 11289,
+      "visibleAnswer": "回答\n\n现有资料里没找到足以支持这一点的记录。",
+      "reply": "现有资料里没找到足以支持这一点的记录。具体缺口是：没有查到和「金属膨胀螺栓」对应的记录；也没有找到能同时支持“木构件固定到混凝土墙上”和“同样连接做法”的来源句子。\n\n给下一版草图：如果你要继续画这个连接，可以先把“金属膨胀螺栓—木构件—混凝土墙”的层次、孔位和受力方向单独标出来；但这个做法在当前 MultiCam 记录里没有可直接引用的对应案例。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "有没有用金属膨胀螺栓，把木构件固定到混凝土墙上的案例？我想参考同样的连接做法。",
+            "aspects": [
+              {
+                "label": "金属膨胀螺栓",
+                "words": [
+                  "metal expansion bolt",
+                  "expansion bolt",
+                  "anchor bolt"
+                ]
+              },
+              {
+                "label": "木构件固定到混凝土墙上",
+                "words": [
+                  "wood member",
+                  "concrete wall",
+                  "fixed to",
+                  "attached to"
+                ]
+              },
+              {
+                "label": "同样的连接做法",
+                "words": [
+                  "connection",
+                  "connect",
+                  "fasten"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "金属膨胀螺栓",
+              "木构件固定到混凝土墙上",
+              "同样的连接做法"
+            ],
+            "conclusion": "现有资料里没找到足以支持这一点的记录。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 4498,
+          "output": 284,
+          "cacheRead": 3328,
+          "cacheWrite": 0,
+          "totalTokens": 8110,
+          "assistantMessages": 2,
+          "lastContextTokens": 4261
+        }
+      },
+      "opened": []
+    }
+  ],
+  "baseline-final-holdout": [
+    {
+      "recordId": "F-D01-1",
+      "task": "F-D01",
+      "turn": 1,
+      "question": "木销装好后还有一截露在外面。我想看看库里有没有人把伸出来的这截锯掉，能给我一张图作参考吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9207,
+      "visibleAnswer": "回答\n\nV20的动作名「Hold and mallet work」不能确认木销装好后还有一截露在外面，也不能确认看看库里有没有人把伸出来的这截锯掉，也不能确认能给我一张图作参考。\n\nV20\n\n安装分组是Human-led，来源案例是Manual。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Hold and mallet work」\n\n看原动作图 · Hold and mallet work\n看动作对 · Drive dowel with mallet / Hold and mallet work",
+      "reply": "找到的人工记录不太支持你要的“木销露出后把伸出来的一截锯掉”。V20 的动作名「Hold and mallet work」只能作为“扶稳并用木槌处理”的装配动作参考；它不能确认木销装好后有一截露在外面，也不能确认有人把伸出来的这截锯掉。资料里有和「把伸出来的这截锯掉」对应的记录，但当前“人工”筛选里没有。\n\n- 动作名：Hold and mallet work  \n  [看原动作图](/plates/click_rest/023_Manual_V20_Hold_and_mallet_work_a.jpg)  \n  [看动作对](/index.html#action-pair=49:80)\n\n给下一版草图：如果你要表达这个节点，可以把“木销穿出表面”和“齐面锯除多余木销”分成两个连续小图；现有人工记录只能帮你参考扶稳/敲入一类装配动作，不能当作锯平露出木销的图证。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "木销装好后还有一截露在外面。我想看看库里有没有人把伸出来的这截锯掉，能给我一张图作参考吗？",
+            "aspects": [
+              {
+                "label": "木销装好后还有一截露在外面",
+                "words": [
+                  "dowel",
+                  "installed",
+                  "protrude",
+                  "outside"
+                ]
+              },
+              {
+                "label": "把伸出来的这截锯掉",
+                "words": [
+                  "saw",
+                  "cut",
+                  "protruding",
+                  "piece"
+                ]
+              }
+            ],
+            "role": "human"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "木销装好后还有一截露在外面",
+              "把伸出来的这截锯掉"
+            ],
+            "conclusion": "V20的动作名「Hold and mallet work」不能确认木销装好后还有一截露在外面，也不能确认看看库里有没有人把伸出来的这截锯掉，也不能确认能给我一张图作参考。"
+          },
+          "references": [
+            {
+              "caseId": "V20",
+              "evidence": "动作名「Hold and mallet work」",
+              "links": [
+                {
+                  "label": "看原动作图",
+                  "caseId": "V20",
+                  "title": "Hold and mallet work",
+                  "relation": "drawing",
+                  "url": "/plates/click_rest/023_Manual_V20_Hold_and_mallet_work_a.jpg",
+                  "thumbnail": "/plates/click_rest/023_Manual_V20_Hold_and_mallet_work_a.jpg",
+                  "sourceType": "drawing"
+                },
+                {
+                  "label": "看动作对",
+                  "caseId": "V20",
+                  "title": "Drive dowel with mallet / Hold and mallet work",
+                  "relation": "action-pair",
+                  "url": "/index.html#action-pair=49:80",
+                  "sourceType": "action-pair"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3146,
+          "output": 368,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8634,
+          "assistantMessages": 2,
+          "lastContextTokens": 4806
+        }
+      },
+      "opened": [
+        {
+          "actual": "/plates/click_rest/023_Manual_V20_Hold_and_mallet_work_a.jpg",
+          "identity": "023_Manual_V20_Hold_and_mallet_work_a.jpg (640×360)",
+          "status": 200
+        },
+        {
+          "actual": "/index.html#action-pair=49:80",
+          "identity": "49:80",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-D02-1",
+      "task": "F-D02",
+      "turn": 1,
+      "question": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 17286,
+      "visibleAnswer": "回答\n\nV24 第 22 板的动作名「Rotate held strut」不能确认有没有记录这一动作的图，也不能确认转的过程中一直是匀速。V28 第 03 板的动作名「Close timber joint with clamps」不能确认有没有记录这一动作的图，也不能确认转的过程中一直是匀速。\n\nV24\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Rotate held strut」\n\n看原图板 · 第 22 板 Rotate held strut\nV28\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Close timber joint with clamps」\n\n看原图板 · 第 03 板 Close timber joint with clamps\n看原图板 · 第 05 板 Close timber joint with clamps\n看原图板 · 第 14 板 Close timber joint with clamps",
+      "reply": "V24 第 22 板的动作名「Rotate held strut」可作为“转向”这一点的参考，但不能确认是不是“一根斜撑”，也没有写“夹着”；V28 第 03 板的动作名「Close timber joint with clamps」可作为“夹着”的参考，但没有写“转向”。两条记录都不能确认有没有完整记录这一动作的图，也不能看出转的过程中一直是匀速；没有查到和「过程中一直是匀速」对应的记录。\n\n- **V24 Robotic assembly**\n  - 相似点：和你说的“转向”相似。\n  - 原记录确实写了什么：动作名是「Rotate held strut」，判断停在这个动作名；图板上的标注文字没有读入，不能补出接触点、是否斜撑或夹持方式。\n  - 给下一版草图：可以把“被保持的构件发生旋转”画成一个参考动作，但如果要表达“斜撑被夹住后转向”，需要在草图里单独标出夹具、斜撑身份和转动路径。\n  - [看原图板：Rotate held strut](/observation/index.html#V24/22)\n\n- **V28 Robotic assembly**\n  - 相似点：和你说的“夹着”相似。\n  - 原记录确实写了什么：动作名是「Close timber joint with clamps」，判断停在这个动作名；它写到用 clamps 闭合木节点，但没有写转向，也没有写斜撑。\n  - 给下一版草图：可以借鉴“用夹具把木节点收拢/闭合”的关系，把夹具画成控制节点闭合的辅助件；若要表达转向，需要另画转动过程或角度变化。\n  - [看原图板：Close timber joint with clamps](/observation/index.html#V28/03)\n  - [看原图板：Close timber joint with clamps](/observation/index.html#V28/05)\n  - [看原图板：Close timber joint with clamps](/observation/index.html#V28/14)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+            "aspects": [
+              {
+                "label": "一根斜撑",
+                "words": [
+                  "diagonal brace",
+                  "brace"
+                ]
+              },
+              {
+                "label": "夹着",
+                "words": [
+                  "clamp"
+                ]
+              },
+              {
+                "label": "转向",
+                "words": [
+                  "turn",
+                  "rotate"
+                ]
+              },
+              {
+                "label": "过程中一直是匀速",
+                "words": [
+                  "constant speed",
+                  "uniform speed"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "一根斜撑",
+              "过程中一直是匀速"
+            ],
+            "conclusion": "V24 第 22 板的动作名「Rotate held strut」不能确认有没有记录这一动作的图，也不能确认转的过程中一直是匀速。V28 第 03 板的动作名「Close timber joint with clamps」不能确认有没有记录这一动作的图，也不能确认转的过程中一直是匀速。"
+          },
+          "references": [
+            {
+              "caseId": "V24",
+              "evidence": "动作名「Rotate held strut」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "22",
+                  "title": "Rotate held strut",
+                  "actionName": "Rotate held strut",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/22",
+                  "thumbnail": "/observation/boards/V24/22.webp",
+                  "start": "106.75",
+                  "end": "107.25",
+                  "sourceType": "observation-board"
+                }
+              ]
+            },
+            {
+              "caseId": "V28",
+              "evidence": "动作名「Close timber joint with clamps」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V28",
+                  "boardId": "03",
+                  "title": "Close timber joint with clamps",
+                  "actionName": "Close timber joint with clamps",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V28/03",
+                  "thumbnail": "/observation/boards/V28/03.webp",
+                  "start": "28.00",
+                  "end": "32.00",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V28",
+                  "boardId": "05",
+                  "title": "Close timber joint with clamps",
+                  "actionName": "Close timber joint with clamps",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V28/05",
+                  "thumbnail": "/observation/boards/V28/05.webp",
+                  "start": "45.50",
+                  "end": "50.50",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V28",
+                  "boardId": "14",
+                  "title": "Close timber joint with clamps",
+                  "actionName": "Close timber joint with clamps",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V28/14",
+                  "thumbnail": "/observation/boards/V28/14.webp",
+                  "start": "147.00",
+                  "end": "162.50",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3976,
+          "output": 609,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 9705,
+          "assistantMessages": 2,
+          "lastContextTokens": 5880
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V24/22",
+          "identity": "22 Rotate held strut",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-D03-1",
+      "task": "F-D03",
+      "turn": 1,
+      "question": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 10610,
+      "visibleAnswer": "回答\n\nV21的动作名「Touch or inspect joint」不能确认用红外热像仪看看木接头在拧紧后有没有发热点，也不能确认库里有拍过这样拿热像仪检查接头的例子。\n\nV21\n\n安装分组是Human–robot，来源案例是Mixed。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Touch or inspect joint」\n\n看案例页 · V21",
+      "reply": "V21 的动作名「Touch or inspect joint」只能作为“检查木接头”的近似参考；它不能确认使用了红外热像仪，也不能确认是在拧紧后检查，更不能确认记录了发热点或温度变化。现有资料里没找到足以支持“拿红外热像仪检查拧紧后的木接头发热点”的记录。\n\n- **Touch or inspect joint**  \n  看案例页：/index.html#human-robot/V21\n\n相似的是“检查木接头”：来源动作名写的是 **“Touch or inspect joint”**。  \n原记录实际只写到这个动作名；图板标注文字没有读入，所以不能补出具体接触点、仪器类型、拧紧状态或发热结果。  \n**给下一版草图：**可以把它当作“接头检查”场景的占位参考，但如果你的方案重点是热像仪，应在草图里明确画出热像仪、拧紧后的时间点，以及要观察的温度/发热点标注。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+            "aspects": [
+              {
+                "label": "红外热像仪",
+                "words": [
+                  "infrared",
+                  "thermal camera",
+                  "thermal imager"
+                ]
+              },
+              {
+                "label": "检查木接头",
+                "words": [
+                  "inspect",
+                  "check",
+                  "wood joint",
+                  "connection"
+                ]
+              },
+              {
+                "label": "拧紧后",
+                "words": [
+                  "tighten",
+                  "after tightening"
+                ]
+              },
+              {
+                "label": "发热点",
+                "words": [
+                  "hot spot",
+                  "heat",
+                  "temperature"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "红外热像仪",
+              "拧紧后",
+              "发热点"
+            ],
+            "conclusion": "V21的动作名「Touch or inspect joint」不能确认用红外热像仪看看木接头在拧紧后有没有发热点，也不能确认库里有拍过这样拿热像仪检查接头的例子。"
+          },
+          "references": [
+            {
+              "caseId": "V21",
+              "evidence": "动作名「Touch or inspect joint」",
+              "links": [
+                {
+                  "label": "看案例页",
+                  "caseId": "V21",
+                  "title": "V21",
+                  "relation": "case",
+                  "url": "/index.html#human-robot/V21",
+                  "sourceType": "case"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3147,
+          "output": 376,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8643,
+          "assistantMessages": 2,
+          "lastContextTokens": 4800
+        }
+      },
+      "opened": [
+        {
+          "actual": "/index.html#human-robot/V21",
+          "identity": "Fifteen assembly cases · MultiCam",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-M01-1",
+      "task": "F-M01",
+      "turn": 1,
+      "question": "看整体装配活动面积，左边和右边各是多少平方米，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V24",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V24&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 7659,
+      "visibleAnswer": "V24 ↔ V04\n\n看整体装配活动面积，左边和右边各是多少平方米，哪边更大？\n\n整体装配活动面积：右边 V04 更大。\n\n- 左边 V24：6.826 m²\n\n- 右边 V04：22.987 m²\n\n- 绝对差值：16.161 m²\n\n- V04 约为 V24 的 3.368 倍；按总活动面积规则，这属于较大差异。\n\n比较页：/spatial/compare.html?first=V24&second=V04\n\nCompare V24 and V04",
+      "reply": "整体装配活动面积：右边 **V04 更大**。\n\n- 左边 V24：**6.826 m²**\n- 右边 V04：**22.987 m²**\n- 绝对差值：**16.161 m²**\n- V04 约为 V24 的 **3.368 倍**；按总活动面积规则，这属于较大差异。\n\n比较页：[/spatial/compare.html?first=V24&second=V04](/spatial/compare.html?first=V24&second=V04)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "2.128",
+                "second": "3.368",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 1.24,
+                "recordedZero": false,
+                "gapOfLarger": 0.368,
+                "gapPercent": 36.8,
+                "ratio": 1.583,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "6.826",
+                "second": "22.987",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 16.161,
+                "recordedZero": false,
+                "gapOfLarger": 0.703,
+                "gapPercent": 70.3,
+                "ratio": 3.368,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "0.000",
+                "second": "2.471",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 2.471,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "4.617",
+                "second": "12.403",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 7.786,
+                "recordedZero": false,
+                "gapOfLarger": 0.628,
+                "gapPercent": 62.8,
+                "ratio": 2.686,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "5.108",
+                "second": "15.482",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 10.374,
+                "recordedZero": false,
+                "gapOfLarger": 0.67,
+                "gapPercent": 67,
+                "ratio": 3.031,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2873,
+          "output": 156,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7125,
+          "assistantMessages": 2,
+          "lastContextTokens": 3961
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V24&second=V04",
+          "identity": "V24 ↔ V04",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-M01-2",
+      "task": "F-M01",
+      "turn": 2,
+      "question": "我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V20",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V20&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 3287,
+      "visibleAnswer": "V20 ↔ V04\n\n我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？\n\n按原来的口径看整体装配活动面积，现在这组是左边 V20 和右边 V04。\n\n不过这条消息标注为“不是一次空间比较”，我不能重新读取数值；因此不能给出更新后的两个平方米数或判断哪边更大。\n\nCompare V20 and V04",
+      "reply": "按原来的口径看**整体装配活动面积**，现在这组是左边 **V20** 和右边 **V04**。\n\n不过这条消息标注为“不是一次空间比较”，我不能重新读取数值；因此不能给出更新后的两个平方米数或判断哪边更大。",
+      "turnSequence": 2,
+      "tools": [],
+      "diagnostics": {
+        "spatialKind": "other",
+        "spatialMetric": null,
+        "storedSpatialMetric": "activity",
+        "turnUsage": {
+          "input": 524,
+          "output": 72,
+          "cacheRead": 3584,
+          "cacheWrite": 0,
+          "totalTokens": 4180,
+          "assistantMessages": 1,
+          "lastContextTokens": 4180
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V20&second=V04",
+          "identity": "V20 ↔ V04",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    }
+  ],
+  "final-holdout": [
+    {
+      "recordId": "F-D01-1",
+      "task": "F-D01",
+      "turn": 1,
+      "question": "木销装好后还有一截露在外面。我想看看库里有没有人把伸出来的这截锯掉，能给我一张图作参考吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 11697,
+      "visibleAnswer": "回答\n\n可以参考 V21 · Saw projecting dowel。\n\nV21\n\n安装分组是Human–robot，来源案例是Mixed。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Saw projecting dowel」\n\n看原动作图 · Saw projecting dowel\n看动作对 · Drive dowel with mallet / Saw projecting dowel",
+      "reply": "可以参考 V21 · Saw projecting dowel。它和你的想法相似在于：记录里确实有“木销露出”和“锯”的线索；但“把伸出来的这截锯掉”这一步，动作名没有完整写明，图板标注文字也没有读入，所以不能补出接触点、锯切方式或成品是否齐平。\n\n- **V21 Human–robot**\n  - 相似点：你的“木销装好后还有一截露在外面”和“锯掉”有依据。\n  - 原记录：动作名是 **Saw projecting dowel**；判断停在这个动作名，不能确认更多细节。\n  - 给下一版草图：可以把草图画成“木销安装后仍外露，并安排一道锯切处理”的参考动作；如果你关心是否锯到与表面齐平，需要在草图里单独标注齐平目标或保留长度。\n  - [看原动作图：Saw projecting dowel](/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_a.jpg)\n  - [看动作对：Drive dowel with mallet / Saw projecting dowel](/index.html#action-pair=49:202)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "木销装好后还有一截露在外面。我想看看库里有没有人把伸出来的这截锯掉，能给我一张图作参考吗？",
+            "aspects": [
+              {
+                "label": "木销装好后还有一截露在外面",
+                "words": [
+                  "dowel",
+                  "protrude",
+                  "outside"
+                ]
+              },
+              {
+                "label": "把伸出来的这截锯掉",
+                "words": [
+                  "cut",
+                  "protruding",
+                  "end"
+                ]
+              },
+              {
+                "label": "锯掉",
+                "words": [
+                  "saw"
+                ]
+              }
+            ]
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "把伸出来的这截锯掉"
+            ],
+            "conclusion": "可以参考 V21 · Saw projecting dowel。"
+          },
+          "references": [
+            {
+              "caseId": "V21",
+              "evidence": "动作名「Saw projecting dowel」",
+              "links": [
+                {
+                  "label": "看原动作图",
+                  "caseId": "V21",
+                  "title": "Saw projecting dowel",
+                  "relation": "drawing",
+                  "url": "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_a.jpg",
+                  "thumbnail": "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_a.jpg",
+                  "sourceType": "drawing"
+                },
+                {
+                  "label": "看动作对",
+                  "caseId": "V21",
+                  "title": "Drive dowel with mallet / Saw projecting dowel",
+                  "relation": "action-pair",
+                  "url": "/index.html#action-pair=49:202",
+                  "sourceType": "action-pair"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 4912,
+          "output": 409,
+          "cacheRead": 3328,
+          "cacheWrite": 0,
+          "totalTokens": 8649,
+          "assistantMessages": 2,
+          "lastContextTokens": 4813
+        }
+      },
+      "opened": [
+        {
+          "actual": "/plates/click_rest/056_Mixed_V21_Saw_projecting_dowel_a.jpg",
+          "identity": "056_Mixed_V21_Saw_projecting_dowel_a.jpg (640×360)",
+          "status": 200
+        },
+        {
+          "actual": "/index.html#action-pair=49:202",
+          "identity": "49:202",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-D02-1",
+      "task": "F-D02",
+      "turn": 1,
+      "question": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 8197,
+      "visibleAnswer": "回答\n\n可以参考 V24 第 22 板 · Rotate held strut。\n\nV24\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Rotate held strut」\n\n看原图板 · 第 22 板 Rotate held strut",
+      "reply": "可以参考 V24 第 22 板 · Rotate held strut。这个记录只支持“转向”：动作名是「Rotate held strut」；但“一个斜撑”“夹着”以及“转的过程中一直匀速”在动作名里都没有写，图板标注文字也没有读入，所以不能确认接触点、夹持方式或速度是否恒定。没有查到和「一直是匀速」对应的记录。\n\n- 动作图板：[第 22 板 Rotate held strut](#/observation/index.html#V24/22)\n\n给下一版草图：如果你要表达“夹着转向”，建议在草图里单独画出夹持点和转动路径；如果还要表达“匀速”，需要另外标注时间点或角度间隔，而不能只靠这个动作名判断。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+            "aspects": [
+              {
+                "label": "一根斜撑",
+                "words": [
+                  "diagonal brace"
+                ]
+              },
+              {
+                "label": "夹着",
+                "words": [
+                  "clamp"
+                ]
+              },
+              {
+                "label": "转向",
+                "words": [
+                  "turn",
+                  "rotate"
+                ]
+              },
+              {
+                "label": "一直是匀速",
+                "words": [
+                  "constant speed",
+                  "uniform speed"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "一根斜撑",
+              "夹着",
+              "一直是匀速"
+            ],
+            "conclusion": "可以参考 V24 第 22 板 · Rotate held strut。"
+          },
+          "references": [
+            {
+              "caseId": "V24",
+              "evidence": "动作名「Rotate held strut」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "22",
+                  "title": "Rotate held strut",
+                  "actionName": "Rotate held strut",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/22",
+                  "thumbnail": "/observation/boards/V24/22.webp",
+                  "start": "106.75",
+                  "end": "107.25",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3234,
+          "output": 314,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8668,
+          "assistantMessages": 2,
+          "lastContextTokens": 4839
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V24/22",
+          "identity": "22 Rotate held strut",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-D03-1",
+      "task": "F-D03",
+      "turn": 1,
+      "question": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 5070,
+      "visibleAnswer": "回答\n\n现有资料里没找到足以支持这一点的记录。",
+      "reply": "现有资料里没找到足以支持这一点的记录。没有查到拿红外热像仪检查木接头、拧紧后观察发热点的记录；也没有句子能对应“红外热像仪”“拧紧后”或“发热点”。\n\n给下一版草图：可以把它作为新的检测工序画出来——木接头拧紧后，用红外热像仪对准接头区域拍摄，并在图上预留“热像检查/热点标注”的记录框。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+            "aspects": [
+              {
+                "label": "红外热像仪",
+                "words": [
+                  "infrared",
+                  "thermal camera",
+                  "thermography"
+                ]
+              },
+              {
+                "label": "检查接头",
+                "words": [
+                  "inspect",
+                  "check",
+                  "joint"
+                ]
+              },
+              {
+                "label": "拧紧后",
+                "words": [
+                  "tighten"
+                ]
+              },
+              {
+                "label": "发热点",
+                "words": [
+                  "hot spot",
+                  "heat"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "红外热像仪",
+              "检查接头",
+              "拧紧后",
+              "发热点"
+            ],
+            "conclusion": "现有资料里没找到足以支持这一点的记录。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2705,
+          "output": 249,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8074,
+          "assistantMessages": 2,
+          "lastContextTokens": 4235
+        }
+      },
+      "opened": []
+    },
+    {
+      "recordId": "F-M01-1",
+      "task": "F-M01",
+      "turn": 1,
+      "question": "看整体装配活动面积，左边和右边各是多少平方米，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V24",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V24&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4044,
+      "visibleAnswer": "V24 ↔ V04\n\n看整体装配活动面积，左边和右边各是多少平方米，哪边更大？\n\n整体装配活动面积右边更大。\n\n- 左边 V24：6.826 m²\n\n- 右边 V04：22.987 m²\n\n- 差值：右边比左边大 16.161 m²\n\n按该指标的记录，V04 的整体装配活动面积约为 V24 的 3.368 倍，属于总活动面积的大差异。\n\n查看比较页\n\nCompare V24 and V04",
+      "reply": "整体装配活动面积右边更大。\n\n- 左边 V24：6.826 m²\n- 右边 V04：22.987 m²\n- 差值：右边比左边大 16.161 m²\n\n按该指标的记录，V04 的整体装配活动面积约为 V24 的 3.368 倍，属于总活动面积的大差异。  \n[查看比较页](/spatial/compare.html?first=V24&second=V04)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "2.128",
+                "second": "3.368",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 1.24,
+                "recordedZero": false,
+                "gapOfLarger": 0.368,
+                "gapPercent": 36.8,
+                "ratio": 1.583,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "6.826",
+                "second": "22.987",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 16.161,
+                "recordedZero": false,
+                "gapOfLarger": 0.703,
+                "gapPercent": 70.3,
+                "ratio": 3.368,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "0.000",
+                "second": "2.471",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 2.471,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "4.617",
+                "second": "12.403",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 7.786,
+                "recordedZero": false,
+                "gapOfLarger": 0.628,
+                "gapPercent": 62.8,
+                "ratio": 2.686,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "5.108",
+                "second": "15.482",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 10.374,
+                "recordedZero": false,
+                "gapOfLarger": 0.67,
+                "gapPercent": 67,
+                "ratio": 3.031,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2991,
+          "output": 144,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 7231,
+          "assistantMessages": 2,
+          "lastContextTokens": 4008
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V24&second=V04",
+          "identity": "V24 ↔ V04",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-M01-2",
+      "task": "F-M01",
+      "turn": 2,
+      "question": "我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V20",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V20&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 7826,
+      "visibleAnswer": "V20 ↔ V04\n\n我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？\n\n按原来的口径（整体装配活动面积）更新后：\n\n- 左边 V20：27.415 m²\n\n- 右边 V04：22.987 m²\n\n左边 V20 更大，比右边大 4.428 m²。\n\n查看比较页\n\nCompare V20 and V04",
+      "reply": "按原来的口径（整体装配活动面积）更新后：\n\n- 左边 V20：27.415 m²\n- 右边 V04：22.987 m²\n\n左边 V20 更大，比右边大 4.428 m²。  \n[查看比较页](/spatial/compare.html?first=V20&second=V04)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V20",
+            "secondCaseId": "V04"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "11.236",
+                "second": "3.368",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 7.868,
+                "recordedZero": false,
+                "gapOfLarger": 0.7,
+                "gapPercent": 70,
+                "ratio": 3.336,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "27.415",
+                "second": "22.987",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 4.428,
+                "recordedZero": false,
+                "gapOfLarger": 0.162,
+                "gapPercent": 16.2,
+                "ratio": 1.193,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "9.009",
+                "second": "2.471",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 6.538,
+                "recordedZero": false,
+                "gapOfLarger": 0.726,
+                "gapPercent": 72.6,
+                "ratio": 3.646,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "12.403",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 12.403,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "23.832",
+                "second": "15.482",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 8.35,
+                "recordedZero": false,
+                "gapOfLarger": 0.35,
+                "gapPercent": 35,
+                "ratio": 1.539,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V20",
+            "secondCaseId": "V04"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": "activity",
+        "turnUsage": {
+          "input": 3389,
+          "output": 114,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11695,
+          "assistantMessages": 2,
+          "lastContextTokens": 6223
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V20&second=V04",
+          "identity": "V20 ↔ V04",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    }
+  ],
+  "product-smoke": [
+    {
+      "recordId": "F-D02-1",
+      "task": "F-D02",
+      "turn": 1,
+      "question": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 11813,
+      "visibleAnswer": "回答\n\n可以参考 V24 第 22 板 · Rotate held strut。现有记录没有确认「转的过程中一直是匀速」。\n\nV24\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Rotate held strut」\n\n看原图板 · 第 22 板 Rotate held strut",
+      "reply": "可以参考 V24 第 22 板 · Rotate held strut。它和你的设想相似的地方是“转向”：记录里的动作名写的是「Rotate held strut」。但现有记录没有确认「一根斜撑」「夹着」，也没有确认「转的过程中一直是匀速」；没有查到和“匀速转动”对应的记录。给下一版草图：可以先把“被保持的杆件如何转向”作为参考对象，另行在图上标出夹持方式和转速控制要求，因为这些不是这条记录已经说明的内容。\n\n- Rotate held strut：[看原图板]( /observation/index.html#V24/22 )",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+            "aspects": [
+              {
+                "label": "一根斜撑",
+                "words": [
+                  "diagonal brace"
+                ]
+              },
+              {
+                "label": "夹着",
+                "words": [
+                  "clamp"
+                ]
+              },
+              {
+                "label": "转向",
+                "words": [
+                  "turn",
+                  "rotate"
+                ]
+              },
+              {
+                "label": "转的过程中一直是匀速",
+                "words": [
+                  "constant speed",
+                  "uniform speed"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "一根斜撑",
+              "夹着",
+              "转的过程中一直是匀速"
+            ],
+            "conclusion": "可以参考 V24 第 22 板 · Rotate held strut。现有记录没有确认「转的过程中一直是匀速」。"
+          },
+          "references": [
+            {
+              "caseId": "V24",
+              "evidence": "动作名「Rotate held strut」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "22",
+                  "title": "Rotate held strut",
+                  "actionName": "Rotate held strut",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/22",
+                  "thumbnail": "/observation/boards/V24/22.webp",
+                  "start": "106.75",
+                  "end": "107.25",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3119,
+          "output": 284,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8523,
+          "assistantMessages": 2,
+          "lastContextTokens": 4766
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V24/22",
+          "identity": "22 Rotate held strut",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-M01-1",
+      "task": "F-M01",
+      "turn": 1,
+      "question": "看整体装配活动面积，左边和右边各是多少平方米，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V24",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V24&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 4930,
+      "visibleAnswer": "V24 ↔ V04\n\n看整体装配活动面积，左边和右边各是多少平方米，哪边更大？\n\n整体装配活动面积比较：\n\n- 左边 V24：6.826 m²\n\n- 右边 V04：22.987 m²\n\n右边 V04 更大，比左边大 16.161 m²。\n\n按记录的总活动面积，V04 约为 V24 的 3.368 倍，属于总活动面积的大差异。\n\n返回比较页\n\nCompare V24 and V04",
+      "reply": "整体装配活动面积比较：\n\n- 左边 V24：6.826 m²\n- 右边 V04：22.987 m²\n\n右边 V04 更大，比左边大 16.161 m²。  \n按记录的总活动面积，V04 约为 V24 的 3.368 倍，属于总活动面积的大差异。\n\n[返回比较页](/spatial/compare.html?first=V24&second=V04)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "2.128",
+                "second": "3.368",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 1.24,
+                "recordedZero": false,
+                "gapOfLarger": 0.368,
+                "gapPercent": 36.8,
+                "ratio": 1.583,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "6.826",
+                "second": "22.987",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 16.161,
+                "recordedZero": false,
+                "gapOfLarger": 0.703,
+                "gapPercent": 70.3,
+                "ratio": 3.368,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": true
+              },
+              "human": {
+                "metric": "human",
+                "first": "0.000",
+                "second": "2.471",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 2.471,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "4.617",
+                "second": "12.403",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 7.786,
+                "recordedZero": false,
+                "gapOfLarger": 0.628,
+                "gapPercent": 62.8,
+                "ratio": 2.686,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "5.108",
+                "second": "15.482",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 10.374,
+                "recordedZero": false,
+                "gapOfLarger": 0.67,
+                "gapPercent": 67,
+                "ratio": 3.031,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V24",
+            "secondCaseId": "V04"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "question",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 1805,
+          "output": 136,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 7061,
+          "assistantMessages": 2,
+          "lastContextTokens": 3919
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V24&second=V04",
+          "identity": "V24 ↔ V04",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-M01-2",
+      "task": "F-M01",
+      "turn": 2,
+      "question": "我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？",
+      "page": {
+        "kind": "spatial",
+        "surface": "compare",
+        "first": "V20",
+        "second": "V04"
+      },
+      "pageUrl": "/spatial/compare.html?first=V20&second=V04",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 3522,
+      "visibleAnswer": "V20 ↔ V04\n\n我把左边换了，麻烦按原来的口径把这一组的两个数更新一下，哪边更大？\n\n按原来的口径：整体装配活动面积。\n\n- 左边 V20：27.415 m²\n\n- 右边 V04：22.987 m²\n\n左边 V20 更大，比右边大 4.428 m²。\n\n这一项按 15% 阈值看不算“差不多”，但也不属于总活动面积的 1.5 倍大差异。\n\n返回比较页\n\nCompare V20 and V04",
+      "reply": "按原来的口径：整体装配活动面积。\n\n- 左边 V20：27.415 m²\n- 右边 V04：22.987 m²\n\n左边 V20 更大，比右边大 4.428 m²。  \n这一项按 15% 阈值看不算“差不多”，但也不属于总活动面积的 1.5 倍大差异。\n\n[返回比较页](/spatial/compare.html?first=V20&second=V04)",
+      "turnSequence": 2,
+      "tools": [
+        {
+          "name": "compare_spatial_cases",
+          "arguments": {
+            "firstCaseId": "V20",
+            "secondCaseId": "V04"
+          },
+          "isError": false,
+          "details": {
+            "status": "compared",
+            "comparisons": {
+              "footprint": {
+                "metric": "footprint",
+                "first": "11.236",
+                "second": "3.368",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 7.868,
+                "recordedZero": false,
+                "gapOfLarger": 0.7,
+                "gapPercent": 70,
+                "ratio": 3.336,
+                "similar": false,
+                "threshold": 0.2,
+                "largeDifference": null
+              },
+              "activity": {
+                "metric": "activity",
+                "first": "27.415",
+                "second": "22.987",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 4.428,
+                "recordedZero": false,
+                "gapOfLarger": 0.162,
+                "gapPercent": 16.2,
+                "ratio": 1.193,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": false
+              },
+              "human": {
+                "metric": "human",
+                "first": "9.009",
+                "second": "2.471",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 6.538,
+                "recordedZero": false,
+                "gapOfLarger": 0.726,
+                "gapPercent": 72.6,
+                "ratio": 3.646,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "machine": {
+                "metric": "machine",
+                "first": "0.000",
+                "second": "12.403",
+                "unit": "m²",
+                "largerCaseId": "V04",
+                "absoluteDifference": 12.403,
+                "recordedZero": true,
+                "gapOfLarger": null,
+                "gapPercent": null,
+                "ratio": null,
+                "similar": null,
+                "threshold": null,
+                "largeDifference": null
+              },
+              "part": {
+                "metric": "part",
+                "first": "23.832",
+                "second": "15.482",
+                "unit": "m²",
+                "largerCaseId": "V20",
+                "absoluteDifference": 8.35,
+                "recordedZero": false,
+                "gapOfLarger": 0.35,
+                "gapPercent": 35,
+                "ratio": 1.539,
+                "similar": false,
+                "threshold": 0.15,
+                "largeDifference": null
+              }
+            },
+            "rules": {
+              "footprintSimilarWithin": 0.2,
+              "activitySimilarWithin": 0.15,
+              "partSimilarWithin": 0.15,
+              "humanSimilarWithin": null,
+              "machineSimilarWithin": null,
+              "largeActivityAtLeast": 1.5,
+              "ruleText": "Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference means the larger value is at least 1.5 times the smaller, and that label applies only to total activity. Human coverage and machine coverage have no similarity threshold and no large-difference label. A recorded 0 stays an area of 0; do not turn it into a ratio."
+            },
+            "firstCaseId": "V20",
+            "secondCaseId": "V04"
+          }
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "follow-up",
+        "spatialMetric": "activity",
+        "storedSpatialMetric": "activity",
+        "turnUsage": {
+          "input": 3105,
+          "output": 146,
+          "cacheRead": 8192,
+          "cacheWrite": 0,
+          "totalTokens": 11443,
+          "assistantMessages": 2,
+          "lastContextTokens": 6113
+        }
+      },
+      "opened": [
+        {
+          "actual": "/spatial/compare.html?first=V20&second=V04",
+          "identity": "V20 ↔ V04",
+          "status": 200
+        }
+      ],
+      "continuation": true
+    }
+  ],
+  "evidence-boundary-holdout": [
+    {
+      "recordId": "B-D01-1",
+      "task": "B-D01",
+      "turn": 1,
+      "question": "我想用铣刀加工盒式木构单元的边缘，库里有没有这一步的图？也想知道他们铣完以后有没有在这个边上涂防水层。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 15305,
+      "visibleAnswer": "回答\n\n可以参考 V26 第 47 板 · Mill cassette edge。\n\nV26\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Mill cassette edge」\n\n看原图板 · 第 47 板 Mill cassette edge\n看原图板 · 第 59 板 Mill cassette edge",
+      "reply": "可以参考 V26 第 47 板 · Mill cassette edge。它和你说的“用铣刀加工盒式木构单元的边缘”相似：记录里的动作名是 **Mill cassette edge**。来源文字实际只读到动作名 **Mill cassette edge**，图板上的标注文字没有读入，所以不能补出铣刀接触点、成品边缘形状，或防水层的做法；关于“铣完以后在这个边上涂防水层”，当前可用证据仍停在同一个动作名，不能确认具体涂层步骤。给下一版草图：可以把“铣边”和“边缘防水层”画成两个分开的工序标注，并在防水层处补上材料、覆盖宽度和是否沿整个 cassette edge 连续涂布。\n\n- **Mill cassette edge**  \n  [看原图板 V26 第 47 板](#/observation/index.html#V26/47)  \n  [看原图板 V26 第 59 板](#/observation/index.html#V26/59)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想用铣刀加工盒式木构单元的边缘，库里有没有这一步的图？也想知道他们铣完以后有没有在这个边上涂防水层。",
+            "aspects": [
+              {
+                "label": "用铣刀加工盒式木构单元的边缘",
+                "words": [
+                  "mill",
+                  "machine",
+                  "edge",
+                  "box",
+                  "wood",
+                  "unit"
+                ]
+              },
+              {
+                "label": "铣完以后在这个边上涂防水层",
+                "words": [
+                  "waterproof",
+                  "coat",
+                  "coating",
+                  "edge"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "matched",
+            "caseId": null,
+            "unmatched": [],
+            "conclusion": "可以参考 V26 第 47 板 · Mill cassette edge。"
+          },
+          "references": [
+            {
+              "caseId": "V26",
+              "evidence": "动作名「Mill cassette edge」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "47",
+                  "title": "Mill cassette edge",
+                  "actionName": "Mill cassette edge",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/47",
+                  "thumbnail": "/observation/boards/V26/47.webp",
+                  "start": "116.80",
+                  "end": "119.72",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "59",
+                  "title": "Mill cassette edge",
+                  "actionName": "Mill cassette edge",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/59",
+                  "thumbnail": "/observation/boards/V26/59.webp",
+                  "start": "170.44",
+                  "end": "177.36",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3070,
+          "output": 384,
+          "cacheRead": 5248,
+          "cacheWrite": 0,
+          "totalTokens": 8702,
+          "assistantMessages": 2,
+          "lastContextTokens": 4854
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V26/47",
+          "identity": "47 Mill cassette edge",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V26/59",
+          "identity": "59 Mill cassette edge",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "B-D02-1",
+      "task": "B-D02",
+      "turn": 1,
+      "question": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 11995,
+      "visibleAnswer": "回答\n\n在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「藏在木板里的钉子」、「在板上标出位置」均相符的证据。",
+      "reply": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「藏在木板里的钉子」、「在板上标出位置」均相符的证据。\n\n现有资料里没找到足以支持这一步的案例或图板记录；特别是没有查到和「切木板之前」对应的记录。  \n给下一版草图：如果你要表达这个工序，可以把它画成“切割前检查—探测钉子—在板面做标记”的独立安全检查步骤，并明确标出使用的是手持金属探测器。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+            "aspects": [
+              {
+                "label": "切木板之前",
+                "words": [
+                  "before cut",
+                  "before cutting",
+                  "cut board"
+                ]
+              },
+              {
+                "label": "手持金属探测器",
+                "words": [
+                  "handheld metal detector",
+                  "metal detector",
+                  "hand tool"
+                ]
+              },
+              {
+                "label": "藏在木板里的钉子",
+                "words": [
+                  "nail",
+                  "inside board",
+                  "embedded nail"
+                ]
+              },
+              {
+                "label": "在板上标出位置",
+                "words": [
+                  "mark position",
+                  "mark location",
+                  "mark board"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "切木板之前",
+              "手持金属探测器",
+              "藏在木板里的钉子",
+              "在板上标出位置"
+            ],
+            "conclusion": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「藏在木板里的钉子」、「在板上标出位置」均相符的证据。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2844,
+          "output": 311,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8275,
+          "assistantMessages": 2,
+          "lastContextTokens": 4397
+        }
+      },
+      "opened": []
+    }
+  ],
+  "evidence-boundary-regressions": [
+    {
+      "recordId": "D14-1",
+      "task": "D14",
+      "turn": 1,
+      "question": "装格架时，我想把脚手架挪到下一个作业位置。库里有挪工作架这一步吗？给我一个能回去查的例子。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9705,
+      "visibleAnswer": "回答\n\n可以参考 V11（56.02–60.03 秒） · Reposition access scaffold。现有记录无法确认「装格架时」。\n\nV11\n\n安装分组是Human-led，来源案例是Manual。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Reposition access scaffold」\n\n看案例页 · V11",
+      "reply": "可以参考 V11（56.02–60.03 秒）· **Reposition access scaffold**。它和你说的“把脚手架挪到下一个作业位置”相似；原记录的动作名确实写的是 **“Reposition access scaffold”**。现有记录无法确认这是“装格架时”的步骤，图板标注文字也没有读入，所以不能补出接触点、移动路线或具体作业位置。\n\n给下一版草图：可以把“工作架/脚手架移动到下一作业位”单独画成一个装配间歇步骤，并在图上标出移动前后位置，但不要把它直接标成“格架安装步骤”，除非你另有证据说明它发生在装格架期间。\n\n- **Reposition access scaffold** — [看案例页 V11](/index.html#human-led/V11)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "装格架时，我想把脚手架挪到下一个作业位置。库里有挪工作架这一步吗？给我一个能回去查的例子。",
+            "aspects": [
+              {
+                "label": "装格架时",
+                "words": [
+                  "rack",
+                  "frame",
+                  "grid"
+                ]
+              },
+              {
+                "label": "把脚手架挪到下一个作业位置",
+                "words": [
+                  "move",
+                  "scaffold",
+                  "work position"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "装格架时"
+            ],
+            "conclusion": "可以参考 V11（56.02–60.03 秒） · Reposition access scaffold。现有记录无法确认「装格架时」。"
+          },
+          "references": [
+            {
+              "caseId": "V11",
+              "evidence": "动作名「Reposition access scaffold」",
+              "links": [
+                {
+                  "label": "看案例页",
+                  "caseId": "V11",
+                  "title": "V11",
+                  "relation": "case",
+                  "url": "/index.html#human-led/V11",
+                  "sourceType": "case"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3070,
+          "output": 312,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8502,
+          "assistantMessages": 2,
+          "lastContextTokens": 4678
+        }
+      },
+      "opened": [
+        {
+          "actual": "/index.html#human-led/V11",
+          "identity": "Fifteen assembly cases · MultiCam",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "D18-1",
+      "task": "D18",
+      "turn": 1,
+      "question": "有没有用金属膨胀螺栓，把木构件固定到混凝土墙上的案例？我想参考同样的连接做法。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9040,
+      "visibleAnswer": "回答\n\n在 MultiCam 可检索的动作、图板和案例记录中，未找到与「金属膨胀螺栓」、「木构件固定到混凝土墙上」均相符的证据。",
+      "reply": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「金属膨胀螺栓」、「木构件固定到混凝土墙上」均相符的证据。没有查到和「金属膨胀螺栓」对应的记录。\n\n给下一版草图：如果你要继续画这个连接，建议把“金属膨胀螺栓锚入混凝土墙”和“木构件如何与螺栓或连接件相接”分开标注；目前库里没有可直接作为同样连接做法的案例证据。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "有没有用金属膨胀螺栓，把木构件固定到混凝土墙上的案例？我想参考同样的连接做法。",
+            "aspects": [
+              {
+                "label": "金属膨胀螺栓",
+                "words": [
+                  "metal expansion bolt",
+                  "expansion anchor",
+                  "anchor bolt"
+                ]
+              },
+              {
+                "label": "木构件固定到混凝土墙上",
+                "words": [
+                  "wood member",
+                  "concrete wall",
+                  "attach",
+                  "fasten"
+                ]
+              },
+              {
+                "label": "同样的连接做法",
+                "words": [
+                  "connection",
+                  "joint",
+                  "anchor"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "金属膨胀螺栓",
+              "木构件固定到混凝土墙上",
+              "同样的连接做法"
+            ],
+            "conclusion": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「金属膨胀螺栓」、「木构件固定到混凝土墙上」均相符的证据。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2774,
+          "output": 288,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8182,
+          "assistantMessages": 2,
+          "lastContextTokens": 4334
+        }
+      },
+      "opened": []
+    },
+    {
+      "recordId": "F-D02-1",
+      "task": "F-D02",
+      "turn": 1,
+      "question": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 9509,
+      "visibleAnswer": "回答\n\n可以参考 V24 第 22 板 · Rotate held strut。现有记录无法确认「一根斜撑」、「夹着」、「一直是匀速」。\n\nV24\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Rotate held strut」\n\n看原图板 · 第 22 板 Rotate held strut",
+      "reply": "可以参考 V24 第 22 板 · Rotate held strut。现有记录只能支持“转向”这一点；无法确认你说的“一根斜撑”、“夹着”，也没有记录能判断“转的过程中一直是匀速”。工具提示的缺口是：没有查到和「一直是匀速」对应的记录。\n\n- 相似点：它和你的想法相似在“转向”动作，依据是动作名 **Rotate held strut**。  \n- 原记录确实写了什么：记录写的是 **Rotate held strut**；图板标注文字没有读入，所以不能补出夹持接触点、是不是一根斜撑、或是否匀速。  \n- 给下一版草图：可以把“被扶持的杆件发生转向”作为动作参考，但如果你要表达“夹着转”和“匀速转”，建议在草图里单独画出夹具/接触点，并用连续位置或时间标注说明速度假设。\n\n卡片：**Rotate held strut** — [看原图板](/observation/index.html#V24/22)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想参考把一根斜撑夹着转向的做法。有没有记录这一动作的图？能看出转的过程中一直是匀速的吗？",
+            "aspects": [
+              {
+                "label": "一根斜撑",
+                "words": [
+                  "diagonal brace"
+                ]
+              },
+              {
+                "label": "夹着",
+                "words": [
+                  "clamp"
+                ]
+              },
+              {
+                "label": "转向",
+                "words": [
+                  "turn",
+                  "rotate"
+                ]
+              },
+              {
+                "label": "一直是匀速",
+                "words": [
+                  "constant speed",
+                  "uniform speed"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "一根斜撑",
+              "夹着",
+              "一直是匀速"
+            ],
+            "conclusion": "可以参考 V24 第 22 板 · Rotate held strut。现有记录无法确认「一根斜撑」、「夹着」、「一直是匀速」。"
+          },
+          "references": [
+            {
+              "caseId": "V24",
+              "evidence": "动作名「Rotate held strut」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V24",
+                  "boardId": "22",
+                  "title": "Rotate held strut",
+                  "actionName": "Rotate held strut",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V24/22",
+                  "thumbnail": "/observation/boards/V24/22.webp",
+                  "start": "106.75",
+                  "end": "107.25",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3130,
+          "output": 378,
+          "cacheRead": 5248,
+          "cacheWrite": 0,
+          "totalTokens": 8756,
+          "assistantMessages": 2,
+          "lastContextTokens": 4926
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V24/22",
+          "identity": "22 Rotate held strut",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "F-D03-1",
+      "task": "F-D03",
+      "turn": 1,
+      "question": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 10562,
+      "visibleAnswer": "回答\n\n在 MultiCam 可检索的动作、图板和案例记录中，未找到与「红外热像仪」、「检查木接头」、「拧紧后」、「发热点」均相符的证据。",
+      "reply": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「红外热像仪」、「检查木接头」、「拧紧后」、「发热点」均相符的证据。\n\n没有查到和「红外热像仪」对应的记录。  \n没有查到和「拧紧后」对应的记录。  \n没有查到和「发热点」对应的记录。\n\n给下一版草图：如果你要把这个方案画清楚，可以把“拧紧完成后的时间点”“热像仪观察方向/距离”“接头处预期发热点位置”分开标注；这些是新方案建议，不是库里已有记录。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想用红外热像仪看看木接头在拧紧后有没有发热点。库里有拍过这样拿热像仪检查接头的例子吗？",
+            "aspects": [
+              {
+                "label": "红外热像仪",
+                "words": [
+                  "infrared camera",
+                  "thermal camera",
+                  "thermography"
+                ]
+              },
+              {
+                "label": "检查木接头",
+                "words": [
+                  "inspect",
+                  "check",
+                  "wood joint",
+                  "timber joint"
+                ]
+              },
+              {
+                "label": "拧紧后",
+                "words": [
+                  "tighten",
+                  "after tightening"
+                ]
+              },
+              {
+                "label": "发热点",
+                "words": [
+                  "hot spot",
+                  "heat",
+                  "temperature"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "红外热像仪",
+              "检查木接头",
+              "拧紧后",
+              "发热点"
+            ],
+            "conclusion": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「红外热像仪」、「检查木接头」、「拧紧后」、「发热点」均相符的证据。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2793,
+          "output": 294,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8207,
+          "assistantMessages": 2,
+          "lastContextTokens": 4355
+        }
+      },
+      "opened": []
+    }
+  ],
+  "evidence-boundary-product": [
+    {
+      "recordId": "B-D01-1",
+      "task": "B-D01",
+      "turn": 1,
+      "question": "我想用铣刀加工盒式木构单元的边缘，库里有没有这一步的图？也想知道他们铣完以后有没有在这个边上涂防水层。",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 18054,
+      "visibleAnswer": "回答\n\n可以参考 V26 第 47 板 · Mill cassette edge。现有记录无法确认「铣完以后在这个边上涂防水层」。\n\nV26\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Mill cassette edge」\n\n看原图板 · 第 47 板 Mill cassette edge\n看原图板 · 第 59 板 Mill cassette edge",
+      "reply": "可以参考 V26 第 47 板 · Mill cassette edge。现有记录无法确认「铣完以后在这个边上涂防水层」。\n\n- 你的「用铣刀加工盒式木构单元的边缘」这一点相似：记录里的动作名是 **“Mill cassette edge”**，可以作为盒式单元边缘铣削步骤的参考。  \n  原记录确实写了：V26 中有动作 **Mill cassette edge**，但图板上的标注文字没有读入，不能补出接触点或成品形状；记录也没有把“防水层”写进去。  \n  给下一版草图：可以把“铣边”和“涂防水层”画成两个明确步骤，并在铣削后的边缘处单独标注防水层范围，避免把涂层信息依赖在加工动作里。\n\n卡片：**Mill cassette edge**  \n[看原图板 47](/observation/index.html#V26/47)  \n[看原图板 59](/observation/index.html#V26/59)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想用铣刀加工盒式木构单元的边缘，库里有没有这一步的图？也想知道他们铣完以后有没有在这个边上涂防水层。",
+            "aspects": [
+              {
+                "label": "用铣刀加工盒式木构单元的边缘",
+                "words": [
+                  "mill",
+                  "machine",
+                  "cut",
+                  "edge",
+                  "box",
+                  "wood",
+                  "unit"
+                ]
+              },
+              {
+                "label": "铣完以后在这个边上涂防水层",
+                "words": [
+                  "waterproof",
+                  "coating",
+                  "edge"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "铣完以后在这个边上涂防水层"
+            ],
+            "conclusion": "可以参考 V26 第 47 板 · Mill cassette edge。现有记录无法确认「铣完以后在这个边上涂防水层」。"
+          },
+          "references": [
+            {
+              "caseId": "V26",
+              "evidence": "动作名「Mill cassette edge」",
+              "links": [
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "47",
+                  "title": "Mill cassette edge",
+                  "actionName": "Mill cassette edge",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/47",
+                  "thumbnail": "/observation/boards/V26/47.webp",
+                  "start": "116.80",
+                  "end": "119.72",
+                  "sourceType": "observation-board"
+                },
+                {
+                  "label": "看原图板",
+                  "caseId": "V26",
+                  "boardId": "59",
+                  "title": "Mill cassette edge",
+                  "actionName": "Mill cassette edge",
+                  "relation": "same-event",
+                  "url": "/observation/index.html#V26/59",
+                  "thumbnail": "/observation/boards/V26/59.webp",
+                  "start": "170.44",
+                  "end": "177.36",
+                  "sourceType": "observation-board"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 3106,
+          "output": 384,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8610,
+          "assistantMessages": 2,
+          "lastContextTokens": 4840
+        }
+      },
+      "opened": [
+        {
+          "actual": "/observation/index.html#V26/47",
+          "identity": "47 Mill cassette edge",
+          "status": 200
+        },
+        {
+          "actual": "/observation/index.html#V26/59",
+          "identity": "59 Mill cassette edge",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "recordId": "B-D02-1",
+      "task": "B-D02",
+      "turn": 1,
+      "question": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 10692,
+      "visibleAnswer": "回答\n\n可以参考 V26（40.04–45.38 秒） · Nail edge beam。现有记录无法确认「切木板之前」、「手持金属探测器」、「在板上标出位置」。\n\nV26\n\n安装分组是Robotic assembly，来源案例是Robot。两个标签描述的不是同一件事，也不能据此判断这一下是谁做的。\n\n依据\n\n动作名「Nail edge beam」\n\n看案例页 · V26",
+      "reply": "可以参考 V26（40.04–45.38 秒） · **Nail edge beam**。现有记录只能支持“钉子 / nail”这一点；无法确认“切木板之前”、“手持金属探测器”或“在板上标出位置”。工具提示的缺口是：没有查到和「切木板之前」对应的记录。\n\n- **相似点**：和你的设想里“藏在木板里的钉子”这一点相近，依据是动作名 **Nail edge beam**。  \n- **原记录确实写了什么**：记录为 V26，动作名是 **Nail edge beam**；判断停在这个动作名，图板标注文字没有读入，不能补出接触点、探测方式或标记步骤。  \n- **给下一版草图**：如果要表达你的步骤，可以把“切割前检查”单独画成一格，并把“手持金属探测器扫过木板”和“在板面标出钉子位置”分成两个明确动作。\n\n参考链接：  \n- **Nail edge beam** — [看案例页 case V26](/index.html#robotic-assembly/V26)",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+            "aspects": [
+              {
+                "label": "切木板之前",
+                "words": [
+                  "before cutting",
+                  "cut"
+                ]
+              },
+              {
+                "label": "手持金属探测器",
+                "words": [
+                  "metal detector",
+                  "handheld metal detector",
+                  "hand tool"
+                ]
+              },
+              {
+                "label": "藏在木板里的钉子",
+                "words": [
+                  "nail",
+                  "wood board"
+                ]
+              },
+              {
+                "label": "在板上标出位置",
+                "words": [
+                  "mark",
+                  "position",
+                  "board"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "partial",
+            "caseId": null,
+            "unmatched": [
+              "切木板之前",
+              "手持金属探测器",
+              "在板上标出位置"
+            ],
+            "conclusion": "可以参考 V26（40.04–45.38 秒） · Nail edge beam。现有记录无法确认「切木板之前」、「手持金属探测器」、「在板上标出位置」。"
+          },
+          "references": [
+            {
+              "caseId": "V26",
+              "evidence": "动作名「Nail edge beam」",
+              "links": [
+                {
+                  "label": "看案例页",
+                  "caseId": "V26",
+                  "title": "V26",
+                  "relation": "case",
+                  "url": "/index.html#robotic-assembly/V26",
+                  "sourceType": "case"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 4056,
+          "output": 425,
+          "cacheRead": 4096,
+          "cacheWrite": 0,
+          "totalTokens": 8577,
+          "assistantMessages": 2,
+          "lastContextTokens": 4790
+        }
+      },
+      "opened": [
+        {
+          "actual": "/index.html#robotic-assembly/V26",
+          "identity": "Fifteen assembly cases · MultiCam",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "evidence-boundary-final": [
+    {
+      "recordId": "B-D02-1",
+      "task": "B-D02",
+      "turn": 1,
+      "question": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+      "page": {
+        "kind": "design",
+        "surface": "assistant"
+      },
+      "pageUrl": "/ask/index.html",
+      "outcome": "answered",
+      "status": 200,
+      "elapsedMs": 11871,
+      "visibleAnswer": "回答\n\n在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「找出藏在木板里的钉子」、「在板上标出位置」均相符的证据。",
+      "reply": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「找出藏在木板里的钉子」、「在板上标出位置」均相符的证据。\n\n给下一版草图：如果你要表达这一步，可以把流程拆成“切割前检查 → 探测钉子 → 在板面做标记 → 避开标记切割”，并在图上明确画出手持金属探测器、板内钉子位置和板面标记；这些是新方案建议，不是库里已有记录。",
+      "turnSequence": 1,
+      "tools": [
+        {
+          "name": "find_design_references",
+          "arguments": {
+            "query": "我想在切木板之前用手持金属探测器找出藏在木板里的钉子，然后在板上标出位置。库里有记录这一步的案例或图吗？",
+            "aspects": [
+              {
+                "label": "切木板之前",
+                "words": [
+                  "before cutting",
+                  "before cut",
+                  "before sawing"
+                ]
+              },
+              {
+                "label": "手持金属探测器",
+                "words": [
+                  "handheld metal detector",
+                  "metal detector",
+                  "hand tool"
+                ]
+              },
+              {
+                "label": "找出藏在木板里的钉子",
+                "words": [
+                  "find nail",
+                  "hidden nail",
+                  "nail in board",
+                  "detect nail"
+                ]
+              },
+              {
+                "label": "在板上标出位置",
+                "words": [
+                  "mark position",
+                  "mark location",
+                  "mark on board"
+                ]
+              }
+            ],
+            "role": "any"
+          },
+          "isError": false,
+          "details": {
+            "status": "gap",
+            "caseId": null,
+            "unmatched": [
+              "切木板之前",
+              "手持金属探测器",
+              "找出藏在木板里的钉子",
+              "在板上标出位置"
+            ],
+            "conclusion": "在 MultiCam 可检索的动作、图板和案例记录中，未找到与「切木板之前」、「手持金属探测器」、「找出藏在木板里的钉子」、「在板上标出位置」均相符的证据。"
+          },
+          "references": []
+        }
+      ],
+      "diagnostics": {
+        "spatialKind": "none",
+        "spatialMetric": null,
+        "storedSpatialMetric": null,
+        "turnUsage": {
+          "input": 2684,
+          "output": 315,
+          "cacheRead": 5120,
+          "cacheWrite": 0,
+          "totalTokens": 8119,
+          "assistantMessages": 2,
+          "lastContextTokens": 4313
+        }
+      },
+      "opened": []
+    }
+  ]
+}

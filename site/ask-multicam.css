@@ -1,0 +1,164 @@
+.ask-multicam {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 30;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  pointer-events: none;
+}
+.ask-multicam > * { pointer-events: auto; }
+.ask-multicam.is-open {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(400px, 100vw);
+  align-items: stretch;
+}
+.ask-multicam-body {
+  min-height: 0;
+  padding: 14px;
+  border: 1px solid var(--site-line, #c9d4c6);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(28, 42, 32, 0.16);
+}
+.ask-multicam-body[hidden] { display: none !important; }
+.ask-multicam.is-open .ask-multicam-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  border-radius: 0;
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 0;
+  box-shadow: -12px 0 28px rgba(28, 42, 32, 0.16);
+}
+.ask-multicam-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.ask-multicam-bar h2 { margin: 0; font-size: 16px; }
+.ask-multicam-toggle,
+.ask-multicam-close,
+.ask-multicam button[type="submit"] {
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid #a9bfaf;
+  border-radius: 4px;
+  background: var(--green, #d7efb0);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.ask-multicam-close { background: #fff; }
+.ask-multicam button:disabled { background: #eef2eb; color: var(--muted, #4d5b50); cursor: default; }
+.ask-multicam .assistant-page { margin: 0 0 10px; color: var(--muted, #4d5b50); font-size: 13px; }
+.ask-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+.ask-suggestions:empty { display: none; }
+.ask-suggestions button,
+.ask-suggestions a {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #a9bfaf;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ask-suggestions button:disabled,
+.ask-suggestions a.is-disabled {
+  background: #eef2eb;
+  color: var(--muted, #4d5b50);
+  cursor: default;
+  pointer-events: none;
+}
+.ask-multicam label { display: grid; gap: 4px; font-size: 13px; font-weight: 650; }
+.ask-multicam textarea {
+  width: 100%;
+  min-height: 72px;
+  padding: 7px 10px;
+  border: 1px solid #a9bfaf;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+}
+.ask-multicam button[type="submit"] { margin-top: 8px; }
+.ask-multicam-save {
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  border: 1px solid #e3c1c1;
+  border-radius: 4px;
+  background: #fff;
+  color: #8a2b2b;
+  font-size: 13px;
+}
+.ask-multicam-save[hidden] { display: none !important; }
+.ask-multicam.is-open .ask-multicam-save { margin: 0; border-radius: 0; border-right: 0; border-bottom: 0; border-left: 0; }
+.ask-multicam-log { min-height: 0; margin-top: 4px; overflow: auto; }
+.ask-multicam-log:empty { display: none; }
+.assistant-turn { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line, #c9d4c6); }
+.assistant-pair { color: var(--muted, #4d5b50); font-size: 12px; letter-spacing: 0.02em; }
+.assistant-turn p { margin: 0 0 6px; }
+.assistant-board { font-weight: 650; }
+.assistant-ask { font-weight: 650; }
+.assistant-conditions { color: var(--muted, #4d5b50); font-size: 13px; }
+.assistant-error { color: #8a2b2b; }
+.ask-multicam a { color: var(--site-link, #1d4e89); }
+.ask-multicam a.assistant-continue {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 5px 10px;
+  border: 1px solid #a9bfaf;
+  border-radius: 4px;
+  background: var(--green, #d7efb0);
+  color: var(--site-ink, #17363b);
+  font-weight: 650;
+  text-decoration: none;
+}
+@media (min-width: 761px) {
+  body.site-page:has(.ask-multicam.is-open) {
+    padding-right: min(400px, 100vw);
+  }
+}
+@media (max-width: 760px) {
+  body.site-page:has(.ask-multicam.is-open) {
+    padding-bottom: 46vh;
+  }
+  .ask-multicam.is-open {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    max-height: 42vh;
+  }
+  .ask-multicam.is-open .ask-multicam-body {
+    flex: 1 1 auto;
+    max-height: 42vh;
+    border-radius: 12px 12px 0 0;
+    border-bottom: 0;
+    box-shadow: 0 -10px 28px rgba(28, 42, 32, 0.16);
+  }
+}

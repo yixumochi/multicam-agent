@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas of Assembly Space</title>
+<link rel="stylesheet" href="atlas.css?v=cec188d8">
+<link rel="stylesheet" href="case-relations.css?v=ce224357">
+<script src="area-calibration.js" defer></script>
+<script src="case-relations.js?v=5" defer></script>
+<script src="atlas.js?v=spatial-skill-1" defer></script>
+<script src="../ask-multicam.js" defer></script>
+<script src="assistant-panel.js?v=spatial-skill-1" defer></script>
+<link rel="stylesheet" href="../site-header.css?v=nav-groups-1">
+<link rel="stylesheet" href="../ask-multicam.css">
+</head>
+<body class="site-page assembly-atlas">
+<header class="site-header">
+  <p class="site-header-series">MultiCam</p>
+  <h1 id="site-atlas-heading">Atlas of Assembly Space</h1>
+</header>
+<nav class="site-nav" aria-label="Pages">
+  <a href="../index.html">Start here / Methods</a>
+  <a href="../index.html#overview" data-nav-group="case">Fifteen assembly cases</a>
+  <a href="../index.html#action-connections" data-nav-group="action">Action Relationships</a>
+  <a href="../action-pair-summary/scatter.html" data-nav-group="action">Action Names and Turning</a>
+  <a href="../spatial/index.html" aria-current="page" data-nav-group="case">Atlas of Assembly Space</a>
+  <a href="../spatial/compare.html" data-nav-group="case">Compare two cases</a>
+  <a href="../observation/index.html" data-nav-group="case">Assembly in Motion</a>
+</nav>
+<main class="assembly-atlas-main site-workspace">
+  <section id="atlas" class="case-area" aria-labelledby="site-atlas-heading">
+    <p id="atlas-status" role="status">Loading the 15 case measurements…</p>
+    <div id="atlas-content" hidden>
+      <section class="case-relations" aria-label="Case relationships">
+        <div class="case-relations-layout">
+          <div class="case-relations-sidebar">
+            <div class="case-relations-questions" aria-label="Comparison themes">
+              <div class="case-relations-theme">
+                <button type="button" data-relation-question="spread" aria-pressed="false" aria-controls="case-relations-drawing">Similar footprint · different activity area</button>
+                <div class="case-relations-pairs" data-theme-pairs="spread"></div>
+              </div>
+              <div class="case-relations-theme">
+                <button type="button" data-relation-question="roles" aria-pressed="false" aria-controls="case-relations-drawing">Similar activity area · who uses it?</button>
+                <div class="case-relations-pairs" data-theme-pairs="roles"></div>
+              </div>
+              <div class="case-relations-theme">
+                <button type="button" data-relation-question="parts" aria-pressed="false" aria-controls="case-relations-drawing">Similar part coverage · human or robot?</button>
+                <div class="case-relations-pairs" data-theme-pairs="parts"></div>
+              </div>
+            </div>
+            <button type="button" class="case-relations-clear" data-relation-question="all" aria-controls="case-relations-drawing" hidden>Clear connections</button>
+            <details><summary>How cases are paired</summary>
+              <p>Footprints are similar when they differ by at most 20% of the larger value. Total activity and part coverage are similar within 15%. A large difference in activity means the larger value is at least 1.5 times the smaller.</p>
+            </details>
+          </div>
+          <div class="case-relations-figure">
+            <svg id="case-relations-drawing" class="case-relations-drawing" viewBox="0 0 960 760" role="group" aria-label="15 cases grouped by assembly mode"></svg>
+            <p class="case-relations-key">
+              <span class="case-activity"><b>A</b> Total activity</span><span class="case-footprint"><b>F</b> Finished footprint</span>
+              <span class="case-human"><b>H</b> Human</span><span class="case-machine"><b>R</b> Robot / machine</span>
+            </p>
+            <p class="case-relations-status note" aria-live="polite">Select two cases on the atlas to compare them.</p>
+          </div>
+        </div>
+      </section>
+      <p class="note">A is the area covered during assembly. F is the finished footprint. ≈ marks areas scaled using published dimensions. <a href="../index.html#overview">Source case sheets</a></p>
+      <section id="across-modes" class="mode-distribution" aria-labelledby="mode-distribution-title">
+        <div class="mode-distribution-heading">
+          <h2 id="mode-distribution-title">Across assembly modes</h2>
+          <p class="mode-distribution-finding"></p>
+        </div>
+        <div class="mode-distribution-chart" role="group" aria-label="Activity-to-footprint ratios for all 15 cases"></div>
+        <p class="mode-distribution-key">
+          <span>A/F = activity area ÷ footprint · Log scale</span>
+          <span><i class="mode-distribution-dot" data-role="human" aria-hidden="true"></i>Human</span>
+          <span><i class="mode-distribution-dot" data-role="machine" aria-hidden="true"></i>Machine</span>
+          <span><i class="mode-distribution-dot" data-role="part" aria-hidden="true"></i>Parts</span>
+          <span><i class="mode-legend-median" aria-hidden="true"></i>Median</span>
+        </p>
+        <p class="mode-distribution-detail note" aria-live="polite">Dot color shows the role with the largest recorded coverage.</p>
+      </section>
+    </div>
+  </section>
+
+</main>
+<div class="ask-multicam" id="assistant-panel">
+  <section class="ask-multicam-body" id="ask-multicam-body" hidden aria-label="Ask MultiCam">
+    <div class="ask-multicam-bar">
+      <h2>Ask MultiCam</h2>
+      <button type="button" class="ask-multicam-close">Collapse</button>
+    </div>
+    <p class="assistant-page" id="assistant-page">Choose two cases or name them in your question.</p>
+    <form id="assistant-form">
+      <label>
+        Question
+        <textarea id="assistant-message" name="message" rows="3" required placeholder="Ask about the selected cases"></textarea>
+      </label>
+      <button type="submit">Ask</button>
+    </form>
+    <div class="ask-multicam-log" id="assistant-log" aria-live="polite"></div>
+  </section>
+  <button type="button" class="ask-multicam-toggle" aria-expanded="false" aria-controls="ask-multicam-body">Ask MultiCam</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "crossTab": {
+    "mode": "controlled browser",
+    "completed": true,
+    "scenarios": {
+      "designUnrelatedHistory": {
+        "observedPostsAtCheck": 2
+      },
+      "designCrossTabReply": {
+        "observedPostsAtCheck": 3,
+        "savedTurns": 2,
+        "expired": false,
+        "inputDisabledAfterReload": false
+      },
+      "designCrossTabExpiry": {
+        "observedPostsAtCheck": 4,
+        "savedTurns": 2,
+        "expired": true,
+        "inputDisabledAfterReload": true
+      },
+      "observationUnrelatedHistory": {
+        "observedPostsAtCheck": 6
+      },
+      "observationCrossTabReply": {
+        "observedPostsAtCheck": 7,
+        "savedTurns": 2,
+        "expired": false,
+        "inputDisabledAfterReload": false
+      },
+      "observationCrossTabExpiry": {
+        "observedPostsAtCheck": 8,
+        "savedTurns": 2,
+        "expired": true,
+        "inputDisabledAfterReload": true
+      }
+    },
+    "posts": 8,
+    "browserErrors": 0,
+    "failures": 0
+  },
+  "reverseOrder": {
+    "mode": "controlled Edge CDP",
+    "completed": true,
+    "recordedBeforeRelease": [
+      1,
+      3
+    ],
+    "afterRelease": [
+      1,
+      2,
+      3
+    ],
+    "explicitPosts": 3,
+    "uniqueRequests": 3,
+    "bothTabsAgree": true,
+    "reloadAgrees": true
+  },
+  "expiredDraft": {
+    "mode": "controlled browser",
+    "keepDraft": true,
+    "conflictHandled": true
+  },
+  "observationLive": {
+    "mode": "real model",
+    "verified": true,
+    "rounds": [
+      {
+        "turnSequence": 1,
+        "status": 200,
+        "tools": [
+          "lookup_case_action"
+        ]
+      },
+      {
+        "turnSequence": 2,
+        "status": 200,
+        "tools": [
+          "lookup_case_action"
+        ]
+      }
+    ],
+    "sameConversation": true,
+    "sameSdkSession": true
+  }
+}

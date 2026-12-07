@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assembly in Motion | MultiCam</title>
+<link rel="stylesheet" href="../site-header.css?v=nav-groups-1">
+<link rel="stylesheet" href="../ask-multicam.css?v=continue-chat-1">
+<style>
+#case-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.case-group {
+  padding: 13px;
+  border: 1px solid var(--site-line);
+  border-top: 3px solid var(--group-color);
+  background: var(--site-surface);
+}
+.case-group h2 { margin: 0 0 8px; font-size: 14px; }
+.case-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.case-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 40px;
+  padding: 4px 8px;
+  border: 1px solid var(--site-control-line);
+  border-radius: var(--site-radius);
+  font-weight: 650;
+  text-decoration: none;
+}
+.case-link small { color: var(--site-muted); font-size: 11px; font-weight: 400; }
+.case-link[aria-current="location"] {
+  background: color-mix(in srgb, var(--group-color) 24%, white);
+  color: var(--site-ink);
+  border-color: var(--site-ink);
+}
+#board { border: 1px solid var(--site-line); background: var(--site-surface); }
+.board-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 18px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--site-line);
+}
+.board-bar h2 { margin: 0; font-size: 21px; }
+.board-meta, .board-intro { color: var(--site-muted); }
+.board-intro { margin: 0 0 14px; }
+.board-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.board-controls select { min-width: 12ch; max-width: min(100%, 38ch); }
+.board-controls button {
+  min-height: 40px;
+  padding: 5px 9px;
+  color: var(--site-link);
+  border: 1px solid var(--site-control-line);
+  border-radius: var(--site-radius);
+  background: var(--site-surface);
+  cursor: pointer;
+}
+.board-controls button:disabled { opacity: .45; cursor: default; }
+.board-image { display: block; }
+.board-image img { display: block; width: 100%; height: auto; }
+.board-status { margin: 0; color: var(--site-muted); }
+@media (max-width: 760px) {
+  #case-groups { grid-template-columns: 1fr; gap: 8px; }
+  .case-group { padding: 8px 10px; }
+  .case-group h2 { margin-bottom: 5px; }
+  .board-controls { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; width: 100%; }
+  .board-controls select { width: 100%; min-width: 0; }
+}
+</style>
+<script src="../ask-multicam.js?v=board-flow-1" defer></script>
+<script src="assistant-panel.js?v=continue-chat-2" type="module"></script>
+<script src="boards.js?v=board-flow-1" defer></script>
+</head>
+<body class="site-page">
+<header class="site-header">
+  <p class="site-header-series">MultiCam</p>
+  <h1>Assembly in Motion</h1>
+</header>
+<nav class="site-nav" aria-label="Pages">
+  <a href="../index.html">Start here / Methods</a>
+  <a href="../index.html#overview" data-nav-group="case">Fifteen assembly cases</a>
+  <a href="../index.html#action-connections" data-nav-group="action">Action Relationships</a>
+  <a href="../action-pair-summary/scatter.html" data-nav-group="action">Action Names and Turning</a>
+  <a href="../spatial/index.html" data-nav-group="case">Atlas of Assembly Space</a>
+  <a href="../spatial/compare.html" data-nav-group="case">Compare two cases</a>
+  <a href="../observation/index.html" aria-current="page" data-nav-group="case">Assembly in Motion</a>
+</nav>
+<main class="site-workspace">
+  <p class="board-intro">Follow a single assembly action across three aligned moments. The outlines and arrows draw attention to what moves, what stays in place, and how one part is brought toward another.</p>
+  <nav id="case-groups" aria-label="Assembly cases"></nav>
+  <p class="board-status" id="board-status" role="status">Loading observations…</p>
+  <section id="board" aria-labelledby="board-title" hidden>
+    <div class="board-bar">
+      <div>
+        <h2 id="board-title"></h2>
+        <span class="board-meta" id="board-meta" aria-live="polite"></span>
+      </div>
+      <div class="board-controls" aria-label="Observation navigation">
+        <button type="button" id="previous-board">Previous</button>
+        <select id="event-list" aria-label="Choose an observation"></select>
+        <button type="button" id="next-board">Next</button>
+      </div>
+      <a id="case-pdf" target="_blank" rel="noopener">Open case PDF</a>
+    </div>
+    <a class="board-image" id="board-image-link" target="_blank" rel="noopener">
+      <img id="board-image" alt="">
+    </a>
+  </section>
+</main>
+<div class="ask-multicam" id="assistant-panel">
+  <section class="ask-multicam-body" id="ask-multicam-body" hidden aria-label="Ask MultiCam">
+    <div class="ask-multicam-bar">
+      <h2>Ask MultiCam</h2>
+      <button type="button" class="ask-multicam-close">Collapse</button>
+    </div>
+    <p class="assistant-page" id="assistant-page">Select a board first.</p>
+    <form id="assistant-form">
+      <label>
+        Question
+        <textarea id="assistant-message" name="message" rows="3" required placeholder="What does this board record?"></textarea>
+      </label>
+      <button type="submit" disabled>Ask</button>
+    </form>
+    <div class="ask-multicam-log" id="assistant-log" aria-live="polite"></div>
+  </section>
+  <button type="button" class="ask-multicam-toggle" aria-expanded="false" aria-controls="ask-multicam-body">Ask MultiCam</button>
+</div>
+</body>
+</html>

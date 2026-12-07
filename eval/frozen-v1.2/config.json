@@ -1,0 +1,72 @@
+{
+  "model": "openai/gpt-5.5",
+  "thinkingLevel": "off",
+  "baseTools": [
+    "count_action_name_pairs",
+    "lookup_case_action",
+    "compare_spatial_cases",
+    "get_action_pair_turning",
+    "find_design_references"
+  ],
+  "commonEnvironment": {
+    "ENABLE_PI_MEMORY": "0",
+    "COMPACTION_ARM": ""
+  },
+  "temperature": "The service did not set a temperature. All arms used the same default.",
+  "arms": {
+    "A": {
+      "PORT": "18871",
+      "ENABLE_SPATIAL_SKILL": "0",
+      "ENABLE_ACTION_TURNING_SKILL": "0",
+      "ENABLE_DESIGN_REFERENCE_SKILL": "0",
+      "SPATIAL_METRIC_CONTINUATION": "1"
+    },
+    "B": {
+      "PORT": "18872",
+      "ENABLE_SPATIAL_SKILL": "1",
+      "ENABLE_ACTION_TURNING_SKILL": "1",
+      "ENABLE_DESIGN_REFERENCE_SKILL": "1",
+      "SPATIAL_METRIC_CONTINUATION": "1"
+    },
+    "C": {
+      "PORT": "18873",
+      "ENABLE_SPATIAL_SKILL": "1",
+      "ENABLE_ACTION_TURNING_SKILL": "1",
+      "ENABLE_DESIGN_REFERENCE_SKILL": "1",
+      "SPATIAL_METRIC_CONTINUATION": "0"
+    }
+  },
+  "comparisons": [
+    {
+      "name": "Combined effects of the three skills",
+      "arms": [
+        "A",
+        "B"
+      ],
+      "ids": [
+        "S01–S06",
+        "T07–T12",
+        "D13–D18"
+      ],
+      "tasksPerArm": 18,
+      "turnsPerArm": 18
+    },
+    {
+      "name": "Spatial metric continuation",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "ids": [
+        "M01–M06"
+      ],
+      "tasksPerArm": 6,
+      "turnsPerArm": 12,
+      "scoreFollowupOnTurn": 2
+    }
+  ],
+  "plannedTaskRuns": 48,
+  "plannedUserTurns": 60,
+  "armOrder": "For each comparison, run the first configuration first on odd-numbered tasks and the second configuration first on even-numbered tasks. Complete both turns of each two-turn configuration before switching. Number single-turn and two-turn tasks separately.",
+  "stopOn": "Stop and record a mismatch in configuration or version, model unavailability, or a change to the frozen source data. Preserve each first response and record technical retries separately."
+}

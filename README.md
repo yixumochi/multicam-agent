@@ -1,90 +1,97 @@
-# MultiCam Assistant
+# MultiCam Agent
 
-MultiCam Assistant is a Pi SDK application for exploring 15 architectural assembly cases with 536 annotated events and 106 observation boards. Ask for an assembly reference in plain language, compare the space used by two cases, or inspect differences in action names and image-plane turning.
+## 1. Project overview
 
-## What you can do
+**Ask MultiCam** is an embedded research agent for exploring how people and machines assemble timber. It uses the MultiCam archive of 15 architectural assembly cases, 536 annotated events, and 106 observation boards. A visitor can ask about the board or comparison already on screen, or describe a design problem in the standalone workspace and follow the answer back to its source.
 
-| Workspace | Try asking | What you get |
+![The standalone MultiCam workspace showing a question about placing a cassette on a turntable, the V26 evidence card, and links to observation boards 65 and 66.](docs/workspace.png)
+
+*A recorded example from the standalone workspace. The visitor asks in everyday language, then opens the original observation board from the answer.*
+
+### Quick Start
+
+[Run the agent locally](#6-run-locally) · [Try a visitor question](#2-questions-and-evidence) · [See how it works](#3-how-one-question-reaches-the-evidence) · [Browse the public research website](https://yixumochi.github.io/multicam-assembly/)
+
+## 2. Questions and evidence
+
+| Where to start | Try asking | What to look for |
 | --- | --- | --- |
-| [Design references](site/ask/index.html) | “Is there a board that shows a cassette being placed on a turntable?” | The recorded action and a link to the observation board. This example leads to V26 board 65. |
-| [Assembly space](site/spatial/compare.html) | “Which of these cases uses more space during assembly?” | Recorded areas for the two selected cases. Switch one case and ask a follow-up to reuse the comparison metric. |
-| [Names and turning](site/action-pair-summary/index.html) | “Which action in this pair turns farther?” | The selected pair’s name similarity and measured image-plane angle changes. |
+| **Design references** | “Is there a board that shows a cassette being placed on a turntable?” | See the recorded action and open the original source. The recorded example found [V26 board 65](https://yixumochi.github.io/multicam-assembly/observation/index.html#V26/65). |
+| **Observation boards** | “What holds the timber steady here?” | On [V29 board 19](https://yixumochi.github.io/multicam-assembly/observation/index.html#V29/19), the record shows a gripper holding the timber and a hand steadying it while someone uses a power tool. The related [board 17](https://yixumochi.github.io/multicam-assembly/observation/index.html#V29/17) records the tool action. |
+| **Assembly space** | “Where did people use more space?” Then swap one case and ask “What about these two?” | The agent compares recorded area in square metres. It can carry the last comparison metric forward and use the two cases now on screen. |
+| **Action names and turning** | Select an action pair, then ask “Which one turned farther?” | The answer can compare the two image-plane angle changes and cite the separate name similarity score. |
 
-After an observation-board question has an answer, **Continue in assistant** opens the standalone workspace with the current board and its conversation. Opening an evidence link, changing a comparison filter, and archiving a chat are browser actions. Sending a question starts an agent turn.
+Open **Ask MultiCam** on an observation board, space comparison, or action-pair page. After asking about an observation board, use **Continue in assistant** to open the same chat in the standalone workspace with its source attached.
 
-## Architecture
+Each answer is anchored in the indexed records. For instance, a board titled “Attempt joint insertion” supports an attempt. Insertion depth needs separate evidence. A search with no supported match explains what the records are missing.
 
-![Four swimlanes trace a question from the browser through the application and Pi session to the read-only evidence tools and back.](docs/assistant-runtime.svg)
+## 3. How one question reaches the evidence
 
-### One visitor turn
+![Four swimlanes trace a visitor question through the browser, application, Pi runtime, and read-only evidence tools.](docs/assistant-runtime.svg)
 
-1. The browser submits `POST /api/chat` with the message, page context, and an existing conversation ID when available. Page context names the selected board, comparison cases, or action pair. The visitor can therefore ask “What about these two?” without copying the case IDs. [Request handling](server.mjs)
-2. The server validates the request, creates or resumes a Pi SDK session, and classifies the question using the current page and relevant prior context. With a matching Skill flag enabled, it adds the selected `/skill:` command before calling the SDK. The `before_agent_start` hook records whether the Skill expanded for this request. [Session and routing](server.mjs) · [Skill expansion trace](extensions/spatial-skill-trace.ts)
-3. The SDK runs the conversation with OpenAI `gpt-5.5`. When the model requests a tool, the SDK invokes the registered handler and returns the result to the same conversation. The application defines the tool inputs and scope. [Tool extensions](extensions/) · [Pair-count tool](action-pair-tool.mjs)
-4. The server returns the completed reply, tool results, and turn sequence. For design searches, the browser renders the tool’s factual conclusion and source links. For example, the tool can return a board showing an attempt to insert a joint and explicitly say whether the record establishes that it went all the way in. [Design lookup](design-reference-query.mjs) · [Evidence rendering](site/ask/design-references.js)
+1. The browser sends the message, the current page selection, and an existing conversation ID when available. Clicking a source link or changing a case selector stays in the browser until the visitor sends a question.
+2. The server creates or resumes a Pi SDK session. It classifies the question and can select a domain Skill for space comparison, action names and turning, or design references. The SDK expands the selected Skill. The `before_agent_start` hook records the expansion.
+3. Pi uses OpenAI `gpt-5.5` and can call the application’s read-only query tools. The tool results record measurements, source links, and missing conditions. The server sends the answer and structured tool results back to the browser.
 
-### Where Skills and tools fit
+[Server and routing](server.mjs) · [Skill expansion trace](extensions/spatial-skill-trace.ts) · [Domain Skills](skills/)
 
-The three Skills give the model domain-specific instructions for space comparison, action wording and turning, and design references. The application opts into each Skill with its own flag. All five query tools remain available when the Skills are disabled, which makes the Skill comparison possible.
-
-| Tool | Reads and returns |
+| Evidence tool | What it reads |
 | --- | --- |
-| `compare_spatial_cases` | Reads two cases and returns recorded area metrics. These measurements support area comparisons. Claims about people counts, posture, or detours need separate evidence. |
-| `get_action_pair_turning` | Reads the selected pair’s action names, cosine similarity, and image-plane angle changes. It preserves the distinction between a recorded zero and a missing angle. |
-| `count_action_name_pairs` | Counts pairs that meet the selected case filter, scope, and similarity threshold. |
-| `lookup_case_action` | Reads the case’s action timeline and, where supplied, resolves the selected board and event to its recorded intervals. |
-| `find_design_references` | Looks up a design question in the catalogue. It returns evidence links, conditions the record supports, and conditions it cannot establish. |
+| `compare_spatial_cases` | Area measurements for two selected cases |
+| `get_action_pair_turning` | Action names, name similarity, and image-plane turning |
+| `count_action_name_pairs` | Pair counts under the selected case, scope, and similarity threshold |
+| `lookup_case_action` | Case timeline annotations, board titles, and matching event records |
+| `find_design_references` | Relevant cases and boards, with the conditions the records can support |
 
-### Conversation context and browser history
+### Conversation context and history
 
-The `Conversation memory` panel shows the current topic or board and the recorded turn count. The Pi session keeps messages in server memory, along with the previous successful space metric, turning topic, or design search context. A new chat starts a separate SDK session.
+The live Pi session keeps recent messages and the last successful comparison or search context in server memory. The workspace shows the topic or board and the recorded turn count in **Conversation memory**. Answered chats and archives are saved in the browser, where tabs on the same origin synchronize them. After a server session expires, the saved transcript is still readable and the workspace offers a new chat. [Chat history store](site/ask/chat-history-store.js) · [Board handoff](site/ask/observation-continuation.js)
 
-The browser stores answered chats and their archive state locally. Tabs on the same origin synchronize through storage events and use Web Locks when available. They use the returned turn sequence to order replies. A saved transcript stays readable after the active server session expires, when the workspace offers to start a new chat. [Browser history store](site/ask/chat-history-store.js) · [Board handoff](site/ask/observation-continuation.js)
+## 4. What the evaluation found
 
-## Evaluation
-
-| Comparison | Result |
+| Run | Result |
 | --- | --- |
-| Frozen v1.2 single turns, all three Skills off vs. on | Both scored **10/17** on completeness and grounding for questions with two valid first responses. Including the successful technical retry, both scored **11/18** and selected the correct source on **10/15**. Both scored **6/6** on action turning. On design references, both selected the correct source on **1/5** and scored **0/6** on complete, grounded answers. |
-| Frozen v1.2 space follow-ups, continuation on vs. off | Both configurations had all three Skills on. First-response completion after a case change was **1/6** with continuation and **0/6** without it. |
-| Targeted repairs on known questions | Design selected the correct first source on **5/5** evidence-bearing questions. The absent-source case returned no cards. Space follow-up completion rose from **1/6 to 6/6** on the same six prompts. |
-| First held-out set | **3/4** complete on first run. **2/2** passed in a separate deployment recheck using the original questions. |
-| Second held-out set | **1/2** complete on first run. Both questions passed their subsequent rechecks. |
+| Frozen v1.2 single turns, all three Skills off vs. on | Both arms scored **10/17** on complete, grounded first responses and **11/18** with one technical retry. Both scored **6/6** on action turning. On design references, both found the correct lead source on **1/5** and gave **0/6** complete, grounded answers. |
+| Frozen space follow-ups, continuation on vs. off | With all three Skills enabled, the first answer after switching a case passed **1/6** with continuation and **0/6** without it. |
+| Targeted repairs on known questions | Design references selected the correct lead source on **5/5** evidence-bearing prompts. The absent-source case returned zero cards. Space follow-up completion reached **6/6** on the same six prompts. |
+| First held-out set | **3/4** complete on the first run. Two later deployment checks passed on the original prompts. |
+| Second held-out set | **1/2** complete on the first run. Both prompts passed later rechecks. |
 
-The frozen study covered 24 tasks across 48 independent conversations. The Skill comparison scheduled 36 visitor messages across two runs of 18 single-turn tasks. A credential-lock permissions error prevented the first response to `S01` in arm A (Skills off). The continuation comparison scheduled 24 messages across two runs of six two-turn spatial tasks, bringing the study total to 60 scheduled messages. The historical receipts preserve the original Chinese prompts and replies. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
+The frozen study used 24 tasks across 48 independent conversations and 60 scheduled visitor messages. These were 36 messages for the single-turn Skill comparison and 24 for the dual-turn continuation comparison. A credential-lock permissions error prevented the arm A response to `S01`, so the table reports the technical retry separately. The evaluation includes the frozen questions, scoring rubric, historical receipts in Chinese, and separate results for repairs, holdouts, and context compression. [Evaluation materials](eval/README.md)
 
-## Run locally
+## 5. Repository layout
 
-Requires Node.js 22.19 or later. OpenAI credentials can come from the SDK's standard Pi user store or the `OPENAI_API_KEY` environment variable.
+| Location | Contents |
+| --- | --- |
+| [`site/`](site/) | Standalone workspace, embedded panels, and reference pages |
+| [`server.mjs`](server.mjs) | Pi sessions, routing, and the local web server |
+| [`extensions/`](extensions/) and [`skills/`](skills/) | Evidence tools and optional domain Skills |
+| [`data/`](data/) | Case catalogue, evidence index, and published asset inventory |
+| [`tests/`](tests/) and [`eval/`](eval/) | Regression checks and recorded evaluation material |
+
+## 6. Run locally
+
+Use Node.js 22.19 or later. Set `OPENAI_API_KEY` or sign in through Pi’s standard user store. The commands below enable the three domain Skills for a local run.
 
 ```sh
+git clone https://github.com/yixumochi/multicam-agent.git
+cd multicam-agent
 npm ci
 npm test
 ENABLE_SPATIAL_SKILL=1 ENABLE_ACTION_TURNING_SKILL=1 ENABLE_DESIGN_REFERENCE_SKILL=1 npm start
 ```
 
-On PowerShell:
+On PowerShell, run the same clone, install, and test commands, then start the server as follows.
 
 ```powershell
-npm ci
-npm test
 $env:ENABLE_SPATIAL_SKILL = '1'
 $env:ENABLE_ACTION_TURNING_SKILL = '1'
 $env:ENABLE_DESIGN_REFERENCE_SKILL = '1'
 npm start
 ```
 
-Open [MultiCam Assistant](http://127.0.0.1:8787/). The research home is at [`/index.html`](http://127.0.0.1:8787/index.html). The server defaults to port `8787`. Set `PORT` to run a comparison on a separate port. Set `SPATIAL_METRIC_CONTINUATION=0` to test the continuation toggle.
+[Open the local workspace](http://127.0.0.1:8787/) · [Open the local research home](http://127.0.0.1:8787/index.html) · [Start on V29 board 19](http://127.0.0.1:8787/observation/index.html#V29/19)
 
-Observation board previews and representative action images are included. Each image matches its blob in the published research catalogue. Videos, board PDFs, and other large assets use their credited research locations. The local server forwards requests for known published assets that are absent from the package. Set `MULTICAM_SITE_ROOT` to a complete local site directory for a fully local asset source. [MultiCam Assembly research project](https://github.com/yixumochi/multicam-assembly)
+Set `PORT` to run a second instance. Set `SPATIAL_METRIC_CONTINUATION=0` to test the continuation switch. Observation board previews and representative action images are included. The server forwards requests for additional published videos, board PDFs, and large assets to their credited research locations. Set `MULTICAM_SITE_ROOT` to a complete local archive to serve those assets locally.
 
-## Repository layout
-
-| Location | Contents |
-| --- | --- |
-| [`server.mjs`](server.mjs) | Pi SDK sessions, tool routing, and site hosting |
-| [`extensions/`](extensions/) and [`skills/`](skills/) | Five base query tools and three optional domain Skills |
-| [`site/`](site/) | Standalone assistant and supported research page panels |
-| [`data/`](data/) | Case and evidence catalogue, with the upstream asset inventory |
-| [`tests/`](tests/) and module tests | Query and spatial routing checks |
-| [`eval/`](eval/) | Published evaluation protocol, redacted evidence, and figures |
+The public MultiCam research site hosts the catalogue and source material. The agent’s interactive endpoints run with the local Node.js service. [MultiCam Assembly](https://github.com/yixumochi/multicam-assembly) · [Research reproduction code](https://github.com/yixumochi/multicam-reproduce)

@@ -10,7 +10,7 @@ MultiCam Assistant is a Pi SDK application for exploring 15 architectural assemb
 | [Assembly space](site/spatial/compare.html) | “Which of these cases uses more space during assembly?” | Recorded areas for the two selected cases. Switch one case and ask a follow-up to reuse the comparison metric. |
 | [Names and turning](site/action-pair-summary/index.html) | “Which action in this pair turns farther?” | The selected pair’s name similarity and measured image-plane angle changes. |
 
-On an observation board, **Continue in assistant** opens the standalone workspace with the current board and its conversation. Opening an evidence link, changing a comparison filter, and archiving a chat are browser actions. Sending a question starts an agent turn.
+After an observation-board question has an answer, **Continue in assistant** opens the standalone workspace with the current board and its conversation. Opening an evidence link, changing a comparison filter, and archiving a chat are browser actions. Sending a question starts an agent turn.
 
 ## Architecture
 
@@ -45,13 +45,13 @@ The browser stores answered chats and their archive state locally. Tabs on the s
 
 | Comparison | Result |
 | --- | --- |
-| Frozen v1.2 single turns, all three Skills off vs. on | Both scored **10/17** on questions with two valid first responses. Including the one successful technical retry, both scored **11/18** on completeness and grounding and **10/15** on source selection. Both scored **6/6** on action turning. |
+| Frozen v1.2 single turns, all three Skills off vs. on | Both scored **10/17** on completeness and grounding for questions with two valid first responses. Including the successful technical retry, both scored **11/18** and selected the correct source on **10/15**. Both scored **6/6** on action turning. On design references, both selected the correct source on **1/5** and scored **0/6** on complete, grounded answers. |
 | Frozen v1.2 space follow-ups, continuation on vs. off | Both configurations had all three Skills on. First-response completion after a case change was **1/6** with continuation and **0/6** without it. |
 | Targeted repairs on known questions | Design selected the correct first source on **5/5** evidence-bearing questions. The absent-source case returned no cards. Space follow-up completion rose from **1/6 to 6/6** on the same six prompts. |
 | First held-out set | **3/4** complete on first run. **2/2** passed in a separate deployment recheck using the original questions. |
 | Second held-out set | **1/2** complete on first run. Both questions passed their subsequent rechecks. |
 
-The frozen study used 24 tasks, 48 independent conversations, and 60 scheduled visitor messages. The historical receipts preserve the original Chinese prompts and replies. These scores describe that version and question set. The repair, holdout, compression, and cross-tab runs each test separate behaviors. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
+The frozen study covered 24 tasks across two comparisons. The Skill comparison scheduled 36 messages across two runs of the 18 single-turn tasks. A local credential-lock error prevented one first response, so the successful retry is reported separately. The continuation comparison scheduled 24 messages across two runs of six two-turn tasks. Together they cover 48 independent conversations and 60 scheduled visitor messages. The historical receipts preserve the original Chinese prompts and replies. The repair, holdout, compression, and cross-tab runs each test separate behaviors. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
 
 ## Run locally
 

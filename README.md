@@ -2,45 +2,44 @@
 
 MultiCam Assistant is a Pi SDK application for exploring 15 architectural assembly cases with 536 annotated events and 106 observation boards. Ask for an assembly reference in plain language, compare the space used by two cases, or inspect differences in action names and image-plane turning.
 
-## Standalone workspace
+## What you can do
 
-Open the application to find design references or move directly to the space and action comparison workspaces. On an observation board, **Continue in assistant** brings the conversation and the current board into the standalone workspace.
+| Workspace | Try asking | What you get |
+| --- | --- | --- |
+| [Design references](site/ask/index.html) | “Is there a board that shows a cassette being placed on a turntable?” | The recorded action and a link to the observation board. This example leads to V26 board 65. |
+| [Assembly space](site/spatial/compare.html) | “Which of these cases uses more space during assembly?” | Recorded areas for the two selected cases. Switch one case and ask a follow-up to reuse the comparison metric. |
+| [Names and turning](site/action-pair-summary/index.html) | “Which action in this pair turns farther?” | The selected pair’s name similarity and measured image-plane angle changes. |
 
-The **Conversation memory** panel shows the current topic or board and the recorded turn count. The active Pi session carries context between turns. Chat history and archives are stored in the current browser. A new chat starts a separate session. If the server session expires, its saved transcript remains available in the browser and the assistant offers to start a new chat.
+On an observation board, **Continue in assistant** opens the standalone workspace with the current board and its conversation. Opening an evidence link, changing a comparison filter, and archiving a chat are browser actions. Sending a question starts an agent turn.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    subgraph Base["1. Pi conversation and evidence tools"]
-        UI["Standalone assistant and research page panels"]
-        PI["Pi SDK · OpenAI gpt-5.5"]
-        TOOLS["Space comparison, action turning, pair counts,<br/>board lookup, design references"]
-        UI --> PI --> TOOLS
-    end
-    subgraph Domain["2. Domain guidance and context"]
-        SKILLS["Space, turning, and design reference Skills"]
-        CONTEXT["Current page and previous space metric"]
-        EVIDENCE["Supported findings, missing conditions,<br/>and links to original records"]
-    end
-    subgraph Browser["3. Browser reliability and evaluation"]
-        HISTORY["Local history and archives"]
-        SYNC["Cross-tab synchronization and turn ordering"]
-        EVAL["Frozen ablations, targeted regression,<br/>and held-out questions"]
-        HISTORY --> SYNC
-    end
-    SKILLS --> PI
-    CONTEXT --> PI
-    TOOLS --> EVIDENCE --> UI
-    UI --> HISTORY
-    SKILLS --> EVAL
-    CONTEXT --> EVAL
-    EVIDENCE --> EVAL
-```
+![Four swimlanes trace a question from the browser through the application and Pi session to the read-only evidence tools and back.](docs/assistant-runtime.svg)
 
-- **Assembly space** uses the two cases selected on the page and can reuse the metric from the previous successful comparison. The resulting area describes recorded coverage. People counts, posture, and route length require their own evidence.
-- **Names and turning** reads published cosine scores and image-plane angles. A recorded zero and a missing measurement have different meanings.
-- **Design references** link to the matching action, board, or case interval. The visible response identifies conditions the record cannot establish, such as whether an assembly attempt was completed or whether a tool left a particular result. A search with no suitable record returns the scope and the requested conditions.
+### One visitor turn
+
+1. The browser submits `POST /api/chat` with the message, page context, and an existing conversation ID when available. Page context names the selected board, comparison cases, or action pair. The visitor can therefore ask “What about these two?” without copying the case IDs. [Request handling](server.mjs)
+2. The server validates the request, creates or resumes a Pi SDK session, and classifies the question using the current page and relevant prior context. With a matching Skill flag enabled, it adds the selected `/skill:` command before calling the SDK. The `before_agent_start` hook records whether the Skill expanded for this request. [Session and routing](server.mjs) · [Skill expansion trace](extensions/spatial-skill-trace.ts)
+3. The SDK runs the conversation with OpenAI `gpt-5.5`. When the model requests a tool, the SDK invokes the registered handler and returns the result to the same conversation. The application defines the tool inputs and scope. [Tool extensions](extensions/) · [Pair-count tool](action-pair-tool.mjs)
+4. The server returns the completed reply, tool results, and turn sequence. For design searches, the browser renders the tool’s factual conclusion and source links. For example, the tool can return a board showing an attempt to insert a joint and explicitly say whether the record establishes that it went all the way in. [Design lookup](design-reference-query.mjs) · [Evidence rendering](site/ask/design-references.js)
+
+### Where Skills and tools fit
+
+The three Skills give the model domain-specific instructions for space comparison, action wording and turning, and design references. The application opts into each Skill with its own flag. All five query tools remain available when the Skills are disabled, which makes the Skill comparison possible.
+
+| Tool | Reads and returns |
+| --- | --- |
+| `compare_spatial_cases` | Reads two cases and returns recorded area metrics. These measurements support area comparisons. Claims about people counts, posture, or detours need separate evidence. |
+| `get_action_pair_turning` | Reads the selected pair’s action names, cosine similarity, and image-plane angle changes. It preserves the distinction between a recorded zero and a missing angle. |
+| `count_action_name_pairs` | Counts pairs that meet the selected case filter, scope, and similarity threshold. |
+| `lookup_case_action` | Reads the case’s action timeline and, where supplied, resolves the selected board and event to its recorded intervals. |
+| `find_design_references` | Looks up a design question in the catalogue. It returns evidence links, conditions the record supports, and conditions it cannot establish. |
+
+### Conversation context and browser history
+
+The `Conversation memory` panel shows the current topic or board and the recorded turn count. The Pi session keeps messages in server memory, along with the previous successful space metric, turning topic, or design search context. A new chat starts a separate SDK session.
+
+The browser stores answered chats and their archive state locally. Tabs on the same origin synchronize through storage events and use Web Locks when available. They use the returned turn sequence to order replies. A saved transcript stays readable after the active server session expires, when the workspace offers to start a new chat. [Browser history store](site/ask/chat-history-store.js) · [Board handoff](site/ask/observation-continuation.js)
 
 ## Evaluation
 
@@ -52,7 +51,7 @@ flowchart LR
 | First held-out set | **3/4** complete on first run. **2/2** passed in a separate deployment recheck using the original questions. |
 | Second held-out set | **1/2** complete on first run. Both questions passed their subsequent rechecks. |
 
-The frozen study used 24 tasks, 48 independent conversations, and 60 scheduled visitor messages. The repair and holdout runs address specific failure modes. The long-dialogue compression results and the cross-tab checks are documented separately. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
+The frozen study used 24 tasks, 48 independent conversations, and 60 scheduled visitor messages. The historical receipts preserve the original Chinese prompts and replies. These scores describe that version and question set. The repair, holdout, compression, and cross-tab runs each test separate behaviors. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
 
 ## Run locally
 

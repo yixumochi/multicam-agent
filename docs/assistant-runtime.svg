@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 728" role="img" aria-labelledby="title desc">
+  <title id="title">How a MultiCam question runs</title>
+  <desc id="desc">Four swimlanes trace one question from the browser through the application and Pi session to read-only tools and evidence, and back to the browser. A separate note distinguishes browser history from the active server session.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#12627d"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #17363b; }
+      .title { font-size: 34px; font-weight: 730; }
+      .subtitle, .lane-note, .detail { fill: #496268; }
+      .subtitle { font-size: 16px; }
+      .lane-title { font-size: 20px; font-weight: 720; }
+      .lane-note, .detail, .edge-label { font-size: 14px; }
+      .step { font-size: 17px; font-weight: 720; }
+      .number { font-size: 14px; font-weight: 750; text-anchor: middle; }
+      .card { fill: #fff; stroke: #b4cdd0; stroke-width: 1.2; }
+      .arrow { fill: none; stroke: #12627d; stroke-width: 2; marker-end: url(#arrow); }
+      .optional { stroke-dasharray: 6 5; }
+      .edge-label { fill: #12627d; font-weight: 620; }
+      .divider { stroke: #c4d7d4; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="728" rx="18" fill="#fcfbf4"/>
+  <rect x="32" y="25" width="42" height="6" rx="3" fill="#6ac2e7"/>
+  <text class="title" x="32" y="65">How a MultiCam question runs</text>
+  <text class="subtitle" x="33" y="91">From the visitor’s question to a source they can open</text>
+
+  <g aria-label="Swimlanes">
+    <rect x="32" y="116" width="1216" height="108" rx="12" fill="#eaf6fb"/>
+    <rect x="32" y="232" width="1216" height="116" rx="12" fill="#f2f7f5"/>
+    <rect x="32" y="356" width="1216" height="143" rx="12" fill="#eff7e9"/>
+    <rect x="32" y="507" width="1216" height="116" rx="12" fill="#ebf5f6"/>
+    <path class="divider" d="M184 116V224 M184 232V348 M184 356V499 M184 507V623"/>
+    <text class="lane-title" x="51" y="159">Browser</text>
+    <text class="lane-note" x="51" y="183">Page or workspace</text>
+    <text class="lane-title" x="51" y="277">Application</text>
+    <text class="lane-note" x="51" y="301">HTTP and routing</text>
+    <text class="lane-title" x="51" y="408">Pi runtime</text>
+    <text class="lane-note" x="51" y="432">SDK and model</text>
+    <text class="lane-title" x="51" y="554">Evidence</text>
+    <text class="lane-note" x="51" y="578">Read-only sources</text>
+  </g>
+
+  <g aria-label="Execution paths">
+    <path class="arrow" d="M367 204V257"/>
+    <path class="arrow" d="M367 325V368H692V389"/>
+    <path class="arrow optional" d="M458 425H537"/>
+    <path class="arrow" d="M622 460V531"/>
+    <path class="arrow" d="M765 533V462"/>
+    <path class="arrow" d="M843 550H917"/>
+    <path class="arrow" d="M921 582H846"/>
+    <path class="arrow" d="M843 418H1042V327"/>
+    <path class="arrow" d="M1071 261V206"/>
+    <text class="edge-label" x="553" y="522">Tool call</text>
+    <text class="edge-label" x="773" y="522">Result</text>
+    <text class="edge-label" x="866" y="543">Read</text>
+    <text class="edge-label" x="863" y="573">Records</text>
+    <text class="edge-label" x="864" y="408">Completed answer</text>
+  </g>
+
+  <g aria-label="Browser">
+    <rect class="card" x="215" y="138" width="306" height="66" rx="9"/>
+    <circle cx="236" cy="159" r="12" fill="#6ac2e7"/>
+    <text class="number" x="236" y="164">1</text>
+    <text class="step" x="255" y="165">Submit a question</text>
+    <text class="detail" x="234" y="187">Message · page · optional session ID</text>
+
+    <rect class="card" x="922" y="138" width="300" height="66" rx="9"/>
+    <circle cx="944" cy="159" r="12" fill="#6ac2e7"/>
+    <text class="number" x="944" y="164">6</text>
+    <text class="step" x="963" y="165">Show answer and sources</text>
+    <text class="detail" x="941" y="187">Open evidence and save the chat locally</text>
+  </g>
+
+  <g aria-label="Application">
+    <rect class="card" x="215" y="261" width="306" height="64" rx="9"/>
+    <circle cx="236" cy="281" r="12" fill="#c6e9ef"/>
+    <text class="number" x="236" y="286">2</text>
+    <text class="step" x="255" y="287">Validate and route</text>
+    <text class="detail" x="234" y="308">Resolve page context and SDK session</text>
+
+    <rect class="card" x="922" y="261" width="300" height="64" rx="9"/>
+    <circle cx="944" cy="281" r="12" fill="#c6e9ef"/>
+    <text class="number" x="944" y="286">5</text>
+    <text class="step" x="963" y="287">Return the completed turn</text>
+    <text class="detail" x="941" y="308">Answer, tool results, and turn sequence</text>
+  </g>
+
+  <g aria-label="Pi runtime">
+    <rect x="215" y="389" width="243" height="71" rx="9" fill="#e4f4d9" stroke="#93bf79" stroke-width="1.2"/>
+    <text class="step" x="234" y="414">Optional domain Skill</text>
+    <text class="detail" x="234" y="436">Space · turning · design</text>
+
+    <rect class="card" x="542" y="392" width="301" height="68" rx="9"/>
+    <circle cx="564" cy="413" r="12" fill="#baf492"/>
+    <text class="number" x="564" y="418">3</text>
+    <text class="step" x="583" y="419">Run the Pi session</text>
+    <text class="detail" x="560" y="442">Model may call a tool or answer directly</text>
+
+    <text class="lane-note" x="234" y="482">Hook records Skill expansion.</text>
+  </g>
+
+  <g aria-label="Read-only evidence">
+    <rect class="card" x="542" y="533" width="301" height="66" rx="9"/>
+    <circle cx="564" cy="554" r="12" fill="#6ac2e7"/>
+    <text class="number" x="564" y="559">4</text>
+    <text class="step" x="583" y="560">Run a read-only query</text>
+    <text class="detail" x="560" y="582">Return values, evidence links, or gaps</text>
+
+    <rect class="card" x="922" y="533" width="300" height="66" rx="9"/>
+    <text class="step" x="941" y="560">MultiCam records</text>
+    <text class="detail" x="941" y="582">Catalogue · spatial metrics · action pairs</text>
+  </g>
+
+  <rect x="32" y="645" width="1216" height="54" rx="10" fill="#f2f6ee" stroke="#c4d7d4"/>
+  <text class="step" x="51" y="678">Two kinds of context</text>
+  <text class="detail" x="246" y="678">The server holds the active conversation. The browser keeps the saved transcript, history, and archive.</text>
+</svg>

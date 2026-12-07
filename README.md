@@ -51,7 +51,7 @@ The browser stores answered chats and their archive state locally. Tabs on the s
 | First held-out set | **3/4** complete on first run. **2/2** passed in a separate deployment recheck using the original questions. |
 | Second held-out set | **1/2** complete on first run. Both questions passed their subsequent rechecks. |
 
-The frozen study covered 24 tasks across two comparisons. The Skill comparison scheduled 36 messages across two runs of the 18 single-turn tasks. A local credential-lock error prevented one first response, so the successful retry is reported separately. The continuation comparison scheduled 24 messages across two runs of six two-turn tasks. Together they cover 48 independent conversations and 60 scheduled visitor messages. The historical receipts preserve the original Chinese prompts and replies. The repair, holdout, compression, and cross-tab runs each test separate behaviors. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
+The frozen study covered 24 tasks across 48 independent conversations. The Skill comparison scheduled 36 visitor messages across two runs of 18 single-turn tasks. A credential-lock permissions error prevented the first response to `S01` in arm A (Skills off). The continuation comparison scheduled 24 messages across two runs of six two-turn spatial tasks, bringing the study total to 60 scheduled messages. The historical receipts preserve the original Chinese prompts and replies. [Evaluation report, scoring rubric, receipts and figures](eval/README.md)
 
 ## Run locally
 
